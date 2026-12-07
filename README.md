@@ -2,6 +2,8 @@
 
 **547 free tools that run entirely in your browser.** Compress images, merge PDFs, format JSON, convert video, make invoices, and much more. Your files are processed on your device and never uploaded. No accounts, no ads, no tracking.
 
+**Use it at [svakit.vercel.app](https://svakit.vercel.app).**
+
 [![CI](https://github.com/prithapatel/svakit/actions/workflows/ci.yml/badge.svg)](https://github.com/prithapatel/svakit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
