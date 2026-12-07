@@ -375,12 +375,12 @@ export function LatexTool({ tool }: { tool: Tool }) {
           {/* Narrower screens: files and sections as menus. */}
           <div className="flex flex-wrap items-center gap-2 border-b border-line px-2 py-1.5 @[50rem]:hidden">
             <label className="flex min-w-0 items-center gap-1.5 text-sm"><span className="sr-only">File</span>
-              <select className="min-h-9 max-w-48 rounded-lg border border-line bg-surface px-2 font-semibold" value={active} onChange={(event) => setActive(event.target.value)}>
+              <select className="min-h-9 max-w-56 ps-2.5 font-semibold" value={active} onChange={(event) => setActive(event.target.value)}>
                 {project.files.map((entry) => <option key={entry.path} value={entry.path}>{entry.path}{entry.path === main ? " (main)" : ""}</option>)}
               </select>
             </label>
             {sections.length > 0 && <label className="flex min-w-0 items-center text-sm"><span className="sr-only">Jump to section</span>
-              <select className="min-h-9 max-w-44 rounded-lg border border-line bg-surface px-2" value="" onChange={(event) => event.target.value && goToLine(Number(event.target.value))}>
+              <select className="min-h-9 max-w-52 ps-2.5" value="" onChange={(event) => event.target.value && goToLine(Number(event.target.value))}>
                 <option value="">Sections…</option>
                 {sections.map((item) => <option key={item.line} value={item.line}>{" ".repeat(Math.max(0, item.level - 2))}{item.title}</option>)}
               </select>
@@ -414,15 +414,18 @@ export function LatexTool({ tool }: { tool: Tool }) {
 
       <Panel className={cx("flex flex-col", view === "write" && "max-lg:hidden")}>
         <PanelHeader as="div" title="PDF">
-          <div className="w-44"><Segmented label="TeX engine" hideLabel value={project.engine} onChange={(value) => update((current) => ({ ...current, engine: value }))}
-            options={[["pdftex", "pdfLaTeX"], ["xetex", "XeLaTeX"]]} /></div>
-          <label className="flex min-h-11 items-center gap-2 px-1.5 text-sm font-semibold">
-            <span>Auto</span><Switch checked={storageReady ? auto : undefined} onChange={(on) => writeStored(autoKey, on ? null : "off")} />
-          </label>
           <button type="button" className={button("primary")} disabled={busy || !main || engine.state.status === "loading"} onClick={() => void compile()}>
             {busy ? <LoaderCircle className="animate-spin" aria-hidden="true" /> : <Play aria-hidden="true" />}{busy ? "Compiling…" : "Compile"}
           </button>
         </PanelHeader>
+        {/* Compile settings in a toolbar row, like the editor's formatting row beside it. */}
+        <div className="flex items-center gap-3 border-b border-line px-2 py-1">
+          <div className="w-48"><Segmented label="TeX engine" hideLabel value={project.engine} onChange={(value) => update((current) => ({ ...current, engine: value }))}
+            options={[["pdftex", "pdfLaTeX"], ["xetex", "XeLaTeX"]]} /></div>
+          <label className="ms-auto flex min-h-10 items-center gap-2 px-1 text-sm font-semibold">
+            <span>Auto compile</span><Switch checked={storageReady ? auto : undefined} onChange={(on) => writeStored(autoKey, on ? null : "off")} />
+          </label>
+        </div>
         <Preview compiled={compiled} state={engine.state} busy={busy} zoom={zoom} onRetry={engine.retry} onCompile={() => void compile()} hasMain={!!main} />
         <div className="flex min-h-12 items-center gap-2 border-t border-line px-2">
           <div className="flex shrink-0 items-center">
