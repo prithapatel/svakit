@@ -1,0 +1,7 @@
+# Vercel builds the site from source; never upload local build output or dependencies.
+out
+.next
+node_modules
+public/pdf-renderer
+tsconfig.tsbuildinfo
+next-env.d.ts

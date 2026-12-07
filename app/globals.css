@@ -1,0 +1,217 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Semantic color tokens. Components use these, never raw hex values, so both themes stay consistent. */
+:root {
+  color-scheme: light;
+  --page: #f5f7f3;
+  --surface: #ffffff;
+  --surface-2: #eef3ec;
+  --surface-3: #e2ebe0;
+  --ink: #14241f;
+  --muted: #55655e;
+  --line: #d6e0d8;
+  --line-strong: #a9bdb0;
+  --brand: #1f5a47;
+  --brand-ink: #ffffff;
+  --accent: #c6ed85;
+  --accent-ink: #14241f;
+  --focus: #2f7a5a;
+  --danger: #a3261f;
+  --danger-soft: #fdf0ee;
+  --danger-line: #efc3bc;
+  --success: #2e7a4e;
+  --success-soft: #edf6ee;
+  --stage: #e9efe8;
+  --checker: #dde6de;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0e1613;
+  --surface: #15201c;
+  --surface-2: #1c2a25;
+  --surface-3: #24352f;
+  --ink: #e7efe9;
+  --muted: #9db0a7;
+  --line: #2a3b35;
+  --line-strong: #44594f;
+  --brand: #c6ed85;
+  --brand-ink: #10201a;
+  --accent: #c6ed85;
+  --accent-ink: #10201a;
+  --focus: #9fdcb7;
+  --danger: #ff9d92;
+  --danger-soft: #2c1714;
+  --danger-line: #6b2f28;
+  --success: #8fd3a8;
+  --success-soft: #16291f;
+  --stage: #0b120f;
+  --checker: #1f2b26;
+}
+
+@theme inline {
+  --font-sans: var(--font-ui), "Segoe UI", system-ui, sans-serif;
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-focus: var(--focus);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-line: var(--danger-line);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-stage: var(--stage);
+}
+
+@layer base {
+  html { background: var(--page); color: var(--ink); -webkit-text-size-adjust: 100%; }
+  body { min-width: 0; font-family: var(--font-sans); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+  /* Scroll boxes sit inside panels that clip their edges, so their focus ring goes inside. */
+  [role="region"][tabindex="0"]:focus-visible, pre[tabindex="0"]:focus-visible, [role="log"][tabindex="0"]:focus-visible { outline-offset: -3px; }
+  button:not(:disabled), select:not(:disabled), summary, [role="option"] { cursor: pointer; }
+  ::selection { background: color-mix(in oklab, var(--accent) 70%, transparent); color: var(--ink); }
+
+  /* Native form controls keep their keyboard and screen reader behavior; only their look changes. */
+  select, input:is(:not([type]), [type="text"], [type="number"], [type="search"], [type="date"], [type="datetime-local"], [type="time"], [type="month"], [type="week"], [type="password"], [type="email"], [type="url"], [type="tel"]), textarea {
+    min-height: 2.75rem;
+    max-width: 100%;
+    border: 1px solid var(--line-strong);
+    border-radius: 0.6rem;
+    background-color: var(--surface);
+    color: var(--ink);
+    padding: 0.5rem 0.7rem;
+  }
+  :is(select, input, textarea):hover:not(:disabled) { border-color: var(--muted); }
+  :is(select, input, textarea):disabled { opacity: 0.6; cursor: default; }
+  :is(input, textarea)[aria-invalid="true"] { border-color: var(--danger); }
+  ::placeholder { color: var(--muted); opacity: 1; }
+  select {
+    appearance: none;
+    padding-right: 2.1rem;
+    background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+    background-position: calc(100% - 0.95rem) calc(50% + 1px), calc(100% - 0.62rem) calc(50% + 1px);
+    background-repeat: no-repeat;
+    background-size: 0.34rem 0.34rem;
+  }
+  select:dir(rtl) { padding-right: 0.7rem; padding-left: 2.1rem; background-position: 0.62rem calc(50% + 1px), 0.95rem calc(50% + 1px); }
+  /* Thin scrollbars in the theme's colors instead of the platform's grey ones (glaring in dark mode on Windows). */
+  * { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+  input[type="checkbox"] { width: 1.15rem; height: 1.15rem; accent-color: var(--brand); }
+  kbd { border: 1px solid var(--line-strong); border-bottom-width: 2px; border-radius: 0.3rem; padding: 0.05rem 0.35rem; font: 600 0.72rem/1.4 ui-monospace, monospace; color: var(--muted); white-space: nowrap; }
+}
+
+/* Range slider: styled track and thumb, with the filled portion driven by --fill. */
+.range {
+  appearance: none;
+  width: 100%;
+  min-height: 2.75rem;
+  margin: 0;
+  background: transparent;
+  accent-color: var(--brand);
+}
+.range:focus-visible { outline-offset: -2px; border-radius: 0.5rem; }
+/* Sliders without a --fill (raw inputs) still need a visible track; the unfilled part must stand out from a card. */
+.range { --fill: 0%; --range-track: color-mix(in oklab, var(--line-strong) 65%, var(--surface-3)); }
+.range::-webkit-slider-runnable-track { height: 0.4rem; border-radius: 1rem; background: linear-gradient(to right, var(--brand) var(--fill), var(--range-track) var(--fill)); }
+.range::-moz-range-track { height: 0.4rem; border-radius: 1rem; background: var(--range-track); }
+.range::-moz-range-progress { height: 0.4rem; border-radius: 1rem; background: var(--brand); }
+.range::-webkit-slider-thumb { appearance: none; width: 1.3rem; height: 1.3rem; margin-top: -0.45rem; border: 2px solid var(--brand); border-radius: 50%; background: var(--surface); }
+.range::-moz-range-thumb { box-sizing: border-box; width: 1.3rem; height: 1.3rem; border: 2px solid var(--brand); border-radius: 50%; background: var(--surface); }
+/* Color sliders: the input itself shows the color track; only the thumb is drawn. */
+.color-range { -webkit-appearance: none; appearance: none; }
+.color-range:focus-visible { outline-offset: 2px; }
+.color-range::-webkit-slider-thumb { appearance: none; width: 1.4rem; height: 1.4rem; border: 3px solid #fff; border-radius: 50%; background: transparent; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.45), 0 1px 3px rgb(0 0 0 / 0.35); }
+.color-range::-moz-range-thumb { box-sizing: border-box; width: 1.4rem; height: 1.4rem; border: 3px solid #fff; border-radius: 50%; background: transparent; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.45), 0 1px 3px rgb(0 0 0 / 0.35); }
+.color-range::-moz-range-track { background: transparent; }
+
+.checkerboard { background: repeating-conic-gradient(var(--checker) 0% 25%, var(--surface) 0% 50%) 0 0 / 1rem 1rem; }
+
+.crop-overlay { box-shadow: 0 0 0 100vmax #0b1612a6, inset 0 0 0 2px #fff, inset 0 0 0 3px #1f5a47; }
+.crop-handle::after { content: ""; position: absolute; inset: 1.15rem; border: 1px solid #1f5a47; border-radius: 0.2rem; background: #fff; }
+
+@media (forced-colors: active) {
+  .crop-overlay { border: 2px solid Highlight; }
+  .crop-handle::after { border: 2px solid Highlight; background: Canvas; }
+  [aria-pressed="true"] { border: 2px solid Highlight !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}
+
+/* Selectable text over rendered PDF pages (pdf.js text layer). */
+.textLayer {
+  position: absolute; inset: 0; overflow: clip; line-height: 1; text-align: initial; transform-origin: 0 0; z-index: 0;
+  letter-spacing: normal; word-spacing: normal; text-size-adjust: none; forced-color-adjust: none;
+  --min-font-size: 1; --text-scale-factor: calc(var(--total-scale-factor) * var(--min-font-size)); --min-font-size-inv: calc(1 / var(--min-font-size));
+}
+.textLayer :is(span, br) { color: transparent; position: absolute; white-space: pre; cursor: text; transform-origin: 0% 0%; user-select: text; }
+.textLayer > :not(.markedContent), .textLayer .markedContent span:not(.markedContent) {
+  z-index: 1; --font-height: 0; font-size: calc(var(--text-scale-factor) * var(--font-height));
+  --scale-x: 1; --rotate: 0deg; transform: rotate(var(--rotate)) scaleX(var(--scale-x)) scale(var(--min-font-size-inv));
+}
+.textLayer .markedContent { display: contents; }
+.textLayer span mark { position: static; color: transparent; background: rgb(250 204 21 / 0.45); border-radius: 2px; margin: -1px; padding: 1px; }
+.textLayer span mark.selected { background: rgb(234 88 12 / 0.55); }
+.textLayer ::selection { background: color-mix(in srgb, AccentColor, transparent 60%); color: transparent; }
+.textLayer[data-main-rotation="90"] { transform: rotate(90deg) translateY(-100%); }
+.textLayer[data-main-rotation="180"] { transform: rotate(180deg) translate(-100%, -100%); }
+.textLayer[data-main-rotation="270"] { transform: rotate(270deg) translateX(-100%); }
+
+@keyframes shutter {
+  from { opacity: 0.8; }
+  to { opacity: 0; }
+}
+
+@keyframes pop {
+  from { transform: scale(0.85); opacity: 0.3; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Chart series colors (validated with the dataviz palette checker against --surface in each theme:
+   4 series for bars and lines, 3 for scatter). Light slots 2–4 are under 3:1, so charts always show
+   a legend and offer a table view. Defined site-wide so any bar or meter can use them. */
+:root, .viz {
+  --viz-1: #257de0;
+  --viz-2: #f47230;
+  --viz-3: #00b894;
+  --viz-4: #f2a600;
+}
+[data-theme="dark"], [data-theme="dark"] .viz {
+  --viz-1: #338ced;
+  --viz-2: #e76624;
+  --viz-3: #00a888;
+  --viz-4: #d28e05;
+}
+
+/* Two overlapping range inputs make one trim bar: only the thumbs take pointer input. */
+.trim-thumb::-webkit-slider-runnable-track { background: transparent; height: 2.5rem; }
+.trim-thumb::-moz-range-track { background: transparent; }
+.trim-thumb::-webkit-slider-thumb { pointer-events: auto; appearance: none; width: 1.1rem; height: 2.2rem; margin-top: 0.15rem; border-radius: 0.4rem; background: var(--brand); border: 2px solid var(--surface); box-shadow: 0 1px 3px rgb(0 0 0 / 0.35); cursor: ew-resize; }
+.trim-thumb::-moz-range-thumb { pointer-events: auto; width: 1.1rem; height: 2.2rem; border-radius: 0.4rem; background: var(--brand); border: 2px solid var(--surface); cursor: ew-resize; }
+.trim-thumb:focus-visible::-webkit-slider-thumb { outline: 3px solid var(--focus, var(--brand)); outline-offset: 2px; }
+
+/* iOS Safari zooms the page into any text field smaller than 16px, so phone inputs never go below it. This is a
+   rule no component may undo: it is !important inside the base layer, and important declarations in an earlier
+   layer win over those in later ones, including Tailwind's `text-xs!`. */
+@layer base {
+  @media (max-width: 639px) {
+    select, textarea, input:is(:not([type]), [type="text"], [type="number"], [type="search"], [type="date"], [type="datetime-local"], [type="time"], [type="month"], [type="week"], [type="password"], [type="email"], [type="url"], [type="tel"]) { font-size: max(1rem, 16px) !important; }
+  }
+}
+
+/* Collapsed sidebar, chosen before first paint (root.tsx sets html[data-sidebar]). */
+html:not([data-sidebar="collapsed"]) .sidebar-compact, html[data-sidebar="collapsed"] .sidebar-full { display: none; }
+@media (min-width: 64rem) { html[data-sidebar="collapsed"] .app-grid { grid-template-columns: 4.5rem minmax(0, 1fr); } }

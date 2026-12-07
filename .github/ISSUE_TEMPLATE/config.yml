@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/prithapatel/svakit/discussions
+    about: For questions, early ideas, and help using Svakit. Issues are for bugs and concrete requests.
+  - name: Report a security problem
+    url: https://github.com/prithapatel/svakit/security/advisories/new
+    about: Please report vulnerabilities privately, not in a public issue.

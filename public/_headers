@@ -1,0 +1,17 @@
+# Cloudflare Pages response headers (copied to out/_headers by the build). Vercel uses vercel.json instead.
+
+# The service worker and its file list must never be cached, so visitors always get the newest version.
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+/cache-manifest.js
+  Cache-Control: no-cache, no-store, must-revalidate
+
+# Build assets have content hashes in their names, so they can be cached for a year.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(self), microphone=(self), display-capture=(self), geolocation=()
+  X-Frame-Options: DENY

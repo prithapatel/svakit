@@ -1,0 +1,2375 @@
+{
+ "ui": {
+  "skipToContent": "Chuyển đến nội dung",
+  "home": "Trang chủ",
+  "recent": "Gần đây",
+  "recentTitle": "Dùng gần đây",
+  "favorites": "Yêu thích",
+  "categories": "Danh mục",
+  "settings": "Cài đặt",
+  "privacy": "Quyền riêng tư",
+  "tools": "Công cụ",
+  "language": "Ngôn ngữ",
+  "menu": "Menu",
+  "openMenu": "Mở menu",
+  "closeMenu": "Đóng menu",
+  "mainNavigation": "Điều hướng chính",
+  "breadcrumb": "Đường dẫn",
+  "collapseSidebar": "Thu gọn thanh bên",
+  "expandSidebar": "Mở rộng thanh bên",
+  "searchTools": "Tìm công cụ",
+  "findATool": "Tìm một công cụ",
+  "closeSearch": "Đóng tìm kiếm",
+  "searchPlaceholderHome": "Tìm kiếm, ví dụ: “gộp pdf”",
+  "searchPlaceholder": "Thử “giảm dung lượng ảnh”",
+  "matchingTools": "Công cụ phù hợp",
+  "matchingToolOne": "{count} công cụ phù hợp",
+  "matchingToolMany": "{count} công cụ phù hợp",
+  "noMatchingTools": "Không có công cụ phù hợp. Hãy thử một loại tệp hoặc thao tác khác.",
+  "colorTheme": "Giao diện màu",
+  "themeSystem": "Theo hệ thống",
+  "themeLight": "Sáng",
+  "themeDark": "Tối",
+  "themeTitle": "Giao diện {theme}",
+  "homeTitle": "Công cụ miễn phí chạy ngay trên trình duyệt",
+  "homeSubtitle": "{count} công cụ cho ảnh, PDF, dữ liệu và mã. Không cần đăng ký, không tải lên.",
+  "openAnyFile": "Mở tệp bất kỳ",
+  "dropToOpen": "Thả để mở",
+  "openFileHint": "PDF, ảnh, CSV, JSON hoặc văn bản. Chúng tôi sẽ gợi ý công cụ phù hợp.",
+  "chooseFiles": "Chọn tệp",
+  "orDropHere": "hoặc thả tệp vào đây",
+  "nothingUploaded": "Không có gì được tải lên. Tệp luôn ở trên thiết bị này.",
+  "openWith": "Bạn muốn làm gì với {name}?",
+  "fileCount": "{count} tệp",
+  "chooseDifferentFiles": "Chọn tệp khác",
+  "cantOpenTogether": "Không thể mở các tệp này cùng lúc. Hãy chỉ chọn PDF hoặc chỉ chọn ảnh.",
+  "noToolForType": "Chưa có công cụ nào mở được loại tệp này. Hãy thử tệp PDF, ảnh, CSV, JSON hoặc văn bản.",
+  "jumpBackIn": "Tiếp tục",
+  "favorite": "Yêu thích",
+  "addToFavorites": "Thêm vào yêu thích",
+  "removeFromFavorites": "Bỏ khỏi yêu thích",
+  "removeToolFromFavorites": "Xóa {name} khỏi mục yêu thích",
+  "removeToolFromHistory": "Xóa {name} khỏi lịch sử",
+  "removedFromFavorites": "Đã xóa {name} khỏi mục yêu thích",
+  "removedFromHistory": "Đã xóa {name} khỏi lịch sử",
+  "clearHistory": "Xóa lịch sử",
+  "historyCleared": "Đã xóa lịch sử",
+  "undo": "Hoàn tác",
+  "dismiss": "Đóng",
+  "allCount": "Tất cả {count}",
+  "toolCountOne": "{count} công cụ",
+  "toolCountMany": "{count} công cụ",
+  "relatedTools": "Công cụ liên quan",
+  "toolInEnglish": "Hiện tại công cụ này chỉ có bằng tiếng Anh.",
+  "favoritesEmpty": "Gắn sao một công cụ trên trang của nó để nó xuất hiện ở đây.",
+  "recentEmpty": "Các công cụ bạn mở sẽ xuất hiện ở đây.",
+  "browseTools": "Duyệt công cụ",
+  "privacyIntro": "Svakit không có tài khoản, quảng cáo, công cụ phân tích hay cookie. Tệp của bạn không bao giờ rời khỏi thiết bị.",
+  "onThisPage": "Trên trang này",
+  "privacyFilesTitle": "Tệp của bạn ở lại trên thiết bị",
+  "privacyLocal": "Mọi công cụ đều chạy trong thẻ trình duyệt này. Tệp, văn bản và dữ liệu từ camera hoặc micrô được xử lý trên thiết bị của bạn và không bao giờ được tải lên.",
+  "privacyStoredTitle": "Trình duyệt lưu những gì",
+  "privacyStorage": "Một vài thông tin được lưu trong bộ nhớ cục bộ của trình duyệt này để trang web nhớ lựa chọn của bạn. Chúng không bao giờ rời khỏi thiết bị và bạn có thể xóa bất cứ lúc nào trong Cài đặt.",
+  "privacyItemPrefs": "Giao diện, thanh bên và cài đặt ngoại tuyến của bạn",
+  "privacyItemTools": "Mục yêu thích và công cụ dùng gần đây",
+  "privacyItemDrafts": "Bản nháp một số công cụ giữ cho bạn, như văn bản Markdown, hóa đơn, chữ ký và đồng hồ",
+  "privacyOfflineTitle": "Bản sao ngoại tuyến",
+  "privacyOffline": "Dùng ngoại tuyến tắt cho đến khi bạn bật trong Cài đặt. Khi bật dùng ngoại tuyến, các trang bạn mở được giữ trong bộ nhớ đệm của trình duyệt này để dùng được khi không có mạng. Tắt trong Cài đặt sẽ xóa bản sao đó.",
+  "privacyNetworkTitle": "Khi nào Svakit kết nối mạng",
+  "privacyNetwork": "Svakit chỉ kết nối mạng để tải các trang của chính nó. Có hai tính năng truy cập trang web khác, và chỉ khi bạn sử dụng:",
+  "privacyNetworkRequest": "{tool} gửi yêu cầu bạn viết đến địa chỉ bạn nhập.",
+  "privacyNetworkMap": "Liên kết bản đồ trong các công cụ siêu dữ liệu ảnh mở OpenStreetMap tại vị trí chụp ảnh.",
+  "privacyHost": "Svakit được lưu trữ trên Vercel. Như mọi dịch vụ lưu trữ web, Vercel có thể ghi lại thông tin cơ bản của yêu cầu, như địa chỉ IP và loại trình duyệt, để phân phối và bảo vệ trang web. Svakit không thêm bất kỳ hình thức theo dõi nào.",
+  "privacyWorkers": "Không cần tài khoản. Các tác vụ nặng, như hiển thị và xử lý PDF, chạy trong worker nền để trang vẫn mượt.",
+  "privacyNetworkContent": "Nội dung bạn đưa vào cũng có thể trỏ tới web: hình ảnh trong bản xem trước Markdown hoặc HTML và mã bạn chạy trong playground sẽ tải từ các địa chỉ được nêu, như trong mọi trình duyệt.",
+  "privacyContentTitle": "Nội dung không tin cậy",
+  "privacyContent": "Bản xem trước HTML, Markdown và tài liệu hiển thị trong khung cách ly không thể chạy script. Playground chạy mã của bạn trong sandbox tách biệt khỏi phần còn lại của trang. Các công cụ SVG cảnh báo bạn về script và trình xử lý sự kiện trong tệp.",
+  "privacyEraseTitle": "Xóa dữ liệu của bạn",
+  "privacyErase": "“Erase all local data” trong Cài đặt sẽ xóa mọi thứ nêu trên. Tắt dùng ngoại tuyến sẽ xóa bản sao ngoại tuyến. Bạn cũng có thể xóa dữ liệu của trang này trong cài đặt trình duyệt.",
+  "privacyTrackingTitle": "Không theo dõi",
+  "privacyTracking": "Svakit không có công cụ phân tích, quảng cáo hay cookie, và không bao giờ xem tệp hoặc nội dung bạn nhập.",
+  "privacyLimitsTitle": "Giới hạn",
+  "privacyLimits": "Vì mọi thứ chạy trên thiết bị của bạn, một vài điều phụ thuộc vào thiết bị:",
+  "privacyLimitMemory": "Tệp rất lớn bị giới hạn bởi bộ nhớ của thiết bị.",
+  "privacyLimitHeic": "Ảnh HEIC chỉ mở được trên trình duyệt hỗ trợ định dạng này, như Safari.",
+  "privacyLimitLocked": "PDF có mật khẩu cần qua {tool} trước.",
+  "privacyLimitScanned": "PDF được quét không có văn bản để trích xuất, vì Svakit không có nhận dạng văn bản (OCR).",
+  "faq": "Hỏi đáp",
+  "faqTitle": "Câu hỏi thường gặp",
+  "faqIntro": "Câu trả lời nhanh về Svakit. Xem chi tiết đầy đủ về dữ liệu của bạn ở trang Quyền riêng tư.",
+  "commonQuestions": "Câu hỏi thường gặp",
+  "allQuestions": "Tất cả câu hỏi",
+  "faqFreeQ": "Svakit có miễn phí không?",
+  "faqFreeA": "Có. Mọi công cụ đều miễn phí, không cần đăng ký, không giới hạn lượt dùng và không có hình mờ Svakit trên kết quả.",
+  "faqUploadQ": "Tệp của tôi có bị tải lên không?",
+  "faqUploadA": "Không. Mọi công cụ chạy trong trình duyệt, nên tệp và văn bản của bạn ở lại trên thiết bị. Trang Quyền riêng tư liệt kê vài tính năng truy cập trang web khác, và chỉ khi bạn dùng chúng.",
+  "faqAccountQ": "Tôi có cần tài khoản không?",
+  "faqAccountA": "Không. Không có tài khoản. Mục yêu thích, công cụ gần đây và cài đặt chỉ được lưu trong trình duyệt này.",
+  "faqOfflineQ": "Svakit có dùng được khi không có mạng không?",
+  "faqOfflineA": "Có, nếu bạn bật dùng ngoại tuyến trong Cài đặt. Khi đó các trang bạn mở được giữ trên thiết bị, nên lần sau dùng được khi không có mạng. Để chuẩn bị sẵn mọi công cụ, hãy dùng “Save all” ở đó.",
+  "faqBrowsersQ": "Những trình duyệt và thiết bị nào dùng được?",
+  "faqBrowsersA": "Phiên bản mới của Chrome, Edge, Firefox và Safari trên máy tính, điện thoại và máy tính bảng. Một số công cụ cần tính năng mà vài trình duyệt không có, như quay màn hình trên điện thoại; các công cụ đó sẽ báo cho bạn.",
+  "faqSizeQ": "Có giới hạn kích thước tệp không?",
+  "faqSizeA": "Svakit không đặt giới hạn. Tệp rất lớn phụ thuộc vào bộ nhớ thiết bị, nên điện thoại có thể gặp khó với tệp mà máy tính xử lý dễ dàng.",
+  "faqEnglishQ": "Vì sao giao diện công cụ bằng tiếng Anh?",
+  "faqEnglishA": "Menu, tên công cụ và các trang đã được dịch sang 21 ngôn ngữ. Bản thân các công cụ hiện vẫn bằng tiếng Anh.",
+  "faqClearQ": "Làm sao để xóa dữ liệu của tôi?",
+  "faqClearA": "Xóa lịch sử ở trang Gần đây, bỏ mục yêu thích ở trang Yêu thích, hoặc xóa tất cả cùng lúc trong Cài đặt. Bạn cũng có thể xóa dữ liệu của trang này trong trình duyệt.",
+  "faqInstallQ": "Tôi có thể cài Svakit như một ứng dụng không?",
+  "faqInstallA": "Có. Trong Chrome hoặc Edge, chọn Cài đặt ở thanh địa chỉ hoặc trong menu. Trên iPhone và iPad, nhấn Chia sẻ rồi chọn Thêm vào MH chính. Svakit sẽ mở trong cửa sổ riêng.",
+  "faqContactQ": "Làm sao để báo lỗi hoặc đề xuất công cụ?",
+  "faqContactA": "Mở một issue trên GitHub hoặc nhắn cho chúng tôi trên X. Cả hai liên kết đều ở cuối mỗi trang.",
+  "privacyContactTitle": "Câu hỏi",
+  "privacyContact": "Có câu hỏi hoặc lo ngại về quyền riêng tư? Liên hệ với chúng tôi trên GitHub hoặc X.",
+  "settingsInEnglish": "Hiện tại phần Cài đặt chỉ có bằng tiếng Anh.",
+  "siteTitle": "Công cụ trực tuyến miễn phí, không cần tải lên | Svakit",
+  "siteDescription": "Công cụ cho ảnh, PDF, dữ liệu và lập trình chạy ngay trên trình duyệt. Tệp của bạn không bao giờ rời khỏi thiết bị.",
+  "toolMetaSuffix": "Miễn phí, chạy trên trình duyệt, không cần tải lên.",
+  "categoryTitle": "Công cụ {category}",
+  "showAllTools": "Xem tất cả {count}",
+  "filterTools": "Lọc công cụ",
+  "searchInCategory": "Tìm trong {category}",
+  "noCategoryMatches": "Không có công cụ nào trong {category} khớp với “{query}”.",
+  "searchAllTools": "Tìm trong tất cả công cụ"
+ },
+ "categories": {
+  "Images": {
+   "name": "Ảnh",
+   "description": "Công cụ ảnh miễn phí chạy trên trình duyệt: chuyển đổi, nén, đổi kích thước, cắt và chỉnh sửa ảnh. Không cần tải lên."
+  },
+  "PDF": {
+   "name": "PDF",
+   "description": "Công cụ PDF miễn phí chạy trên trình duyệt: gộp, tách, nén, ký và chuyển đổi PDF. Không cần tải lên."
+  },
+  "Data": {
+   "name": "Dữ liệu",
+   "description": "Công cụ dữ liệu miễn phí chạy trên trình duyệt: làm sạch, chuyển đổi, vẽ biểu đồ và phân tích CSV, JSON. Không cần tải lên."
+  },
+  "Developer": {
+   "name": "Lập trình",
+   "description": "Công cụ lập trình miễn phí chạy trên trình duyệt: định dạng, mã hóa, tạo dữ liệu và kiểm thử. Không cần tải lên."
+  },
+  "Text": {
+   "name": "Văn bản",
+   "description": "Công cụ văn bản miễn phí chạy trên trình duyệt: đếm, làm sạch, chuyển đổi và so sánh văn bản. Không cần tải lên."
+  },
+  "Design": {
+   "name": "Thiết kế",
+   "description": "Công cụ thiết kế miễn phí chạy trên trình duyệt: màu sắc, gradient, đổ bóng, phông chữ và SVG. Không cần tải lên."
+  },
+  "Files": {
+   "name": "Tệp",
+   "description": "Công cụ tệp miễn phí chạy trên trình duyệt: kiểm tra, so sánh, đổi tên, mã hóa và nén ZIP. Không cần tải lên."
+  },
+  "Utilities": {
+   "name": "Tiện ích",
+   "description": "Máy tính, bộ chuyển đổi, đồng hồ hẹn giờ và trình tạo hằng ngày miễn phí, chạy ngay trên trình duyệt."
+  },
+  "Business": {
+   "name": "Kinh doanh",
+   "description": "Công cụ tạo hóa đơn, báo giá, biên lai và máy tính kinh doanh miễn phí, chạy ngay trên trình duyệt."
+  },
+  "Social": {
+   "name": "Mạng xã hội",
+   "description": "Công cụ mạng xã hội miễn phí chạy trên trình duyệt: đếm ký tự, chia thread và mẫu ảnh."
+  },
+  "Security": {
+   "name": "Bảo mật",
+   "description": "Công cụ bảo mật miễn phí chạy trên trình duyệt: tạo mật khẩu, cụm mật khẩu, khóa và kiểm tra token."
+  },
+  "Media": {
+   "name": "Âm thanh & video",
+   "description": "Công cụ âm thanh và video miễn phí chạy trên trình duyệt: cắt, chuyển đổi, nén và ghi. Không cần tải lên."
+  }
+ },
+ "tools": {
+  "image-compress": [
+   "Nén ảnh",
+   "Giảm dung lượng ảnh và so sánh kích thước tệp sau khi nén."
+  ],
+  "json-formatter": [
+   "Định dạng JSON",
+   "Định dạng, rút gọn và kiểm tra JSON với thông báo lỗi dễ hiểu."
+  ],
+  "csv-validator": [
+   "Kiểm tra CSV",
+   "Tìm các dòng sai định dạng, dấu ngoặc kép không hợp lệ và tiêu đề bị thiếu hoặc trùng."
+  ],
+  "csv-to-json": [
+   "CSV sang JSON",
+   "Chuyển bảng CSV thành bản ghi JSON và xem trước kết quả."
+  ],
+  "json-to-csv": [
+   "JSON sang CSV",
+   "Chuyển bản ghi JSON thành tệp CSV sẵn sàng mở bằng bảng tính."
+  ],
+  "word-counter": [
+   "Đếm từ",
+   "Đếm từ, ký tự, câu và đoạn văn, kèm thời gian đọc và các từ dùng nhiều nhất."
+  ],
+  "image-convert": [
+   "Chuyển đổi ảnh",
+   "Mã hóa lại ảnh sang PNG, JPEG hoặc WebP."
+  ],
+  "image-resize": [
+   "Đổi kích thước ảnh",
+   "Thay đổi kích thước ảnh mà vẫn giữ nguyên tỷ lệ khung hình."
+  ],
+  "image-crop": [
+   "Cắt ảnh",
+   "Cắt ảnh bằng cách kéo khung cắt hoặc nhập kích thước chính xác."
+  ],
+  "image-rotate": [
+   "Xoay ảnh",
+   "Xoay ảnh 90° hoặc chỉnh thẳng vài độ."
+  ],
+  "image-flip": [
+   "Lật ảnh",
+   "Lật một hoặc nhiều ảnh theo chiều ngang, chiều dọc hoặc cả hai."
+  ],
+  "pdf-merge": [
+   "Gộp PDF",
+   "Ghép các tệp PDF theo thứ tự và chọn những trang cần giữ."
+  ],
+  "pdf-split": [
+   "Tách PDF",
+   "Trích xuất hoặc xóa trang, hoặc tách PDF thành các tệp nhỏ hơn."
+  ],
+  "pdf-reorder": [
+   "Sắp xếp lại trang",
+   "Xem trước, di chuyển và xóa trang trước khi lưu PDF mới."
+  ],
+  "pdf-rotate": [
+   "Xoay trang",
+   "Xoay các trang PDF đã chọn và kiểm tra hướng trước khi lưu."
+  ],
+  "pdf-to-images": [
+   "PDF sang ảnh",
+   "Xuất các trang PDF thành ảnh PNG, JPG hoặc WebP."
+  ],
+  "pdf-to-jpg": [
+   "PDF sang JPG",
+   "Lưu các trang PDF thành ảnh JPEG, tùy chỉnh độ phân giải và chất lượng."
+  ],
+  "pdf-to-png": [
+   "PDF sang PNG",
+   "Lưu các trang PDF đã chọn thành ảnh PNG không mất dữ liệu."
+  ],
+  "images-to-pdf": [
+   "Ảnh sang PDF",
+   "Sắp xếp ảnh, chọn bố cục trang và lưu tất cả thành một tệp PDF."
+  ],
+  "pdf-compress": [
+   "Nén PDF",
+   "Giảm dung lượng PDF để gửi email hoặc tải lên mà vẫn chọn được văn bản."
+  ],
+  "pdf-watermark": [
+   "Thêm hình mờ",
+   "Đóng dấu chữ hoặc logo lên các trang PDF và xem trước trên tài liệu của bạn."
+  ],
+  "pdf-page-numbers": [
+   "Đánh số trang",
+   "Đánh số trang PDF ở góc bất kỳ, theo định dạng và số bắt đầu tùy chọn."
+  ],
+  "pdf-organizer": [
+   "Sắp xếp trang",
+   "Xem mọi trang dưới dạng ảnh thu nhỏ rồi xoay, nhân bản, xóa, sắp xếp lại hoặc thêm trang trống."
+  ],
+  "pdf-extract": [
+   "Trích xuất trang",
+   "Chọn trang từ ảnh thu nhỏ và lưu thành PDF mới."
+  ],
+  "pdf-delete-pages": [
+   "Xóa trang",
+   "Chọn những trang không cần và lưu PDF mà không có chúng."
+  ],
+  "pdf-delete-blank": [
+   "Xóa trang theo khoảng",
+   "Xóa trang theo số hoặc khoảng trang, và tự động tìm trang trống."
+  ],
+  "pdf-extract-odd-even": [
+   "Trích xuất trang chẵn hoặc lẻ",
+   "Chỉ lưu các trang lẻ hoặc chỉ các trang chẵn, ví dụ để sửa bản quét hai mặt."
+  ],
+  "pdf-reverse": [
+   "Đảo ngược thứ tự trang",
+   "Đảo thứ tự trang PDF để trang cuối lên đầu."
+  ],
+  "pdf-duplicate": [
+   "Nhân bản trang",
+   "Sao chép các trang đã chọn và đặt mỗi bản sao ngay sau trang gốc."
+  ],
+  "pdf-to-webp": [
+   "PDF sang WebP",
+   "Lưu các trang PDF thành ảnh WebP nhỏ gọn và sắc nét."
+  ],
+  "pdf-header-footer": [
+   "Đầu trang & chân trang PDF",
+   "Thêm chữ vào đầu hoặc cuối trang, kèm số trang, ngày và tên tệp."
+  ],
+  "pdf-bates": [
+   "Đánh số Bates",
+   "Đóng số Bates liên tiếp với tiền tố riêng cho tài liệu pháp lý."
+  ],
+  "pdf-add-date": [
+   "Thêm ngày vào PDF",
+   "Đóng dấu ngày, và tùy chọn cả giờ, lên các trang PDF."
+  ],
+  "pdf-inspector": [
+   "Siêu dữ liệu PDF",
+   "Xem và sửa tiêu đề, tác giả, chủ đề và từ khóa của PDF."
+  ],
+  "pdf-remove-metadata": [
+   "Xóa siêu dữ liệu PDF",
+   "Xóa tác giả, phần mềm, ngày tháng và các thuộc tính ẩn khác trước khi chia sẻ."
+  ],
+  "pdf-page-counter": [
+   "Đếm số trang PDF",
+   "Đếm số trang của một hoặc nhiều PDF cùng lúc, kèm tổng số."
+  ],
+  "pdf-page-dimensions": [
+   "Khổ giấy & hướng trang PDF",
+   "Xem kích thước từng trang theo point, milimét và inch, kèm tên khổ giấy."
+  ],
+  "pdf-version": [
+   "Kiểm tra phiên bản PDF",
+   "Kiểm tra phiên bản, mã hóa, thẻ hỗ trợ tiếp cận, phông chữ và tệp đính kèm của PDF."
+  ],
+  "pdf-crop": [
+   "Cắt PDF",
+   "Cắt viền các trang PDF, hoặc tự động tìm và loại bỏ lề trắng."
+  ],
+  "pdf-margins": [
+   "Thêm lề cho PDF",
+   "Thêm khoảng trắng quanh nội dung trang để đóng gáy, ghi chú hoặc in."
+  ],
+  "pdf-resize": [
+   "Đổi khổ trang PDF",
+   "Đưa mọi trang về cùng một khổ giấy như A4 hoặc Letter, nội dung tự co giãn cho vừa."
+  ],
+  "pdf-n-up": [
+   "In nhiều trang trên một tờ",
+   "In 2, 4 trang hoặc nhiều hơn trên mỗi tờ để tiết kiệm giấy."
+  ],
+  "pdf-booklet": [
+   "Tạo sách nhỏ từ PDF",
+   "Sắp xếp trang để bản in hai mặt gấp lại thành một cuốn sách nhỏ."
+  ],
+  "pdf-interleave": [
+   "Ghép bản quét mặt trước & mặt sau",
+   "Ghép các trang mặt trước và mặt sau được quét riêng theo đúng thứ tự."
+  ],
+  "pdf-to-text": [
+   "PDF sang văn bản",
+   "Trích xuất nội dung PDF thành văn bản thuần sạch sẽ, dễ sao chép."
+  ],
+  "pdf-word-counter": [
+   "Đếm từ trong PDF",
+   "Đếm từ, ký tự và thời gian đọc trong PDF, theo từng trang."
+  ],
+  "pdf-attachments": [
+   "Trích xuất tệp đính kèm PDF",
+   "Tìm các tệp được nhúng trong PDF và lưu từng tệp hoặc tất cả cùng lúc."
+  ],
+  "pdf-fonts": [
+   "Kiểm tra phông chữ PDF",
+   "Liệt kê mọi phông chữ trong PDF, kèm loại phông, các trang sử dụng và có được nhúng hay không."
+  ],
+  "pdf-color-space": [
+   "Kiểm tra không gian màu PDF",
+   "Kiểm tra trang và ảnh dùng màu RGB, CMYK, thang xám hay màu pha trước khi in."
+  ],
+  "pdf-structure": [
+   "Kiểm tra cấu trúc PDF",
+   "Duyệt cây đối tượng của PDF và xem bên trong các dictionary và stream."
+  ],
+  "pdf-size-analyzer": [
+   "Phân tích dung lượng PDF",
+   "Xem điều gì khiến PDF nặng: ảnh, phông chữ, nội dung trang hay tệp đính kèm."
+  ],
+  "pdf-viewer": [
+   "Xem PDF",
+   "Đọc PDF với thu phóng, tìm kiếm và văn bản chọn được, không cần tải lên."
+  ],
+  "pdf-presentation": [
+   "Trình chiếu PDF",
+   "Hiển thị PDF thành slide toàn màn hình, điều khiển bằng bàn phím, cú nhấp hoặc vuốt."
+  ],
+  "pdf-screenshot": [
+   "Chụp màn hình PDF",
+   "Chụp bất kỳ vùng nào của trang thành ảnh PNG sắc nét."
+  ],
+  "text-to-pdf": [
+   "Văn bản sang PDF",
+   "Biến văn bản thuần thành PDF gọn gàng, tùy chọn khổ giấy, lề và phông chữ."
+  ],
+  "markdown-to-pdf": [
+   "Markdown sang PDF",
+   "In Markdown thành PDF có định dạng với tiêu đề, danh sách, bảng và mã."
+  ],
+  "html-to-pdf": [
+   "HTML sang PDF",
+   "Chuyển HTML cùng kiểu dáng thành PDF một cách an toàn, với script được tắt."
+  ],
+  "pdf-protect": [
+   "Bảo vệ PDF",
+   "Đặt mật khẩu cho PDF bằng mã hóa AES-256 và chọn quyền dành cho người đọc."
+  ],
+  "pdf-unlock": [
+   "Mở khóa PDF",
+   "Gỡ mật khẩu và hạn chế khỏi PDF mà bạn biết mật khẩu."
+  ],
+  "pdf-change-password": [
+   "Đổi mật khẩu PDF",
+   "Thay mật khẩu hoặc quyền của một PDF được bảo vệ."
+  ],
+  "pdf-restrict": [
+   "Hạn chế quyền PDF",
+   "Ngăn người đọc in, sao chép hoặc chỉnh sửa PDF."
+  ],
+  "pdf-images": [
+   "Trích xuất ảnh từ PDF",
+   "Lưu mọi hình ảnh trong PDF ở độ phân giải gốc, giữ nguyên độ trong suốt."
+  ],
+  "pdf-flatten": [
+   "Làm phẳng biểu mẫu PDF",
+   "Biến giá trị đã điền trong biểu mẫu thành một phần của trang để in đúng và không thể sửa."
+  ],
+  "pdf-redact": [
+   "Che thông tin PDF (an toàn)",
+   "Bôi đen vĩnh viễn văn bản và vùng chọn. Các trang được dựng lại để không còn dữ liệu ẩn nào sót lại."
+  ],
+  "pdf-compare": [
+   "So sánh PDF",
+   "Tìm điểm khác nhau giữa hai phiên bản PDF, bằng hình ảnh và từng từ một."
+  ],
+  "pdf-studio": [
+   "PDF Studio",
+   "Sắp xếp trang, ghép PDF và ảnh, chú thích hoặc ký tên, tất cả ở cùng một nơi."
+  ],
+  "pdf-editor": [
+   "Chỉnh sửa PDF",
+   "Thêm chữ, tẩy trắng, nét vẽ, hình ảnh và chữ ký vào bất kỳ trang nào."
+  ],
+  "pdf-annotate": [
+   "Chú thích PDF",
+   "Tô sáng, gạch chân, gạch ngang, vẽ hình, mũi tên và thêm ghi chú."
+  ],
+  "pdf-sign": [
+   "Ký PDF",
+   "Vẽ, gõ hoặc tải lên chữ ký và đặt ở bất kỳ đâu trong PDF."
+  ],
+  "docx-to-pdf": [
+   "Word sang PDF",
+   "Chuyển tệp .docx thành PDF, giữ nguyên văn bản, bảng, hình ảnh và bố cục trang."
+  ],
+  "pptx-to-pdf": [
+   "PowerPoint sang PDF",
+   "Chuyển bài thuyết trình .pptx thành PDF, mỗi slide một trang."
+  ],
+  "pdf-to-html": [
+   "PDF sang HTML",
+   "Chuyển PDF thành HTML gọn gàng với tiêu đề, đoạn văn và danh sách, hoặc giữ nguyên giao diện gốc."
+  ],
+  "avif-to-jpg": [
+   "AVIF sang JPG",
+   "Chuyển ảnh AVIF thành tệp JPG phổ biến, một hoặc nhiều ảnh cùng lúc."
+  ],
+  "avif-to-png": [
+   "AVIF sang PNG",
+   "Chuyển ảnh AVIF thành tệp PNG không mất dữ liệu, giữ độ trong suốt."
+  ],
+  "bmp-to-png": [
+   "BMP sang PNG",
+   "Biến ảnh bitmap BMP nặng thành tệp PNG nhỏ gọn, không mất dữ liệu."
+  ],
+  "gif-to-png": [
+   "GIF sang PNG",
+   "Lưu ảnh GIF thành PNG, giữ độ trong suốt."
+  ],
+  "jpg-to-png": [
+   "JPG sang PNG",
+   "Chuyển ảnh JPG thành tệp PNG không mất dữ liệu."
+  ],
+  "jpg-to-webp": [
+   "JPG sang WebP",
+   "Chuyển ảnh JPG thành tệp WebP nhẹ hơn cho web."
+  ],
+  "png-to-jpg": [
+   "PNG sang JPG",
+   "Chuyển ảnh PNG sang JPG, có màu nền cho vùng trong suốt."
+  ],
+  "png-to-webp": [
+   "PNG sang WebP",
+   "Chuyển ảnh PNG sang WebP, giữ độ trong suốt với dung lượng nhỏ hơn nhiều."
+  ],
+  "webp-to-jpg": [
+   "WebP sang JPG",
+   "Chuyển ảnh WebP sang JPG để mở được ở mọi nơi."
+  ],
+  "webp-to-png": [
+   "WebP sang PNG",
+   "Chuyển ảnh WebP thành tệp PNG không mất dữ liệu."
+  ],
+  "svg-to-png": [
+   "SVG sang PNG",
+   "Xuất đồ họa SVG thành ảnh PNG sắc nét ở kích thước bạn chọn."
+  ],
+  "batch-convert": [
+   "Chuyển đổi ảnh hàng loạt",
+   "Chuyển nhiều ảnh sang PNG, JPEG hoặc WebP cùng lúc, có thể đổi kích thước."
+  ],
+  "batch-compress": [
+   "Nén ảnh hàng loạt",
+   "Nén nhiều ảnh cùng lúc và xem dung lượng tiết kiệm được của từng ảnh."
+  ],
+  "image-optimizer": [
+   "Tối ưu ảnh",
+   "Tìm phiên bản nhẹ nhất mà vẫn đẹp của ảnh, kèm thanh trượt so sánh trước và sau."
+  ],
+  "batch-resize": [
+   "Đổi kích thước hàng loạt",
+   "Đổi kích thước nhiều ảnh theo kích thước tối đa, phần trăm hoặc số đo chính xác."
+  ],
+  "batch-rotate": [
+   "Xoay ảnh hàng loạt",
+   "Xoay hoặc lật nhiều ảnh cùng lúc."
+  ],
+  "batch-crop": [
+   "Cắt ảnh hàng loạt theo tỷ lệ",
+   "Cắt nhiều ảnh về cùng một hình dạng, như vuông hoặc 16:9."
+  ],
+  "image-transform": [
+   "Xoay, lật & cắt (hàng loạt)",
+   "Áp dụng cùng một thao tác xoay, lật và cắt cho nhiều ảnh."
+  ],
+  "batch-images": [
+   "Xử lý ảnh hàng loạt",
+   "Xoay, cắt, đổi kích thước và chuyển đổi nhiều ảnh trong một lần."
+  ],
+  "grayscale-image": [
+   "Ảnh trắng đen",
+   "Biến ảnh màu thành các sắc xám, toàn bộ hoặc một phần."
+  ],
+  "sepia-filter": [
+   "Bộ lọc sepia",
+   "Tạo cho ảnh tông nâu ấm, mang nét hoài cổ."
+  ],
+  "invert-image": [
+   "Đảo màu",
+   "Biến mỗi màu thành màu đối lập, giống như phim âm bản."
+  ],
+  "blur-image": [
+   "Làm mờ ảnh",
+   "Làm mềm ảnh với độ mờ tùy chỉnh."
+  ],
+  "sharpen-image": [
+   "Làm nét ảnh",
+   "Làm ảnh bị mềm hoặc hơi mờ trở nên sắc nét hơn."
+  ],
+  "hue-shift": [
+   "Đổi tông màu",
+   "Xoay mọi màu trong ảnh quanh vòng tròn màu."
+  ],
+  "gamma-correction": [
+   "Hiệu chỉnh gamma",
+   "Làm sáng hoặc tối vùng trung tính mà không làm cháy vùng sáng."
+  ],
+  "posterize-image": [
+   "Hiệu ứng poster",
+   "Giảm màu thành các dải phẳng để có vẻ ngoài như áp phích."
+  ],
+  "threshold-image": [
+   "Ngưỡng trắng đen",
+   "Biến mọi điểm ảnh thành đen hoặc trắng tuyệt đối, cho bản quét và khuôn tô."
+  ],
+  "solarize-image": [
+   "Hiệu ứng solarize",
+   "Đảo ngược các tông sáng nhất để tạo hiệu ứng phòng tối siêu thực."
+  ],
+  "emboss-image": [
+   "Hiệu ứng chạm nổi",
+   "Làm các cạnh nổi lên như kim loại dập."
+  ],
+  "edge-detection": [
+   "Phát hiện cạnh",
+   "Vẽ đường viền các hình khối trong ảnh."
+  ],
+  "vignette-effect": [
+   "Hiệu ứng vignette",
+   "Làm tối các góc để thu hút sự chú ý vào trung tâm."
+  ],
+  "film-grain": [
+   "Hạt phim",
+   "Thêm kết cấu phim analog cho ảnh kỹ thuật số."
+  ],
+  "duotone-generator": [
+   "Hiệu ứng duotone",
+   "Chuyển ảnh sang hai màu, từ vùng tối đến vùng sáng."
+  ],
+  "colorize-image": [
+   "Phủ màu ảnh",
+   "Nhuộm ảnh bằng một màu duy nhất."
+  ],
+  "image-pixelate": [
+   "Làm vỡ điểm ảnh",
+   "Biến ảnh thành các khối vuông lớn."
+  ],
+  "pixel-art-maker": [
+   "Tạo ảnh pixel art",
+   "Biến ảnh thành pixel art phong cách retro với bảng màu giới hạn."
+  ],
+  "photo-to-sketch": [
+   "Ảnh sang tranh chì",
+   "Biến ảnh thành bức vẽ bút chì nhẹ nhàng."
+  ],
+  "halftone-generator": [
+   "Tạo hiệu ứng halftone",
+   "Tái tạo họa tiết chấm in của báo và truyện tranh."
+  ],
+  "image-effects": [
+   "Hiệu ứng ảnh",
+   "Áp dụng một trong 21 hiệu ứng, từ duotone đến tranh chì, với cường độ tùy chỉnh."
+  ],
+  "image-filters": [
+   "Bộ lọc ảnh",
+   "Phong cách ảnh chỉ với một cú nhấp như Cinematic, Vintage, Noir và Film."
+  ],
+  "color-blindness-simulator": [
+   "Mô phỏng mù màu",
+   "Xem ảnh trông thế nào với người mù màu đỏ, mù màu lục, mù màu lam hoặc mù màu hoàn toàn."
+  ],
+  "image-color-blindness": [
+   "Kiểm tra mù màu (ảnh)",
+   "So sánh ảnh qua bốn kiểu thị giác màu đặt cạnh nhau."
+  ],
+  "screenshot-studio": [
+   "Làm đẹp ảnh chụp màn hình",
+   "Làm ảnh chụp màn hình chỉn chu hơn với khung, nền gradient, khoảng đệm và đổ bóng."
+  ],
+  "macos-window-frame": [
+   "Khung cửa sổ macOS",
+   "Đặt ảnh chụp màn hình vào cửa sổ macOS với ba nút đèn giao thông."
+  ],
+  "windows-window-frame": [
+   "Khung cửa sổ Windows",
+   "Đặt ảnh chụp màn hình vào khung cửa sổ kiểu Windows."
+  ],
+  "browser-mockup": [
+   "Mockup trình duyệt",
+   "Đặt ảnh chụp màn hình vào cửa sổ trình duyệt với địa chỉ tùy chọn."
+  ],
+  "phone-mockup": [
+   "Mockup điện thoại",
+   "Đặt ảnh chụp màn hình vào khung điện thoại hiện đại."
+  ],
+  "laptop-mockup": [
+   "Mockup laptop",
+   "Đặt ảnh chụp màn hình lên màn hình laptop."
+  ],
+  "image-border": [
+   "Thêm viền & khung ảnh",
+   "Thêm viền đơn sắc hoặc khung paspatu quanh ảnh."
+  ],
+  "rounded-corners": [
+   "Bo góc ảnh",
+   "Bo tròn các góc ảnh với phần viền trong suốt."
+  ],
+  "circle-crop": [
+   "Cắt ảnh tròn",
+   "Cắt ảnh thành hình tròn, hoàn hảo cho ảnh đại diện."
+  ],
+  "meme-generator": [
+   "Tạo meme",
+   "Thêm chữ meme kinh điển ở trên và dưới, thanh chú thích hoặc chữ tự do."
+  ],
+  "add-caption": [
+   "Thêm chú thích vào ảnh",
+   "Thêm thanh chú thích phía trên hoặc phía dưới ảnh."
+  ],
+  "add-text-to-image": [
+   "Chèn chữ vào ảnh",
+   "Đặt chữ ở bất kỳ đâu trên ảnh với phông chữ và kiểu dáng tùy chọn."
+  ],
+  "image-watermark": [
+   "Đóng dấu ảnh",
+   "Thêm hình mờ bằng chữ hoặc logo cho một hoặc nhiều ảnh."
+  ],
+  "image-combine": [
+   "Ghép ảnh",
+   "Ghép ảnh cạnh nhau, chồng lên nhau hoặc dạng lưới, có khoảng cách và màu nền."
+  ],
+  "screenshot-stitch-horizontal": [
+   "Ghép ảnh (ngang)",
+   "Ghép ảnh từ trái sang phải cùng chiều cao, không có khoảng hở."
+  ],
+  "screenshot-stitch-vertical": [
+   "Ghép ảnh chụp màn hình (dọc)",
+   "Xếp ảnh chụp màn hình từ trên xuống thành một ảnh dài."
+  ],
+  "contact-sheet": [
+   "Bảng ảnh thu nhỏ",
+   "Sắp xếp nhiều ảnh thành ảnh thu nhỏ có nhãn trên một trang."
+  ],
+  "sprite-sheet-generator": [
+   "Tạo sprite sheet",
+   "Gộp biểu tượng hoặc khung hình động vào một tệp PNG, kèm CSS và atlas JSON."
+  ],
+  "image-split": [
+   "Chia ảnh",
+   "Cắt ảnh thành lưới các ô, như lưới 3 × 3 cho Instagram."
+  ],
+  "gif-maker": [
+   "Tạo GIF",
+   "Biến một loạt ảnh thành GIF động với thời gian tùy chỉnh."
+  ],
+  "gif-frames": [
+   "Tách khung hình GIF",
+   "Xem mọi khung hình của GIF động và lưu những khung bạn muốn thành ảnh."
+  ],
+  "image-compare": [
+   "So sánh ảnh",
+   "So sánh hai ảnh bằng thanh trượt, lớp phủ hoặc bản đồ vùng thay đổi."
+  ],
+  "image-metadata": [
+   "Siêu dữ liệu ảnh",
+   "Xem máy ảnh, thông số, ngày chụp, vị trí GPS và mọi trường EXIF, XMP, IPTC của ảnh."
+  ],
+  "remove-metadata": [
+   "Xóa siêu dữ liệu",
+   "Xóa vị trí GPS, thông tin máy ảnh và ngày chụp khỏi ảnh mà không giảm chất lượng."
+  ],
+  "image-dimensions": [
+   "Kích thước ảnh",
+   "Kiểm tra chiều rộng, chiều cao, tỷ lệ khung hình và số megapixel của một hoặc nhiều ảnh."
+  ],
+  "image-viewer": [
+   "Xem ảnh",
+   "Xem ảnh với thu phóng, kéo, xoay và kích thước điểm ảnh thực, hoàn toàn riêng tư."
+  ],
+  "image-to-base64": [
+   "Ảnh sang Base64",
+   "Chuyển ảnh thành data URL hoặc đoạn mã HTML, CSS, Markdown sẵn sàng dán."
+  ],
+  "image-to-ico": [
+   "Ảnh sang ICO",
+   "Tạo biểu tượng .ico cho Windows và trình duyệt chứa nhiều kích thước."
+  ],
+  "favicon-generator": [
+   "Tạo favicon",
+   "Tạo mọi favicon mà website cần từ một logo, kèm thẻ HTML để dán."
+  ],
+  "app-icon-generator": [
+   "Tạo biểu tượng ứng dụng",
+   "Tạo biểu tượng ứng dụng iOS, Android và web ở mọi kích thước cần thiết từ một ảnh."
+  ],
+  "text-favicon": [
+   "Favicon chữ cái / emoji",
+   "Tạo favicon từ chữ cái hoặc emoji trên nền hình khối có màu."
+  ],
+  "color-extractor": [
+   "Lấy màu từ ảnh",
+   "Nhấp vào điểm ảnh bất kỳ để lấy màu dạng HEX, RGB hoặc HSL, có kính lúp."
+  ],
+  "image-palette": [
+   "Bảng màu từ ảnh",
+   "Lấy các màu chính của ảnh thành bảng màu cho CSS, Tailwind hoặc công cụ thiết kế."
+  ],
+  "image-to-ascii": [
+   "Ảnh sang ASCII art",
+   "Biến ảnh thành tranh chữ, bằng ký tự thường hoặc có màu."
+  ],
+  "remove-background": [
+   "Xóa nền đơn sắc",
+   "Làm trong suốt nền một màu, với đường viền gọn gàng."
+  ],
+  "remove-white-background": [
+   "Xóa nền trắng",
+   "Làm trong suốt nền trắng của logo hoặc ảnh sản phẩm."
+  ],
+  "green-screen-remover": [
+   "Xóa phông xanh",
+   "Tách phông xanh lá hoặc xanh dương và loại bỏ màu lem ở viền."
+  ],
+  "signature-extractor": [
+   "Tách chữ ký",
+   "Tách chữ ký trên giấy thành ảnh PNG trong suốt để dùng cho tài liệu."
+  ],
+  "image-redact": [
+   "Làm mờ & che thông tin",
+   "Làm vỡ điểm ảnh, làm mờ hoặc bôi đen khuôn mặt, biển số và thông tin cá nhân."
+  ],
+  "webcam-photo": [
+   "Chụp ảnh webcam",
+   "Chụp ảnh bằng webcam, có hẹn giờ và tùy chọn lật gương."
+  ],
+  "background-generator": [
+   "Tạo hình nền",
+   "Tạo hình nền và phông nền gradient ở mọi kích thước, kèm CSS tương ứng."
+  ],
+  "css-pattern-generator": [
+   "Tạo họa tiết CSS",
+   "Tạo sọc, chấm bi, lưới và caro bằng CSS thuần hoặc dưới dạng ảnh."
+  ],
+  "mesh-gradient-generator": [
+   "Tạo mesh gradient",
+   "Tạo mesh gradient mềm mại, hòa trộn, kèm CSS tương ứng."
+  ],
+  "noise-texture-generator": [
+   "Tạo kết cấu nhiễu",
+   "Tạo kết cấu hạt, mây và vân đá liền mạch theo màu bạn chọn."
+  ],
+  "pattern-generator": [
+   "Tạo họa tiết",
+   "Tạo họa tiết SVG liền mạch như lục giác, sóng và tam giác."
+  ],
+  "placeholder-image": [
+   "Tạo ảnh giữ chỗ",
+   "Tạo ảnh giữ chỗ ở mọi kích thước, dạng PNG, JPEG, WebP hoặc SVG."
+  ],
+  "photo-editor": [
+   "Chỉnh sửa ảnh",
+   "Điều chỉnh độ phơi sáng, màu sắc và cân bằng trắng, thêm bộ lọc, cắt hoặc xoay ảnh."
+  ],
+  "character-counter": [
+   "Đếm ký tự",
+   "Đếm ký tự có và không có khoảng trắng, kiểm tra giới hạn cho bài đăng, SMS và SEO."
+  ],
+  "line-counter": [
+   "Đếm dòng",
+   "Đếm số dòng, dòng trống và dòng dài nhất trong văn bản bất kỳ."
+  ],
+  "paragraph-counter": [
+   "Đếm đoạn văn",
+   "Đếm đoạn văn, câu và số từ mỗi đoạn."
+  ],
+  "sentence-counter": [
+   "Đếm câu",
+   "Đếm câu, xem độ dài trung bình và tìm những câu quá dài."
+  ],
+  "reading-time": [
+   "Tính thời gian đọc",
+   "Ước tính thời gian đọc và đọc thành tiếng một văn bản."
+  ],
+  "text-analyzer": [
+   "Phân tích văn bản",
+   "Mọi số liệu ở một nơi, kèm điểm dễ đọc và các từ dùng nhiều nhất."
+  ],
+  "duplicate-word-finder": [
+   "Tìm từ lặp",
+   "Tìm các từ bị lặp liền nhau như “là là” và những từ bạn lặp lại nhiều nhất."
+  ],
+  "repeated-phrase-finder": [
+   "Tìm cụm từ lặp lại",
+   "Tìm các cụm từ bạn dùng nhiều lần, từ hai từ đến cả câu."
+  ],
+  "case-converter": [
+   "Đổi kiểu chữ",
+   "Chuyển văn bản sang kiểu câu, chữ thường, CHỮ HOA, Viết Hoa Đầu Từ và nhiều kiểu khác."
+  ],
+  "fancy-text-generator": [
+   "Tạo chữ kiểu",
+   "Biến chữ thành kiểu đậm, viết tay, gothic, bong bóng và các kiểu Unicode khác để dán ở bất kỳ đâu."
+  ],
+  "bold-text-generator": [
+   "Tạo chữ in đậm",
+   "Tạo chữ đậm vẫn giữ nguyên khi dán vào bài đăng và tiểu sử."
+  ],
+  "italic-text-generator": [
+   "Tạo chữ in nghiêng",
+   "Tạo chữ nghiêng có thể dán ở bất kỳ đâu, kể cả nơi không cho định dạng."
+  ],
+  "cursive-text-generator": [
+   "Tạo chữ viết tay",
+   "Viết chữ kiểu viết tay và gothic để sao chép và dán."
+  ],
+  "bubble-text": [
+   "Chữ bong bóng",
+   "Đặt chữ cái trong hình tròn và hình vuông: chữ ⓑⓤⓑⓑⓛⓔ để sao chép và dán."
+  ],
+  "small-caps-text": [
+   "Chữ hoa nhỏ",
+   "Viết bằng chữ ꜱᴍᴀʟʟ ᴄᴀᴘꜱ hoặc chữ chỉ số trên tí hon."
+  ],
+  "strikethrough-text": [
+   "Chữ gạch ngang",
+   "Gạch ngang hoặc gạch chân chữ ở những nơi không cho định dạng."
+  ],
+  "upside-down-text": [
+   "Chữ lộn ngược",
+   "Lật ngược chữ, hoặc viết chữ theo chiều ngược lại."
+  ],
+  "fancy-to-plain-text": [
+   "Chữ kiểu sang chữ thường",
+   "Chuyển chữ đậm, viết tay, bong bóng và các chữ Unicode kiểu cách khác về văn bản bình thường."
+  ],
+  "encrypt-text": [
+   "Mã hóa văn bản",
+   "Khóa tin nhắn bằng mật khẩu với mã hóa AES-256."
+  ],
+  "decrypt-text": [
+   "Giải mã văn bản",
+   "Mở khóa tin nhắn đã được mã hóa bằng mật khẩu tại đây."
+  ],
+  "text-redactor": [
+   "Che thông tin văn bản",
+   "Ẩn email, số điện thoại, số thẻ và tên trước khi chia sẻ văn bản."
+  ],
+  "extract-emails": [
+   "Trích xuất email",
+   "Lấy mọi địa chỉ email từ văn bản bất kỳ, không trùng lặp."
+  ],
+  "extract-urls": [
+   "Trích xuất URL",
+   "Lấy mọi liên kết từ văn bản bất kỳ, hoặc chỉ tên miền."
+  ],
+  "extract-phone-numbers": [
+   "Trích xuất số điện thoại",
+   "Tìm số điện thoại trong văn bản và liệt kê theo một định dạng thống nhất."
+  ],
+  "extract-numbers": [
+   "Trích xuất số",
+   "Lấy các con số từ văn bản, kèm tổng và trung bình nếu cần."
+  ],
+  "extract-hashtags": [
+   "Trích xuất hashtag",
+   "Liệt kê mọi hashtag trong bài đăng hoặc văn bản và số lần dùng của mỗi hashtag."
+  ],
+  "extract-mentions": [
+   "Trích xuất lượt nhắc",
+   "Liệt kê mọi @mention trong bài đăng hoặc văn bản."
+  ],
+  "find-replace": [
+   "Tìm & thay thế",
+   "Thay thế từ hoặc mẫu trong văn bản, có phân biệt hoa thường và khớp nguyên từ."
+  ],
+  "remove-duplicate-lines": [
+   "Xóa dòng trùng lặp",
+   "Xóa các dòng lặp lại, giữ bản đầu tiên hoặc bản cuối cùng."
+  ],
+  "remove-empty-lines": [
+   "Xóa dòng trống",
+   "Xóa dòng trống, hoặc giữ một dòng giữa các đoạn văn."
+  ],
+  "remove-extra-spaces": [
+   "Xóa khoảng trắng thừa",
+   "Gộp khoảng trắng kép và tab thành một khoảng trắng."
+  ],
+  "trim-whitespace": [
+   "Cắt khoảng trắng đầu cuối",
+   "Xóa khoảng trắng và tab ở đầu và cuối mỗi dòng."
+  ],
+  "text-cleaner": [
+   "Làm sạch văn bản",
+   "Làm sạch văn bản dán từ PDF, Word hoặc web: ký tự vô hình, khoảng trắng lạ và dòng trống thừa."
+  ],
+  "smart-quotes": [
+   "Đổi dấu ngoặc cong sang thẳng",
+   "Chuyển dấu ngoặc kép cong và gạch ngang thành dạng thường, hoặc ngược lại."
+  ],
+  "sort-lines": [
+   "Sắp xếp dòng",
+   "Sắp xếp các dòng theo bảng chữ cái, theo số hoặc theo độ dài."
+  ],
+  "reverse-lines": [
+   "Đảo ngược dòng",
+   "Đảo thứ tự các dòng, các từ trong mỗi dòng hoặc các chữ cái."
+  ],
+  "shuffle-lines": [
+   "Xáo trộn dòng",
+   "Sắp xếp các dòng theo thứ tự ngẫu nhiên, cho bốc thăm, câu đố và danh sách."
+  ],
+  "line-numbers": [
+   "Đánh số dòng",
+   "Thêm số vào đầu mỗi dòng, hoặc xóa chúng đi."
+  ],
+  "strip-html-tags": [
+   "Xóa thẻ HTML",
+   "Xóa thẻ HTML và giữ lại văn bản thuần dễ đọc."
+  ],
+  "html-to-markdown": [
+   "HTML sang Markdown",
+   "Chuyển HTML, kể cả bảng và mã, thành Markdown gọn gàng."
+  ],
+  "markdown-to-html": [
+   "Markdown sang HTML",
+   "Chuyển Markdown thành HTML, dạng đoạn mã hoặc trang đầy đủ."
+  ],
+  "markdown-editor": [
+   "Trình soạn Markdown",
+   "Viết Markdown với thanh công cụ và xem trước trực tiếp. Bản nháp luôn ở trên thiết bị này."
+  ],
+  "markdown-preview": [
+   "Xem trước Markdown",
+   "Dán Markdown và xem kết quả hiển thị, có hỗ trợ bảng và danh sách việc cần làm."
+  ],
+  "markdown-formatter": [
+   "Định dạng Markdown",
+   "Làm gọn Markdown: danh sách nhất quán, bảng thẳng hàng và khoảng cách sạch sẽ."
+  ],
+  "markdown-toc": [
+   "Tạo mục lục Markdown",
+   "Tạo mục lục có liên kết từ các tiêu đề của tài liệu Markdown."
+  ],
+  "markdown-link-extractor": [
+   "Trích xuất liên kết Markdown",
+   "Liệt kê mọi liên kết và hình ảnh trong tài liệu Markdown."
+  ],
+  "markdown-diff": [
+   "So sánh Markdown",
+   "So sánh hai tài liệu Markdown, có tùy chọn bỏ qua thay đổi định dạng."
+  ],
+  "text-diff": [
+   "So sánh văn bản",
+   "So sánh hai văn bản và xem những gì đã thay đổi, theo từng dòng và từng từ."
+  ],
+  "lorem-ipsum": [
+   "Tạo Lorem Ipsum",
+   "Tạo văn bản giữ chỗ theo đoạn, câu, từ hoặc mục danh sách."
+  ],
+  "unit-converter": [
+   "Chuyển đổi đơn vị",
+   "Chuyển đổi độ dài, khối lượng, thể tích, nhiệt độ, năng lượng, áp suất và nhiều hơn nữa cùng lúc."
+  ],
+  "length-converter": [
+   "Chuyển đổi độ dài",
+   "Chuyển đổi giữa mét, feet, inch, dặm và mọi đơn vị độ dài khác."
+  ],
+  "area-converter": [
+   "Chuyển đổi diện tích",
+   "Chuyển đổi mét vuông, feet vuông, mẫu Anh, hecta và nhiều đơn vị khác."
+  ],
+  "volume-converter": [
+   "Chuyển đổi thể tích",
+   "Chuyển đổi lít, gallon, cốc, ounce chất lỏng và đơn vị khối."
+  ],
+  "weight-converter": [
+   "Chuyển đổi khối lượng",
+   "Chuyển đổi kilôgam, pound, ounce, stone và tấn."
+  ],
+  "speed-converter": [
+   "Chuyển đổi tốc độ",
+   "Chuyển đổi km/h, mph, hải lý/giờ, mét/giây và Mach."
+  ],
+  "temperature-converter": [
+   "Chuyển đổi nhiệt độ",
+   "Chuyển đổi độ C, độ F, Kelvin và Rankine."
+  ],
+  "bytes-converter": [
+   "Chuyển đổi byte",
+   "Chuyển đổi byte, KB, MB, GB, TB và các dạng hệ 1024 KiB, MiB, GiB."
+  ],
+  "add-days": [
+   "Cộng / trừ ngày",
+   "Tìm ngày cách một số ngày, ngày làm việc, tuần, tháng hoặc năm."
+  ],
+  "age-calculator": [
+   "Tính tuổi",
+   "Tính tuổi chính xác theo năm, tháng, ngày và số ngày đến sinh nhật tiếp theo."
+  ],
+  "date-difference": [
+   "Tính khoảng cách ngày",
+   "Đếm số ngày, tuần, tháng và năm giữa hai ngày."
+  ],
+  "working-days": [
+   "Tính ngày làm việc",
+   "Đếm số ngày làm việc giữa hai ngày, bỏ qua cuối tuần và ngày nghỉ của bạn."
+  ],
+  "duration-calculator": [
+   "Tính khoảng thời gian",
+   "Tìm khoảng thời gian giữa hai mốc ngày giờ theo ngày, giờ và phút."
+  ],
+  "time-calculator": [
+   "Tính giờ",
+   "Cộng và trừ giờ, phút, giây, như 1:45 + 2h 30m."
+  ],
+  "week-number": [
+   "Số tuần",
+   "Tìm số tuần ISO của ngày bất kỳ, kèm các ngày trong tuần đó."
+  ],
+  "iso-8601-formatter": [
+   "Định dạng ISO 8601",
+   "Viết ngày giờ theo định dạng ISO 8601, RFC 2822, tuần, thứ tự ngày và Unix."
+  ],
+  "relative-time": [
+   "Thời gian tương đối",
+   "Chuyển một ngày thành “3 ngày trước” hoặc “2 giờ nữa”, bằng nhiều ngôn ngữ."
+  ],
+  "average-calculator": [
+   "Tính trung bình",
+   "Tìm trung bình, trung vị, yếu vị, khoảng biến thiên và độ lệch chuẩn của một dãy số."
+  ],
+  "weighted-average": [
+   "Trung bình có trọng số",
+   "Tính trung bình các giá trị có mức quan trọng khác nhau, như điểm có hệ số."
+  ],
+  "exponent-calculator": [
+   "Tính lũy thừa & căn",
+   "Nâng số lên lũy thừa bất kỳ hoặc khai căn bậc bất kỳ, cho kết quả lớn chính xác."
+  ],
+  "factorial-calculator": [
+   "Tính giai thừa",
+   "Tính n! chính xác, kể cả với số hàng nghìn."
+  ],
+  "fraction-calculator": [
+   "Tính phân số",
+   "Cộng, trừ, nhân, chia phân số và hỗn số."
+  ],
+  "gcd-lcm": [
+   "Tính ƯCLN & BCNN",
+   "Tìm ước chung lớn nhất và bội chung nhỏ nhất, kèm phân tích thừa số nguyên tố."
+  ],
+  "logarithm-calculator": [
+   "Tính logarit",
+   "Tính logarit cơ số 10, e, 2 hoặc cơ số bất kỳ."
+  ],
+  "modulo-calculator": [
+   "Tính phép chia lấy dư",
+   "Tính a mod n, kèm cách xử lý số âm khác nhau giữa các ngôn ngữ lập trình."
+  ],
+  "percentage-calculator": [
+   "Tính phần trăm",
+   "Giải mọi bài toán phần trăm: X% của Y, X là bao nhiêu phần trăm của Y và nhiều hơn nữa."
+  ],
+  "percentage-change": [
+   "Tính phần trăm thay đổi",
+   "Tìm phần trăm tăng hoặc giảm giữa hai giá trị."
+  ],
+  "prime-checker": [
+   "Kiểm tra số nguyên tố",
+   "Kiểm tra một số có phải số nguyên tố không và xem các thừa số nguyên tố, tối đa 40 chữ số."
+  ],
+  "proportion-calculator": [
+   "Tính tỷ lệ thức",
+   "Giải A : B = C : x để tìm giá trị còn thiếu."
+  ],
+  "quadratic-solver": [
+   "Giải phương trình bậc hai",
+   "Giải ax² + bx + c = 0, với nghiệm thực hoặc phức và đỉnh parabol."
+  ],
+  "ratio-calculator": [
+   "Tính tỷ số",
+   "Rút gọn tỷ số và quy đổi sang giá trị mới."
+  ],
+  "roman-numerals": [
+   "Chuyển đổi số La Mã",
+   "Chuyển số sang số La Mã và ngược lại, hiển thị từng bước."
+  ],
+  "number-to-words": [
+   "Số thành chữ",
+   "Viết bất kỳ số nào bằng chữ tiếng Anh, dạng số đếm hoặc số thứ tự, theo kiểu million hoặc lakh."
+  ],
+  "amount-in-words": [
+   "Số tiền bằng chữ (viết séc)",
+   "Viết số tiền bằng chữ cho séc, với nhiều loại tiền tệ."
+  ],
+  "emi-calculator": [
+   "Tính khoản trả góp (EMI)",
+   "Tính khoản trả góp hằng tháng, tổng tiền lãi và dư nợ hằng năm của khoản vay."
+  ],
+  "loan-calculator": [
+   "Tính khoản vay",
+   "Xem khoản trả hằng tháng, tổng tiền lãi của khoản vay và số tiền tiết kiệm khi trả thêm."
+  ],
+  "mortgage-calculator": [
+   "Tính vay mua nhà",
+   "Ước tính toàn bộ chi phí hằng tháng của khoản vay mua nhà, gồm thuế, bảo hiểm và PMI."
+  ],
+  "compound-interest": [
+   "Lãi kép",
+   "Xem tiền tiết kiệm tăng trưởng thế nào với lãi kép và khoản góp hằng tháng."
+  ],
+  "simple-interest": [
+   "Lãi đơn",
+   "Tính lãi đơn và tổng số tiền."
+  ],
+  "sip-calculator": [
+   "Tính đầu tư định kỳ (SIP)",
+   "Ước tính khoản đầu tư hằng tháng (SIP) có thể tăng đến đâu, có tùy chọn tăng mức góp hằng năm."
+  ],
+  "cagr-calculator": [
+   "Tính CAGR",
+   "Tìm tốc độ tăng trưởng kép hằng năm giữa hai giá trị."
+  ],
+  "inflation-calculator": [
+   "Tính lạm phát",
+   "Xem giá trị tiền trong tương lai, hoặc một khoản tiền tương lai đáng giá bao nhiêu hôm nay."
+  ],
+  "roi-calculator": [
+   "Tính ROI",
+   "Tính tỷ suất hoàn vốn, tổng cộng và theo năm."
+  ],
+  "rule-of-72": [
+   "Quy tắc 72",
+   "Ước tính thời gian để tiền tăng gấp đôi với một mức lợi nhuận, hoặc mức lợi nhuận bạn cần."
+  ],
+  "savings-goal": [
+   "Tính mục tiêu tiết kiệm",
+   "Tìm số tiền cần tiết kiệm mỗi tháng để đạt mục tiêu đúng hạn."
+  ],
+  "salary-calculator": [
+   "Lương theo giờ ↔ theo năm",
+   "Quy đổi lương giữa theo giờ, ngày, tuần, tháng và năm."
+  ],
+  "discount-calculator": [
+   "Tính giảm giá",
+   "Tìm giá sau giảm và số tiền tiết kiệm, với giảm giá chồng và thuế."
+  ],
+  "tip-calculator": [
+   "Tính tiền tip",
+   "Tính tiền tip và chia hóa đơn cho mọi người."
+  ],
+  "split-bill": [
+   "Chia hóa đơn",
+   "Chia hóa đơn theo món mỗi người gọi, chia đều thuế, tip và món dùng chung."
+  ],
+  "unit-price": [
+   "So sánh đơn giá",
+   "So sánh giá theo gam, lít hoặc sản phẩm để tìm lựa chọn hời nhất."
+  ],
+  "vat-calculator": [
+   "Tính VAT / GST / thuế bán hàng",
+   "Cộng thuế vào giá hoặc tách thuế khỏi tổng tiền."
+  ],
+  "freelance-rate-calculator": [
+   "Tính giá freelance",
+   "Tìm mức giá theo giờ và theo ngày bạn cần để đạt thu nhập mong muốn."
+  ],
+  "electricity-cost-calculator": [
+   "Tính tiền điện",
+   "Tìm chi phí vận hành một thiết bị theo ngày, tháng và năm."
+  ],
+  "fuel-cost-calculator": [
+   "Tính chi phí nhiên liệu",
+   "Ước tính chi phí nhiên liệu cho chuyến đi theo km hoặc dặm."
+  ],
+  "bmi-calculator": [
+   "Tính BMI",
+   "Tính chỉ số khối cơ thể theo đơn vị mét hoặc đơn vị Mỹ, kèm khoảng cân nặng khỏe mạnh."
+  ],
+  "calorie-calculator": [
+   "Tính calo (TDEE)",
+   "Ước tính lượng calo bạn đốt mỗi ngày và mục tiêu để giảm hoặc tăng cân."
+  ],
+  "pace-calculator": [
+   "Tính tốc độ chạy",
+   "Tìm pace mỗi km và mỗi dặm, kèm thời gian dự đoán từ 5K đến marathon."
+  ],
+  "resolution-calculator": [
+   "Tính độ phân giải",
+   "Tìm tỷ lệ khung hình, megapixel, kích thước in và mật độ điểm ảnh từ độ phân giải."
+  ],
+  "qr-generator": [
+   "Tạo mã QR",
+   "Tạo mã QR cho liên kết, văn bản, email, điện thoại, SMS và địa điểm, với màu sắc và logo của bạn."
+  ],
+  "vcard-qr": [
+   "Mã QR danh bạ (vCard)",
+   "Biến thông tin liên hệ thành mã QR lưu thẳng vào danh bạ điện thoại."
+  ],
+  "wifi-qr": [
+   "Mã QR Wi-Fi",
+   "Tạo mã QR để khách quét và kết nối Wi-Fi, kèm thẻ in sẵn."
+  ],
+  "qr-scanner": [
+   "Quét mã QR",
+   "Quét mã QR bằng camera hoặc từ ảnh, ảnh chụp màn hình."
+  ],
+  "barcode-generator": [
+   "Tạo mã vạch",
+   "Tạo mã vạch Code 128, EAN, UPC, Code 39, ITF-14 và ISBN dạng PNG hoặc SVG."
+  ],
+  "ean-barcode": [
+   "Mã vạch EAN-13",
+   "Tạo mã vạch sản phẩm EAN-13, tự động tính số kiểm tra."
+  ],
+  "upc-barcode": [
+   "Mã vạch UPC-A",
+   "Tạo mã vạch sản phẩm UPC-A cho Mỹ và Canada, có thêm số kiểm tra."
+  ],
+  "timer": [
+   "Hẹn giờ đếm ngược",
+   "Bộ hẹn giờ có cài đặt sẵn, chuông báo và thông báo khi hết giờ."
+  ],
+  "countdown-timer": [
+   "Đếm ngược",
+   "Đếm ngược số ngày, giờ và phút đến một ngày hoặc sự kiện bất kỳ."
+  ],
+  "stopwatch": [
+   "Đồng hồ bấm giờ",
+   "Đồng hồ bấm giờ chính xác với vòng chạy, lượt nhanh nhất, chậm nhất và phím tắt."
+  ],
+  "pomodoro-timer": [
+   "Đồng hồ Pomodoro",
+   "Tập trung theo phiên hẹn giờ với nghỉ ngắn, nghỉ dài và chuông báo giữa các phiên."
+  ],
+  "world-clock": [
+   "Đồng hồ thế giới",
+   "Xem giờ ở các thành phố trên thế giới, biết ngay đang ngày hay đêm."
+  ],
+  "timezone-converter": [
+   "Chuyển đổi múi giờ",
+   "Quy đổi giờ giữa các múi giờ và tìm khung giờ họp phù hợp với mọi nơi."
+  ],
+  "metronome": [
+   "Máy đếm nhịp",
+   "Máy đếm nhịp ổn định với gõ nhịp, nhấn phách và chia nhịp."
+  ],
+  "noise-generator": [
+   "Tiếng ồn trắng / hồng / nâu",
+   "Phát tiếng ồn trắng, hồng hoặc nâu để tập trung hay ngủ ngon, có hẹn giờ tắt."
+  ],
+  "tone-generator": [
+   "Tạo âm thanh tần số",
+   "Phát âm ở tần số bất kỳ, với nốt nhạc và dạng sóng."
+  ],
+  "dice-roller": [
+   "Gieo xúc xắc & tung đồng xu",
+   "Gieo xúc xắc bất kỳ theo ký hiệu như 2d6+3, hoặc tung đồng xu."
+  ],
+  "random-number": [
+   "Tạo số ngẫu nhiên",
+   "Bốc số ngẫu nhiên trong khoảng bất kỳ, có hoặc không lặp lại."
+  ],
+  "random-picker": [
+   "Chọn ngẫu nhiên",
+   "Chọn người thắng từ danh sách, chia người thành đội hoặc xáo trộn danh sách."
+  ],
+  "random-name": [
+   "Tạo tên ngẫu nhiên",
+   "Tạo họ và tên ngẫu nhiên từ nhiều nền văn hóa."
+  ],
+  "random-color": [
+   "Tạo màu ngẫu nhiên",
+   "Tạo màu và bảng màu ngẫu nhiên, khóa lại những màu bạn thích."
+  ],
+  "scientific-calculator": [
+   "Máy tính khoa học",
+   "Máy tính khoa học với lượng giác, logarit, lũy thừa và lịch sử."
+  ],
+  "scientific-calculator-pro": [
+   "Máy tính khoa học Pro",
+   "Máy tính khoa học đầy đủ: lượng giác ngược và hyperbolic, bộ nhớ, hằng số, định dạng số và lịch sử."
+  ],
+  "csv-analyzer": [
+   "Phân tích CSV",
+   "Phân tích từng cột: kiểu dữ liệu, giá trị thiếu, số giá trị duy nhất, khoảng giá trị và giá trị ngoại lai."
+  ],
+  "csv-chart": [
+   "Biểu đồ CSV",
+   "Biến dữ liệu CSV thành biểu đồ cột, thanh, đường hoặc phân tán và lưu thành PNG hoặc SVG."
+  ],
+  "csv-studio": [
+   "CSV Studio",
+   "Sửa CSV trong lưới giống bảng tính: đổi ô, đổi tên và sắp xếp cột, thêm hoặc xóa dòng."
+  ],
+  "csv-cleaner": [
+   "Làm sạch CSV",
+   "Cắt khoảng trắng, xóa dòng và cột trống, sửa số và chuẩn hóa tên cột."
+  ],
+  "csv-duplicates": [
+   "Tìm dòng trùng lặp",
+   "Tìm và xóa dòng trùng lặp, so sánh cả dòng hoặc các cột bạn chọn."
+  ],
+  "csv-missing": [
+   "Phân tích giá trị thiếu",
+   "Xem mỗi cột thiếu bao nhiêu giá trị, rồi điền vào hoặc loại bỏ."
+  ],
+  "csv-sort-filter": [
+   "Sắp xếp & lọc dữ liệu",
+   "Sắp xếp theo nhiều cột và chỉ giữ các dòng khớp với bộ lọc."
+  ],
+  "csv-split-column": [
+   "Tách cột",
+   "Tách một cột thành nhiều cột, như họ tên đầy đủ thành họ và tên."
+  ],
+  "csv-merge-columns": [
+   "Gộp cột",
+   "Gộp các cột thành một bằng ký tự phân cách hoặc mẫu."
+  ],
+  "csv-formatter": [
+   "Định dạng CSV",
+   "Viết lại CSV với dấu ngoặc và ký tự xuống dòng nhất quán, hoặc thành bảng căn thẳng hay bảng Markdown."
+  ],
+  "csv-delimiter-converter": [
+   "Đổi ký tự phân cách CSV",
+   "Chuyển giữa dấu phẩy, chấm phẩy, tab và gạch đứng."
+  ],
+  "csv-to-tsv": [
+   "CSV sang TSV",
+   "Chuyển giá trị phân cách bằng dấu phẩy thành phân cách bằng tab."
+  ],
+  "tsv-to-csv": [
+   "TSV sang CSV",
+   "Chuyển giá trị phân cách bằng tab, hoặc ô sao chép từ bảng tính, sang CSV."
+  ],
+  "statistics-calculator": [
+   "Máy tính thống kê",
+   "Trung bình, trung vị, yếu vị, tứ phân vị, độ lệch chuẩn, độ lệch, khoảng tin cậy và giá trị ngoại lai."
+  ],
+  "standard-deviation": [
+   "Tính độ lệch chuẩn",
+   "Tính độ lệch chuẩn và phương sai của mẫu hoặc tổng thể, từng bước một."
+  ],
+  "percentile-calculator": [
+   "Tính phân vị",
+   "Tìm phân vị bất kỳ của một dãy số, hoặc thứ hạng phân vị của một giá trị."
+  ],
+  "camel-case": [
+   "camelCase",
+   "Chuyển tên và cụm từ sang camelCase, mỗi dòng một mục."
+  ],
+  "pascal-case": [
+   "PascalCase",
+   "Chuyển tên và cụm từ sang PascalCase cho class và type."
+  ],
+  "snake-case": [
+   "snake_case",
+   "Chuyển tên và cụm từ sang snake_case."
+  ],
+  "constant-case": [
+   "CONSTANT_CASE",
+   "Chuyển tên sang CONSTANT_CASE cho hằng số và biến môi trường."
+  ],
+  "kebab-case": [
+   "kebab-case",
+   "Chuyển tên và cụm từ sang kebab-case cho URL và CSS."
+  ],
+  "dot-case": [
+   "dot.case",
+   "Chuyển tên sang dot.case cho khóa cấu hình."
+  ],
+  "path-case": [
+   "path/case",
+   "Chuyển tên sang path/case cho đường dẫn tệp và route."
+  ],
+  "title-case": [
+   "Viết Hoa Đầu Từ",
+   "Viết hoa tiêu đề đúng cách, giữ đúng các từ ngắn và từ viết tắt."
+  ],
+  "sentence-case": [
+   "Viết hoa đầu câu",
+   "Sửa văn bản viết toàn chữ hoa: chuyển về chữ thường, viết hoa đầu mỗi câu."
+  ],
+  "uppercase": [
+   "CHỮ HOA",
+   "Chuyển toàn bộ văn bản sang chữ hoa."
+  ],
+  "lowercase": [
+   "chữ thường",
+   "Chuyển toàn bộ văn bản sang chữ thường."
+  ],
+  "slug-generator": [
+   "Tạo slug",
+   "Biến tiêu đề thành slug URL gọn gàng, bỏ dấu và ký hiệu."
+  ],
+  "ascii-converter": [
+   "Văn bản ⇄ mã ASCII",
+   "Chuyển văn bản thành mã ký tự hệ thập phân hoặc hex, và ngược lại."
+  ],
+  "binary-converter": [
+   "Văn bản ⇄ nhị phân",
+   "Chuyển văn bản thành byte nhị phân và ngược lại, hỗ trợ đầy đủ Unicode."
+  ],
+  "octal-converter": [
+   "Văn bản ⇄ bát phân",
+   "Chuyển văn bản thành byte bát phân và ngược lại."
+  ],
+  "hex-encoder": [
+   "Mã hóa hex",
+   "Chuyển văn bản thành byte thập lục phân, với ký tự phân cách tùy chọn."
+  ],
+  "hex-decoder": [
+   "Giải mã hex",
+   "Chuyển byte thập lục phân trở lại văn bản dễ đọc."
+  ],
+  "base32-encoder": [
+   "Mã hóa / giải mã Base32",
+   "Mã hóa văn bản sang Base32 (RFC 4648) hoặc giải mã ngược lại."
+  ],
+  "code-point-converter": [
+   "Văn bản ⇄ điểm mã Unicode",
+   "Hiển thị điểm mã U+ của từng ký tự, hoặc chuyển điểm mã thành văn bản."
+  ],
+  "unicode-converter": [
+   "Chuyển đổi escape Unicode",
+   "Escape và unescape Unicode cho JavaScript, JSON, Python, CSS hoặc HTML."
+  ],
+  "html-entities": [
+   "Mã hóa HTML",
+   "Escape văn bản để dùng an toàn trong HTML, với thực thể dạng tên hoặc dạng số."
+  ],
+  "html-decode": [
+   "Giải mã HTML",
+   "Chuyển thực thể HTML như &amp; và &eacute; trở lại thành ký tự."
+  ],
+  "rot13": [
+   "ROT13",
+   "Mã hóa hoặc giải mã văn bản ROT13 và ROT47."
+  ],
+  "morse-code": [
+   "Dịch mã Morse",
+   "Dịch văn bản sang mã Morse và ngược lại, tự nhận biết chiều dịch."
+  ],
+  "regex-escape": [
+   "Escape regex",
+   "Escape ký tự đặc biệt để văn bản khớp nguyên văn trong biểu thức chính quy."
+  ],
+  "json-escape": [
+   "Escape JSON",
+   "Escape văn bản để dùng bên trong chuỗi JSON."
+  ],
+  "json-unescape": [
+   "Unescape JSON",
+   "Chuyển chuỗi JSON đã escape trở lại văn bản thuần."
+  ],
+  "json-minifier": [
+   "Rút gọn JSON",
+   "Xóa mọi khoảng trắng khỏi JSON để có dung lượng nhỏ nhất."
+  ],
+  "json-sort-keys": [
+   "Sắp xếp khóa JSON",
+   "Sắp xếp các khóa của mọi đối tượng JSON theo bảng chữ cái."
+  ],
+  "json-flatten": [
+   "Làm phẳng JSON",
+   "Làm phẳng JSON lồng nhau thành khóa một cấp như user.address.city."
+  ],
+  "json-unflatten": [
+   "Khôi phục JSON lồng nhau",
+   "Dựng lại JSON lồng nhau từ các khóa có dấu chấm như user.address.city."
+  ],
+  "json-validator": [
+   "Kiểm tra JSON",
+   "Kiểm tra JSON có hợp lệ không và xem chính xác vị trí lỗi."
+  ],
+  "json-to-typescript": [
+   "JSON sang TypeScript",
+   "Tạo interface hoặc type TypeScript từ JSON mẫu."
+  ],
+  "json-schema": [
+   "Tạo JSON Schema",
+   "Tạo JSON Schema từ JSON mẫu, kèm khóa bắt buộc và định dạng."
+  ],
+  "yaml-json": [
+   "YAML ⇄ JSON",
+   "Chuyển YAML sang JSON hoặc JSON sang YAML."
+  ],
+  "json-to-sql": [
+   "JSON sang SQL INSERT",
+   "Biến bản ghi JSON thành câu lệnh SQL INSERT, có tùy chọn CREATE TABLE."
+  ],
+  "csv-to-sql": [
+   "CSV sang SQL INSERT",
+   "Biến tệp CSV thành câu lệnh SQL INSERT, tự nhận diện kiểu cột."
+  ],
+  "sql-in-clause": [
+   "Tạo mệnh đề SQL IN",
+   "Biến danh sách giá trị thành mệnh đề SQL IN (...)."
+  ],
+  "css-formatter": [
+   "Định dạng CSS",
+   "Định dạng CSS đã rút gọn hoặc lộn xộn thành các quy tắc gọn gàng, dễ đọc."
+  ],
+  "css-minifier": [
+   "Rút gọn CSS",
+   "Thu nhỏ CSS bằng cách xóa chú thích và khoảng trắng một cách an toàn."
+  ],
+  "html-formatter": [
+   "Định dạng HTML",
+   "Thụt lề và làm gọn HTML để dễ đọc cấu trúc."
+  ],
+  "html-minifier": [
+   "Rút gọn HTML",
+   "Thu nhỏ HTML bằng cách xóa chú thích và khoảng trắng thừa."
+  ],
+  "xml-formatter": [
+   "Định dạng XML",
+   "Thụt lề XML cho dễ đọc, sau khi kiểm tra XML hợp lệ."
+  ],
+  "xml-validator": [
+   "Kiểm tra XML",
+   "Kiểm tra XML có đúng cú pháp không và tìm dòng bị lỗi."
+  ],
+  "yaml-formatter": [
+   "Định dạng YAML",
+   "Thụt lề lại và làm gọn YAML mà vẫn giữ chú thích."
+  ],
+  "sql-formatter": [
+   "Định dạng SQL",
+   "Định dạng truy vấn SQL cho PostgreSQL, MySQL, SQL Server và nhiều hệ khác."
+  ],
+  "sql-minifier": [
+   "Rút gọn SQL",
+   "Nén SQL vào ít dòng nhất có thể mà không động đến chuỗi."
+  ],
+  "uuid-generator": [
+   "Tạo UUID",
+   "Tạo hàng loạt UUID (v4 ngẫu nhiên hoặc v7 sắp xếp theo thời gian)."
+  ],
+  "nanoid-generator": [
+   "Tạo Nano ID",
+   "Tạo ID duy nhất ngắn, an toàn cho URL, với độ dài và bảng ký tự tùy chọn."
+  ],
+  "random-string": [
+   "Tạo chuỗi ngẫu nhiên",
+   "Tạo chuỗi ngẫu nhiên với ký tự và độ dài bạn chọn."
+  ],
+  "secret-generator": [
+   "Tạo khóa bí mật",
+   "Tạo khóa bí mật mạnh cho JWT, phiên đăng nhập và token API."
+  ],
+  "rsa-key-generator": [
+   "Tạo khóa RSA",
+   "Tạo cặp khóa RSA (2048–4096 bit) dạng PEM hoặc JWK."
+  ],
+  "ssh-key-generator": [
+   "Tạo khóa SSH",
+   "Tạo khóa SSH Ed25519 hoặc RSA theo định dạng OpenSSH."
+  ],
+  "key-pair-generator": [
+   "Tạo cặp khóa",
+   "Tạo cặp khóa ECDSA, Ed25519 hoặc RSA dạng PEM hoặc JWK."
+  ],
+  "jwt-generator": [
+   "Tạo / ký JWT",
+   "Tạo và ký JWT bằng HS256, RS256 hoặc ES256, và xác minh chữ ký."
+  ],
+  "totp-generator": [
+   "Tạo mã 2FA (TOTP)",
+   "Hiển thị mã 2FA trực tiếp từ khóa bí mật, tạo khóa thử nghiệm và liên kết thiết lập."
+  ],
+  "file-hash": [
+   "Hash / checksum tệp",
+   "Lấy checksum MD5, SHA-1, SHA-256 và SHA-512 của tệp và so sánh chúng."
+  ],
+  "hash-generator": [
+   "Tạo hash",
+   "Băm văn bản bằng MD5, SHA-1, SHA-256, SHA-512, CRC32 hoặc HMAC."
+  ],
+  "jwt-decoder": [
+   "Giải mã JWT",
+   "Giải mã JWT để đọc header, claim và thời hạn."
+  ],
+  "regex-tester": [
+   "Kiểm thử regex",
+   "Kiểm thử biểu thức chính quy với tô sáng trực tiếp, nhóm và thay thế."
+  ],
+  "regex-library": [
+   "Mẫu regex",
+   "Biểu thức chính quy có sẵn, đã kiểm thử cho email, URL, ngày tháng, IP và nhiều hơn nữa."
+  ],
+  "regex-match-extractor": [
+   "Trích xuất kết quả regex",
+   "Lấy mọi kết quả khớp của biểu thức chính quy từ văn bản."
+  ],
+  "regex-splitter": [
+   "Tách văn bản bằng regex",
+   "Tách văn bản thành các dòng, dùng biểu thức chính quy làm ký tự phân cách."
+  ],
+  "url-parser": [
+   "Phân tích URL",
+   "Tách URL thành giao thức, máy chủ, đường dẫn, tham số truy vấn và fragment."
+  ],
+  "query-string-parser": [
+   "Phân tích query string",
+   "Chuyển query string của URL thành JSON dễ đọc."
+  ],
+  "query-string-builder": [
+   "Tạo query string",
+   "Tạo URL với tham số truy vấn được mã hóa đúng."
+  ],
+  "url-cleaner": [
+   "Làm sạch URL",
+   "Xóa tham số theo dõi như utm_, fbclid và gclid khỏi liên kết."
+  ],
+  "utm-cleaner": [
+   "Xóa tham số UTM",
+   "Chỉ xóa các tham số utm_ khỏi liên kết."
+  ],
+  "utm-builder": [
+   "Tạo liên kết UTM",
+   "Tạo liên kết theo dõi chiến dịch với utm_source, utm_medium và utm_campaign."
+  ],
+  "github-url-parser": [
+   "Phân tích URL GitHub",
+   "Lấy chủ sở hữu, repo, nhánh và đường dẫn từ bất kỳ URL GitHub nào, kèm liên kết clone và raw."
+  ],
+  "ip-converter": [
+   "Chuyển đổi địa chỉ IP",
+   "Chuyển địa chỉ IPv4 sang dạng số nguyên, hex, nhị phân và IPv6."
+  ],
+  "subnet-calculator": [
+   "Tính subnet / CIDR",
+   "Lấy địa chỉ mạng, mặt nạ, broadcast và dải host của một subnet."
+  ],
+  "cidr-splitter": [
+   "Chia subnet",
+   "Chia một mạng thành các subnet nhỏ hơn bằng nhau."
+  ],
+  "ip-range-to-cidr": [
+   "Dải IP sang CIDR",
+   "Chuyển dải IP từ đầu đến cuối thành danh sách khối CIDR ngắn nhất."
+  ],
+  "ipv6-calculator": [
+   "Tính IPv6",
+   "Mở rộng, rút gọn và phân tích địa chỉ và tiền tố IPv6."
+  ],
+  "timestamp-converter": [
+   "Chuyển đổi timestamp",
+   "Chuyển đổi giữa Unix timestamp, ISO 8601 và ngày giờ ở mọi múi giờ."
+  ],
+  "unix-timestamp": [
+   "Unix timestamp",
+   "Xem Unix timestamp hiện tại theo thời gian thực và chuyển bất kỳ timestamp nào thành ngày giờ."
+  ],
+  "cron-helper": [
+   "Trợ lý biểu thức cron",
+   "Giải thích biểu thức cron bằng ngôn ngữ dễ hiểu và liệt kê các lần chạy tiếp theo."
+  ],
+  "semver-parser": [
+   "Phân tích SemVer",
+   "Tách số phiên bản thành major, minor, patch, pre-release và build."
+  ],
+  "semver-calculator": [
+   "Máy tính SemVer",
+   "Sắp xếp phiên bản, kiểm tra với các khoảng như ^1.2 và xem các phiên bản tiếp theo."
+  ],
+  "curl-generator": [
+   "Tạo lệnh cURL",
+   "Tạo lệnh cURL từ biểu mẫu: phương thức, URL, header, xác thực và body."
+  ],
+  "fetch-generator": [
+   "Tạo mã fetch()",
+   "Tạo mã JavaScript fetch() cho một yêu cầu HTTP."
+  ],
+  "axios-generator": [
+   "Tạo mã Axios",
+   "Tạo mã Axios cho một yêu cầu HTTP."
+  ],
+  "httpie-generator": [
+   "Tạo lệnh HTTPie",
+   "Tạo lệnh HTTPie cho một yêu cầu HTTP."
+  ],
+  "curl-converter": [
+   "Chuyển đổi cURL",
+   "Chuyển lệnh cURL thành mã fetch, Axios, Python requests hoặc HTTPie."
+  ],
+  "http-client": [
+   "HTTP Client",
+   "Gửi yêu cầu HTTP từ trình duyệt và kiểm tra phản hồi."
+  ],
+  "html-playground": [
+   "Sân chơi HTML / CSS / JS",
+   "Viết HTML, CSS và JavaScript với bản xem trước trực tiếp trong sandbox và console."
+  ],
+  "javascript-playground": [
+   "Sân chơi JavaScript",
+   "Chạy JavaScript trong sandbox an toàn và xem kết quả console."
+  ],
+  "json-viewer": [
+   "Xem JSON",
+   "Khám phá JSON dạng cây thu gọn được, có tìm kiếm và sao chép đường dẫn."
+  ],
+  "json-studio": [
+   "JSON Studio",
+   "Sửa, định dạng, rút gọn, sắp xếp, khám phá và truy vấn JSON ở cùng một nơi."
+  ],
+  "json-diff": [
+   "So sánh JSON",
+   "So sánh hai tài liệu JSON và liệt kê mọi giá trị được thêm, xóa hoặc thay đổi."
+  ],
+  "json-path": [
+   "Kiểm thử JSONPath",
+   "Kiểm thử biểu thức JSONPath, kể cả bộ lọc, trên JSON của bạn."
+  ],
+  "diff-checker": [
+   "Kiểm tra khác biệt",
+   "So sánh hai văn bản cạnh nhau và xem các dòng, từ đã thay đổi."
+  ],
+  "mock-data-generator": [
+   "Tạo dữ liệu giả",
+   "Tạo bản ghi giả trông như thật dạng JSON, CSV hoặc SQL."
+  ],
+  "mock-json": [
+   "Tạo JSON giả",
+   "Tạo dữ liệu JSON giả với các trường bạn chọn."
+  ],
+  "mock-csv": [
+   "Tạo CSV giả",
+   "Tạo tệp CSV giả với các cột bạn chọn."
+  ],
+  "sql-insert-generator": [
+   "Tạo SQL INSERT",
+   "Biến các dòng dán từ bảng tính, CSV hoặc JSON thành câu lệnh SQL INSERT."
+  ],
+  "hex-viewer": [
+   "Xem hex",
+   "Xem byte của bất kỳ tệp nào dưới dạng hex và ASCII, và nhận diện loại tệp thực."
+  ],
+  "keyboard-tester": [
+   "Kiểm tra bàn phím",
+   "Xem key, code và keyCode của mọi phím bạn nhấn, và kiểm tra bàn phím."
+  ],
+  "browser-info": [
+   "Thông tin trình duyệt",
+   "Xem trình duyệt, màn hình, tùy chọn, phần cứng và các tính năng được hỗ trợ."
+  ],
+  "user-agent": [
+   "Phân tích User-Agent",
+   "Đọc trình duyệt, hệ điều hành và thiết bị từ bất kỳ chuỗi user-agent nào."
+  ],
+  "chmod-calculator": [
+   "Máy tính chmod",
+   "Chuyển quyền Unix giữa hộp kiểm, dạng bát phân (755) và ký hiệu rwx."
+  ],
+  "number-base-converter": [
+   "Chuyển đổi hệ cơ số",
+   "Chuyển số giữa hệ thập phân, hex, bát phân, nhị phân và cơ số 36."
+  ],
+  "unicode-inspector": [
+   "Kiểm tra ký tự Unicode",
+   "Xem điểm mã, loại và byte UTF-8 của từng ký tự."
+  ],
+  "whitespace-visualizer": [
+   "Hiển thị khoảng trắng",
+   "Làm lộ khoảng trắng, tab, ký tự xuống dòng và ký tự vô hình trong văn bản."
+  ],
+  "git-branch-name": [
+   "Tạo tên nhánh Git",
+   "Biến tiêu đề công việc thành tên nhánh git gọn gàng."
+  ],
+  "conventional-commit": [
+   "Tạo Conventional Commit",
+   "Viết commit message theo định dạng Conventional Commits."
+  ],
+  "gitignore-generator": [
+   "Tạo .gitignore",
+   "Tạo tệp .gitignore từ mẫu cho ngôn ngữ, framework và trình soạn thảo."
+  ],
+  "git-commands": [
+   "Tra cứu lệnh Git",
+   "Tìm các lệnh git thường dùng kèm giải thích dễ hiểu."
+  ],
+  "http-status": [
+   "Mã trạng thái HTTP",
+   "Tra cứu ý nghĩa của mọi mã trạng thái HTTP."
+  ],
+  "http-headers-reference": [
+   "Tra cứu header HTTP",
+   "Tra cứu các header HTTP phổ biến kèm ví dụ, gồm cả header CORS và bảo mật."
+  ],
+  "mime-lookup": [
+   "Tra cứu kiểu MIME",
+   "Tìm kiểu MIME của một phần mở rộng tệp, hoặc phần mở rộng của một kiểu."
+  ],
+  "ascii-table": [
+   "Bảng mã ASCII",
+   "Toàn bộ 128 mã ASCII ở dạng thập phân, hex, bát phân và nhị phân."
+  ],
+  "base64": [
+   "Mã hóa Base64",
+   "Chuyển văn bản Unicode thành chuỗi Base64."
+  ],
+  "base64-decode": [
+   "Giải mã Base64",
+   "Giải mã Base64 thành văn bản UTF-8 dễ đọc."
+  ],
+  "url-encoder": [
+   "Mã hóa URL",
+   "Mã hóa phần trăm văn bản để dùng trong một thành phần URL."
+  ],
+  "url-decoder": [
+   "Giải mã URL",
+   "Chuyển văn bản mã hóa phần trăm trở lại ký tự dễ đọc."
+  ],
+  "color-tools": [
+   "Chọn màu",
+   "Chọn màu và chuyển đổi giữa HEX, RGB, HSL, HSV, HWB, CMYK, Lab và OKLCH, kèm sắc độ sáng và tối."
+  ],
+  "palette-generator": [
+   "Tạo bảng màu",
+   "Tạo bảng màu từ các phối màu hài hòa hoặc thang 50–950, khóa màu bạn thích và xuất CSS hoặc Tailwind."
+  ],
+  "contrast-checker": [
+   "Kiểm tra độ tương phản",
+   "Kiểm tra màu chữ và màu nền theo WCAG AA và AAA, và nhận các màu gần nhất đạt chuẩn."
+  ],
+  "gradient-generator": [
+   "Tạo gradient",
+   "Thiết kế gradient CSS tuyến tính, xuyên tâm và hình nón với số điểm màu tùy ý, và lưu thành ảnh."
+  ],
+  "css-shadow": [
+   "Tạo đổ bóng",
+   "Xếp lớp box shadow với độ lệch, độ mờ, độ lan và màu, bắt đầu từ mẫu có sẵn, rồi sao chép CSS."
+  ],
+  "border-radius": [
+   "Bo góc border-radius",
+   "Bo từng góc riêng biệt, hoặc dùng tám giá trị cho hình dạng tự nhiên, rồi sao chép CSS border-radius."
+  ],
+  "css-blob-generator": [
+   "Tạo blob CSS",
+   "Tạo hình blob tự nhiên bằng border-radius CSS thuần, có thể tạo chuyển động giữa các hình."
+  ],
+  "css-button-generator": [
+   "Tạo nút CSS",
+   "Tạo kiểu nút với màu sắc, khoảng đệm, góc bo, viền và hiệu ứng hover, rồi sao chép HTML và CSS."
+  ],
+  "css-noise-generator": [
+   "Tạo nhiễu CSS",
+   "Thêm nhiễu hạt phim cho nền màu hoặc gradient bằng một bộ lọc SVG siêu nhỏ, không cần tệp ảnh."
+  ],
+  "glassmorphism-generator": [
+   "Tạo glassmorphism",
+   "Tạo thẻ kính mờ với backdrop blur, phủ màu và viền, xem trước trên nền nhiều màu."
+  ],
+  "neumorphism-generator": [
+   "Tạo neumorphism",
+   "Tạo khối UI nổi mềm mại với cặp bóng sáng và tối: phẳng, lõm, lồi hoặc nhấn xuống."
+  ],
+  "neo-brutalism-generator": [
+   "Tạo neo-brutalism",
+   "Viền đậm, bóng lệch sắc nét và màu phẳng cho thẻ và nút, kèm hiệu ứng nhấn chân thực."
+  ],
+  "text-shadow-generator": [
+   "Tạo đổ bóng chữ",
+   "Xếp lớp bóng chữ cho hiệu ứng neon, 3D, viền và retro, rồi sao chép CSS."
+  ],
+  "type-scale": [
+   "Thang cỡ chữ",
+   "Tạo thang cỡ chữ theo tỷ lệ từ cỡ gốc và hệ số, cố định hoặc co giãn, kèm xem trước trực tiếp và token CSS."
+  ],
+  "clamp-generator": [
+   "Tạo CSS clamp()",
+   "Tạo giá trị CSS clamp() co giãn, tăng từ mức tối thiểu đến tối đa giữa hai độ rộng màn hình."
+  ],
+  "responsive-font-calculator": [
+   "Tính cỡ chữ responsive",
+   "Tính cỡ chữ co giãn từ điện thoại đến máy tính, xem cỡ chữ ở các độ rộng màn hình phổ biến và sao chép CSS."
+  ],
+  "spacing-calculator": [
+   "Tính khoảng cách",
+   "Tạo thang khoảng cách nhất quán (tuyến tính, cỡ áo, Fibonacci hoặc theo tỷ lệ) và xuất thành token CSS."
+  ],
+  "px-to-rem": [
+   "Chuyển đổi px ⇄ rem / em",
+   "Chuyển pixel sang rem, em và ngược lại, với cỡ chữ gốc bất kỳ, kèm bảng các cỡ phổ biến."
+  ],
+  "viewport-calculator": [
+   "Tính đơn vị viewport",
+   "Chuyển đổi giữa vw, vh, vmin, vmax và pixel cho mọi kích thước màn hình."
+  ],
+  "grid-calculator": [
+   "Tính lưới 8px",
+   "Làm tròn kích thước bất kỳ về bội số gần nhất của đơn vị lưới và xem các bước lưới xung quanh."
+  ],
+  "golden-ratio": [
+   "Tính tỷ lệ vàng",
+   "Chia một độ dài theo tỷ lệ vàng, hoặc tìm phần lớn và phần nhỏ, kèm thang kích thước tương ứng."
+  ],
+  "aspect-ratio": [
+   "Tính tỷ lệ khung hình",
+   "Tìm chiều rộng hoặc chiều cao còn thiếu theo tỷ lệ khung hình, rút gọn tỷ lệ, kèm kích thước phổ biến và CSS."
+  ],
+  "dpi-calculator": [
+   "DPI & kích thước in",
+   "Xem ảnh in ra lớn cỡ nào ở một mức DPI, số pixel cần cho một khổ in, hoặc PPI của màn hình."
+  ],
+  "svg-tools": [
+   "Xem SVG",
+   "Mở hoặc dán SVG để xem trên nền bất kỳ, phóng to và lưu thành PNG, data URI hoặc JSX."
+  ],
+  "svg-inspector": [
+   "Kiểm tra SVG",
+   "Xem kích thước, viewBox, phần tử, màu sắc, phông chữ và ID của SVG, kèm cảnh báo về script và tiêu đề bị thiếu."
+  ],
+  "svg-optimizer": [
+   "Tối ưu SVG",
+   "Thu nhỏ tệp SVG bằng SVGO: xóa siêu dữ liệu, làm tròn số và gộp path, rồi so sánh trước và sau."
+  ],
+  "font-inspector": [
+   "Xem trước phông chữ",
+   "Mở phông TTF, OTF, WOFF hoặc WOFF2 để xem trước, xem mọi glyph và đọc tên, trục và tính năng."
+  ],
+  "font-pairing": [
+   "Phối phông chữ",
+   "Thử các cặp phông tiêu đề và nội dung trên bài viết mẫu, kể cả tệp phông của bạn, rồi sao chép CSS."
+  ],
+  "code-to-image": [
+   "Mã nguồn sang ảnh",
+   "Biến mã nguồn thành ảnh có tô màu cú pháp, khung cửa sổ và nền, sẵn sàng chia sẻ."
+  ],
+  "css-playground": [
+   "Sân chơi CSS",
+   "Viết CSS cho HTML của bạn với bản xem trước trực tiếp ở độ rộng điện thoại, máy tính bảng và máy tính."
+  ],
+  "invoice-generator": [
+   "Tạo hóa đơn",
+   "Tạo hóa đơn chuyên nghiệp với logo, các dòng hàng, thuế và chiết khấu, rồi lưu thành PDF."
+  ],
+  "proforma-invoice": [
+   "Hóa đơn chiếu lệ",
+   "Gửi hóa đơn sơ bộ trước khi giao hàng, với người mua, người bán, địa chỉ giao hàng và điều khoản bán hàng."
+  ],
+  "quote-generator": [
+   "Tạo báo giá",
+   "Lập báo giá hoặc dự toán với ngày hiệu lực, các dòng hàng và dòng chữ ký, rồi lưu thành PDF."
+  ],
+  "receipt-generator": [
+   "Tạo biên lai",
+   "Tạo biên lai thanh toán với phương thức thanh toán, các mặt hàng và dấu đã thanh toán, sẵn sàng in hoặc lưu."
+  ],
+  "bill-generator": [
+   "Tạo hóa đơn bán lẻ",
+   "Viết nhanh hóa đơn cho cửa hàng, quán cà phê hoặc dịch vụ với mặt hàng, số lượng và tổng tiền."
+  ],
+  "credit-note": [
+   "Giấy báo có",
+   "Phát hành giấy báo có cho hóa đơn trước đó khi hoàn tiền, trả hàng hoặc điều chỉnh."
+  ],
+  "purchase-order": [
+   "Tạo đơn đặt hàng",
+   "Tạo đơn đặt hàng cho nhà cung cấp với mã SKU, số lượng, giá, ngày giao và địa chỉ nhận hàng."
+  ],
+  "packing-slip": [
+   "Phiếu đóng gói",
+   "In phiếu đóng gói liệt kê những gì trong thùng, với số lượng đặt, số lượng giao và thông tin vận đơn."
+  ],
+  "expense-report": [
+   "Báo cáo chi phí",
+   "Liệt kê chi phí công tác theo ngày và danh mục, trừ tiền tạm ứng và nhận số tiền được hoàn dưới dạng PDF."
+  ],
+  "invoice-hours": [
+   "Bảng chấm công sang hóa đơn",
+   "Biến số giờ làm thành hóa đơn: nhập giờ dạng 1:30 hoặc 9:00–10:30, làm tròn theo đơn vị tính phí và tính tiền theo đơn giá."
+  ],
+  "break-even-calculator": [
+   "Tính điểm hòa vốn",
+   "Tìm số sản phẩm cần bán để bù chi phí cố định, và lợi nhuận ở các mức doanh số khác."
+  ],
+  "commission-calculator": [
+   "Tính hoa hồng",
+   "Tính hoa hồng bán hàng theo tỷ lệ cố định hoặc bậc thang, cùng tổng thu nhập với lương cơ bản."
+  ],
+  "conversion-rate": [
+   "Tính tỷ lệ chuyển đổi",
+   "Tính tỷ lệ chuyển đổi, doanh thu mỗi khách truy cập và số chuyển đổi đạt được ở tỷ lệ mục tiêu."
+  ],
+  "cpc-calculator": [
+   "Tính CPC",
+   "Tìm chi phí mỗi lượt nhấp của chiến dịch quảng cáo, hoặc số lượt nhấp mà ngân sách mua được."
+  ],
+  "cpm-calculator": [
+   "Tính CPM",
+   "Tìm CPM, chi phí chiến dịch hoặc số lượt hiển thị từ hai giá trị còn lại."
+  ],
+  "ctr-calculator": [
+   "Tính CTR",
+   "Tính tỷ lệ nhấp từ lượt nhấp và lượt hiển thị, và số lượt nhấp cần để đạt CTR mục tiêu."
+  ],
+  "markup-calculator": [
+   "Tính markup",
+   "Tìm giá bán từ giá vốn và tỷ lệ markup, hoặc tỷ lệ markup và biên lợi nhuận từ giá bán."
+  ],
+  "profit-margin": [
+   "Tính biên lợi nhuận",
+   "Tính biên lợi nhuận gộp và ròng, lợi nhuận và tỷ lệ markup, hoặc giá bán cho biên lợi nhuận mục tiêu."
+  ],
+  "revenue-calculator": [
+   "Tính doanh thu",
+   "Tính doanh thu từ giá và số lượng, theo ngày đến theo năm, có tùy chọn dự báo tăng trưởng hằng tháng."
+  ],
+  "roas-calculator": [
+   "Tính ROAS",
+   "Đo lợi nhuận trên chi tiêu quảng cáo, ROAS hòa vốn theo biên lợi nhuận và lợi nhuận sau quảng cáo."
+  ],
+  "social-character-counter": [
+   "Đếm ký tự mạng xã hội",
+   "Đếm ký tự cho X, Threads, Bluesky, Instagram, LinkedIn, YouTube, SMS và nhiều nền tảng khác, theo đúng quy tắc của từng nền tảng."
+  ],
+  "thread-splitter": [
+   "Chia thread",
+   "Chia văn bản dài thành thread có đánh số cho X, Threads, Bluesky hoặc Mastodon, ngắt theo câu."
+  ],
+  "caption-formatter": [
+   "Định dạng caption",
+   "Giữ dòng trống trong caption Instagram và chuyển hashtag xuống cuối hoặc vào bình luận đầu tiên."
+  ],
+  "line-break-formatter": [
+   "Định dạng xuống dòng",
+   "Giữ dòng trống trong bài đăng, nối các dòng bị ngắt từ PDF thành đoạn văn hoặc bỏ khoảng trắng vô hình."
+  ],
+  "hashtag-formatter": [
+   "Định dạng hashtag",
+   "Biến từ và cụm từ thành hashtag gọn gàng dạng CamelCase hoặc chữ thường, không trùng lặp."
+  ],
+  "social-image-maker": [
+   "Tạo ảnh mạng xã hội",
+   "Thiết kế ảnh bài đăng cho mọi nền tảng với ảnh, nền, tiêu đề và đường gióng vùng an toàn."
+  ],
+  "profile-picture-maker": [
+   "Tạo ảnh đại diện",
+   "Tạo ảnh đại diện tròn hoặc vuông từ ảnh chụp hoặc chữ cái đầu, với nền nhiều màu."
+  ],
+  "instagram-post-image": [
+   "Bài đăng Instagram (1080×1080)",
+   "Tạo ảnh bài đăng Instagram hình vuông với ảnh, màu sắc và chữ của bạn."
+  ],
+  "instagram-story-image": [
+   "Story Instagram (1080×1920)",
+   "Tạo ảnh story hoặc ảnh bìa Reel dọc, có đường gióng cho các vùng bị Instagram che."
+  ],
+  "linkedin-banner-image": [
+   "Ảnh bìa LinkedIn (1584×396)",
+   "Tạo ảnh bìa hồ sơ LinkedIn, có đường gióng cho vùng ảnh đại diện đè lên."
+  ],
+  "linkedin-post-image": [
+   "Bài đăng LinkedIn (1200×627)",
+   "Tạo ảnh bài đăng hoặc ảnh liên kết LinkedIn với tiêu đề và ảnh của bạn."
+  ],
+  "x-header-image": [
+   "Ảnh bìa X / Twitter (1500×500)",
+   "Tạo ảnh bìa X với đường gióng cho ảnh đại diện và phần bị cắt trên điện thoại."
+  ],
+  "x-post-image": [
+   "Ảnh bài đăng X / Twitter (1600×900)",
+   "Tạo ảnh 16:9 cho bài đăng X không bị cắt trên dòng thời gian."
+  ],
+  "youtube-banner-image": [
+   "Ảnh bìa YouTube (2560×1440)",
+   "Tạo ảnh bìa kênh YouTube với vùng an toàn hiển thị trên điện thoại, máy tính và TV."
+  ],
+  "youtube-thumbnail-image": [
+   "Thumbnail YouTube (1280×720)",
+   "Thiết kế thumbnail YouTube nổi bật với ảnh, chữ lớn và màu tương phản."
+  ],
+  "og-image-maker": [
+   "Ảnh Open Graph (1200×630)",
+   "Tạo ảnh xem trước liên kết hiển thị khi trang của bạn được chia sẻ trên mạng xã hội và ứng dụng chat."
+  ],
+  "social-image-resizer": [
+   "Đổi kích thước ảnh mạng xã hội",
+   "Cắt một ảnh cho mọi nền tảng cùng lúc quanh điểm nhấn và tải tất cả dưới dạng ZIP."
+  ],
+  "file-inspector": [
+   "Kiểm tra tệp",
+   "Xem tệp thực sự là gì dựa vào nội dung, tên có khớp không, mã hash, entropy và các byte đầu tiên."
+  ],
+  "file-type-detector": [
+   "Nhận diện loại tệp",
+   "Kiểm tra loại thực của nhiều tệp cùng lúc và đánh dấu tên không khớp, như chương trình bị đổi tên thành .pdf."
+  ],
+  "file-size-analyzer": [
+   "Phân tích dung lượng tệp",
+   "Xem loại tệp và tệp nào chiếm nhiều dung lượng nhất trong thư mục, kèm biểu đồ và danh sách tệp lớn nhất."
+  ],
+  "folder-inspector": [
+   "Tổng quan thư mục",
+   "Duyệt thư mục dạng cây với dung lượng và số tệp, tìm tệp ẩn, tệp rỗng và đường dẫn quá dài cho Windows."
+  ],
+  "duplicate-files": [
+   "Tìm tệp trùng lặp",
+   "Tìm các tệp có nội dung giống hệt nhau, kể cả khác tên, và xem tệp trùng lãng phí bao nhiêu dung lượng."
+  ],
+  "file-compare": [
+   "So sánh tệp",
+   "Kiểm tra hai tệp có giống hệt nhau từng byte không, tìm điểm khác đầu tiên hoặc xem dòng thay đổi trong tệp văn bản."
+  ],
+  "batch-rename": [
+   "Đổi tên hàng loạt",
+   "Đổi tên nhiều tệp theo mẫu, đánh số, ngày tháng, tìm & thay thế, xem trước từng tên và tải về dạng ZIP."
+  ],
+  "encrypt-file": [
+   "Mã hóa tệp",
+   "Khóa bất kỳ tệp nào bằng mật khẩu với AES-256-GCM. Chỉ mật khẩu của bạn mới mở được."
+  ],
+  "decrypt-file": [
+   "Giải mã tệp",
+   "Mở tệp đã mã hóa bằng công cụ Mã hóa tệp, kiểm tra để chắc rằng tệp không bị thay đổi."
+  ],
+  "zip-browser": [
+   "Xem tệp nén",
+   "Xem bên trong tệp nén ZIP, TAR, GZ và các tệp dựa trên ZIP như DOCX, EPUB, có xem trước, không cần giải nén toàn bộ."
+  ],
+  "zip-tool": [
+   "Giải nén ZIP",
+   "Giải nén toàn bộ hoặc một số tệp từ ZIP, TAR hoặc GZ, thẳng vào thư mục nếu trình duyệt cho phép."
+  ],
+  "zip-create": [
+   "Tạo tệp ZIP",
+   "Nén tệp và thư mục thành ZIP, giữ nguyên cấu trúc thư mục, có tùy chọn mức nén."
+  ],
+  "exif-viewer": [
+   "Xem EXIF",
+   "Xem ảnh tiết lộ những gì: vị trí, máy ảnh, số sê-ri, ngày tháng và mọi trường EXIF, XMP, IPTC."
+  ],
+  "exif-remover": [
+   "Xóa EXIF",
+   "Xóa vị trí, thông tin máy ảnh và ngày chụp khỏi ảnh mà không nén lại."
+  ],
+  "jwt-inspect": [
+   "Kiểm tra token",
+   "Giải mã JWT, kiểm tra thời hạn và chữ ký, và nhận diện khóa API bị lộ từ GitHub, Stripe, AWS và nhiều dịch vụ khác."
+  ],
+  "password-generator": [
+   "Tạo mật khẩu",
+   "Tạo mật khẩu ngẫu nhiên mạnh với ký tự bạn chọn, kèm ước tính độ mạnh và thời gian bẻ khóa."
+  ],
+  "passphrase-generator": [
+   "Tạo cụm mật khẩu",
+   "Tạo cụm mật khẩu dễ nhớ từ các từ ngẫu nhiên (danh sách từ EFF), đủ mạnh cho mật khẩu chính."
+  ],
+  "pin-generator": [
+   "Tạo mã PIN",
+   "Tạo mã PIN ngẫu nhiên, tránh các mã dễ đoán như 1234, 1111 và năm sinh."
+  ],
+  "random-hex": [
+   "Tạo chuỗi hex ngẫu nhiên",
+   "Tạo chuỗi thập lục phân ngẫu nhiên cho ID, nonce và khóa từ nguồn ngẫu nhiên an toàn của trình duyệt."
+  ],
+  "random-base64": [
+   "Tạo khóa / Base64 ngẫu nhiên",
+   "Tạo khóa bí mật ngẫu nhiên dạng Base64, Base64url hoặc hex cho HMAC, JWT, phiên đăng nhập và token API."
+  ],
+  "audio-converter": [
+   "Chuyển đổi âm thanh",
+   "Chuyển MP3, M4A, FLAC, OGG, WAV hoặc âm thanh của video sang WAV, MP3, M4A hoặc OGG."
+  ],
+  "audio-trimmer": [
+   "Cắt âm thanh",
+   "Cắt một đoạn từ bài hát hoặc bản ghi âm bằng cách kéo trên dạng sóng, hoặc xóa một phần."
+  ],
+  "audio-fade": [
+   "Fade in / out âm thanh",
+   "Thêm hiệu ứng tăng dần và giảm dần âm lượng mượt mà ở đầu và cuối bản nhạc."
+  ],
+  "audio-volume": [
+   "Đổi âm lượng",
+   "Tăng hoặc giảm âm lượng theo decibel, giới hạn đỉnh thay vì bị vỡ tiếng."
+  ],
+  "normalize-audio": [
+   "Chuẩn hóa âm thanh",
+   "Cân bằng độ lớn về −14 LUFS cho streaming, −16 cho podcast hoặc theo mức đỉnh."
+  ],
+  "audio-speed": [
+   "Đổi tốc độ âm thanh",
+   "Tăng hoặc giảm tốc độ âm thanh như băng cassette, cao độ thay đổi theo."
+  ],
+  "audio-tempo": [
+   "Đổi nhịp độ (giữ cao độ)",
+   "Làm giọng nói hoặc nhạc nhanh hơn hay chậm hơn mà không đổi cao độ."
+  ],
+  "audio-pitch": [
+   "Đổi cao độ",
+   "Tăng hoặc giảm cao độ theo nửa cung mà không đổi độ dài."
+  ],
+  "remove-silence": [
+   "Xóa khoảng lặng",
+   "Tự động cắt các khoảng ngừng dài khỏi bản ghi âm, giữ lại chút khoảng trống quanh lời nói."
+  ],
+  "reverse-audio": [
+   "Đảo ngược âm thanh",
+   "Phát ngược bất kỳ đoạn âm thanh nào và lưu lại."
+  ],
+  "stereo-to-mono": [
+   "Stereo ↔ mono",
+   "Trộn stereo thành mono, biến mono thành stereo, dùng một kênh cho cả hai bên hoặc hoán đổi trái phải."
+  ],
+  "audio-joiner": [
+   "Ghép âm thanh",
+   "Ghép nhiều tệp âm thanh thành một theo thứ tự bất kỳ, có tùy chọn crossfade."
+  ],
+  "audio-inspector": [
+   "Kiểm tra âm thanh",
+   "Xem định dạng, bitrate, tần số lấy mẫu, độ lớn, mức đỉnh và hiện tượng vỡ tiếng của tệp âm thanh."
+  ],
+  "audio-waveform": [
+   "Xem dạng sóng",
+   "Xem dạng sóng của bất kỳ tệp âm thanh nào, phóng to và lưu thành PNG hoặc SVG."
+  ],
+  "audio-spectrogram": [
+   "Phổ tần âm thanh",
+   "Xem tần số nào vang lên vào lúc nào, theo thang log hoặc tuyến tính, và lưu thành ảnh."
+  ],
+  "video-trim": [
+   "Cắt video",
+   "Cắt phần đầu và cuối video, không mã hóa lại khi có thể."
+  ],
+  "video-crop": [
+   "Cắt khung video",
+   "Cắt video theo vùng hoặc tỷ lệ bất kỳ, như 1:1, 9:16 hoặc 4:5 cho mạng xã hội."
+  ],
+  "video-resize": [
+   "Đổi kích thước video",
+   "Thu nhỏ video xuống 1080p, 720p hoặc nhỏ hơn."
+  ],
+  "video-rotate": [
+   "Xoay / lật video",
+   "Xoay video bị nghiêng cho thẳng hoặc lật gương."
+  ],
+  "video-speed": [
+   "Đổi tốc độ video",
+   "Tạo phiên bản tua nhanh hoặc quay chậm của video."
+  ],
+  "video-compress": [
+   "Nén video",
+   "Giảm mạnh dung lượng video với chất lượng và kích thước bạn chọn."
+  ],
+  "video-converter": [
+   "Chuyển đổi video",
+   "Chuyển video giữa MP4, WebM, MOV và MKV."
+  ],
+  "mute-video": [
+   "Xóa âm thanh khỏi video",
+   "Bỏ tiếng khỏi video mà không mã hóa lại hình ảnh."
+  ],
+  "extract-audio": [
+   "Tách âm thanh từ video",
+   "Lưu âm thanh của video thành M4A, MP3, WAV hoặc OGG, sao chép nguyên chất lượng khi có thể."
+  ],
+  "video-inspector": [
+   "Siêu dữ liệu video",
+   "Xem codec, độ phân giải, tốc độ khung hình, bitrate, âm thanh và thẻ của video."
+  ],
+  "video-frames": [
+   "Tách khung hình video",
+   "Lưu bất kỳ khung hình nào ở kích thước gốc, hoặc nhiều khung hình cách đều thành ảnh."
+  ],
+  "video-thumbnails": [
+   "Ảnh thu nhỏ video",
+   "Tạo bảng ảnh thu nhỏ trải dọc video, kèm mốc thời gian."
+  ],
+  "video-to-gif": [
+   "Video sang GIF",
+   "Biến đoạn video ngắn thành GIF động, tùy chọn tốc độ khung hình, kích thước và màu sắc."
+  ],
+  "gif-maker-media": [
+   "Ảnh sang GIF",
+   "Tạo GIF động từ một bộ ảnh, có tùy chọn thời gian và lặp lại."
+  ],
+  "screen-recorder": [
+   "Quay màn hình",
+   "Quay màn hình, một cửa sổ hoặc một thẻ, kèm âm thanh và micrô."
+  ],
+  "webcam-recorder": [
+   "Quay video webcam",
+   "Quay video từ webcam có âm thanh và lưu thành WebM hoặc MP4."
+  ],
+  "voice-recorder": [
+   "Ghi âm giọng nói",
+   "Ghi âm giọng nói với đồng hồ đo mức âm, rồi lưu thành WebM, MP3 hoặc WAV."
+  ],
+  "binaural-beats": [
+   "Sóng binaural",
+   "Tạo sóng binaural cho tai nghe, với cài đặt sẵn từ delta đến gamma."
+  ],
+  "dtmf-generator": [
+   "Tạo âm DTMF",
+   "Phát và lưu âm bàn phím điện thoại cho bất kỳ dãy số nào."
+  ],
+  "frequency-sweep": [
+   "Quét tần số",
+   "Tạo âm quét từ tần số thấp đến cao để kiểm tra loa và thính lực."
+  ]
+ }
+}

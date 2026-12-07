@@ -1,0 +1,2375 @@
+{
+ "ui": {
+  "skipToContent": "Naar inhoud",
+  "home": "Home",
+  "recent": "Recent",
+  "recentTitle": "Recent gebruikt",
+  "favorites": "Favorieten",
+  "categories": "Categorieën",
+  "settings": "Instellingen",
+  "privacy": "Privacy",
+  "tools": "Tools",
+  "language": "Taal",
+  "menu": "Menu",
+  "openMenu": "Menu openen",
+  "closeMenu": "Menu sluiten",
+  "mainNavigation": "Hoofdnavigatie",
+  "breadcrumb": "Kruimelpad",
+  "collapseSidebar": "Zijbalk inklappen",
+  "expandSidebar": "Zijbalk uitklappen",
+  "searchTools": "Tools zoeken",
+  "findATool": "Zoek een tool",
+  "closeSearch": "Zoeken sluiten",
+  "searchPlaceholderHome": "Zoek, bijv. “pdf samenvoegen”",
+  "searchPlaceholder": "Probeer “foto verkleinen”",
+  "matchingTools": "Gevonden tools",
+  "matchingToolOne": "{count} tool gevonden",
+  "matchingToolMany": "{count} tools gevonden",
+  "noMatchingTools": "Geen tools gevonden. Probeer een bestandstype of een andere actie.",
+  "colorTheme": "Kleurthema",
+  "themeSystem": "Systeem",
+  "themeLight": "Licht",
+  "themeDark": "Donker",
+  "themeTitle": "Thema: {theme}",
+  "homeTitle": "Gratis tools die in je browser werken",
+  "homeSubtitle": "{count} tools voor afbeeldingen, PDF’s, data en code. Zonder account, zonder upload.",
+  "openAnyFile": "Open een bestand",
+  "dropToOpen": "Loslaten om te openen",
+  "openFileHint": "PDF, afbeelding, CSV, JSON of tekst. Wij stellen de juiste tool voor.",
+  "chooseFiles": "Bestanden kiezen",
+  "orDropHere": "of sleep ze hierheen",
+  "nothingUploaded": "Er wordt niets geüpload. Bestanden blijven op dit apparaat.",
+  "openWith": "Wat wil je doen met {name}?",
+  "fileCount": "{count} bestanden",
+  "chooseDifferentFiles": "Andere bestanden kiezen",
+  "cantOpenTogether": "Deze bestanden kunnen niet samen worden geopend. Kies alleen PDF’s of alleen afbeeldingen.",
+  "noToolForType": "Er is nog geen tool voor dit bestandstype. Probeer een PDF, afbeelding, CSV, JSON of tekstbestand.",
+  "jumpBackIn": "Verder waar je was",
+  "favorite": "Favoriet",
+  "addToFavorites": "Toevoegen aan favorieten",
+  "removeFromFavorites": "Verwijderen uit favorieten",
+  "removeToolFromFavorites": "{name} uit favorieten verwijderen",
+  "removeToolFromHistory": "{name} uit geschiedenis verwijderen",
+  "removedFromFavorites": "{name} uit favorieten verwijderd",
+  "removedFromHistory": "{name} uit geschiedenis verwijderd",
+  "clearHistory": "Geschiedenis wissen",
+  "historyCleared": "Geschiedenis gewist",
+  "undo": "Ongedaan maken",
+  "dismiss": "Sluiten",
+  "allCount": "Alle {count}",
+  "toolCountOne": "{count} tool",
+  "toolCountMany": "{count} tools",
+  "relatedTools": "Vergelijkbare tools",
+  "toolInEnglish": "De tool zelf is voorlopig in het Engels.",
+  "favoritesEmpty": "Geef een tool een ster op de pagina ervan, dan verschijnt hij hier.",
+  "recentEmpty": "Tools die je opent, verschijnen hier.",
+  "browseTools": "Tools bekijken",
+  "privacyIntro": "Svakit heeft geen accounts, advertenties, analytics of cookies. Je bestanden verlaten nooit je apparaat.",
+  "onThisPage": "Op deze pagina",
+  "privacyFilesTitle": "Je bestanden blijven op je apparaat",
+  "privacyLocal": "Elke tool draait in dit browsertabblad. Bestanden, tekst en invoer van camera of microfoon worden op je apparaat verwerkt en nooit geüpload.",
+  "privacyStoredTitle": "Wat je browser bewaart",
+  "privacyStorage": "Een paar dingen worden in de lokale opslag van deze browser bewaard, zodat de site je keuzes onthoudt. Ze verlaten dit apparaat nooit en je kunt ze altijd wissen via Instellingen.",
+  "privacyItemPrefs": "Je thema en je instellingen voor de zijbalk en offline gebruik",
+  "privacyItemTools": "Je favorieten en recent gebruikte tools",
+  "privacyItemDrafts": "Concepten die sommige tools voor je bewaren, zoals Markdown-tekst, facturen, handtekeningen en klokken",
+  "privacyOfflineTitle": "Offline kopie",
+  "privacyOffline": "Offline gebruik staat uit tot je het aanzet in Instellingen. Als offline gebruik aan staat, worden de pagina’s die je opent in de cache van deze browser bewaard, zodat ze zonder verbinding werken. Zet je het uit in Instellingen, dan wordt die kopie verwijderd.",
+  "privacyNetworkTitle": "Wanneer Svakit online gaat",
+  "privacyNetwork": "Svakit gaat alleen online om de eigen pagina’s te laden. Twee functies maken contact met andere sites, en alleen als je ze gebruikt:",
+  "privacyNetworkRequest": "{tool} stuurt het verzoek dat je schrijft naar het adres dat je invult.",
+  "privacyNetworkMap": "De kaartlink in de tools voor fotometadata opent OpenStreetMap op de locatie van de foto.",
+  "privacyHost": "Svakit wordt gehost bij Vercel. Zoals elke webhost kan Vercel basisgegevens van verzoeken vastleggen, zoals je IP-adres en browsertype, om de site te leveren en te beschermen. Svakit voegt zelf geen tracking toe.",
+  "privacyWorkers": "Je hebt geen account nodig. Zwaar werk, zoals het weergeven en verwerken van pdf’s, draait in workers op de achtergrond, zodat de pagina vlot blijft.",
+  "privacyNetworkContent": "Inhoud die je meebrengt kan ook naar het web verwijzen: afbeeldingen in een Markdown- of HTML-voorbeeld en code die je in een playground uitvoert, worden geladen vanaf de adressen die erin staan, zoals in elke browser.",
+  "privacyContentTitle": "Onbetrouwbare inhoud",
+  "privacyContent": "Voorbeelden van HTML, Markdown en documenten worden getoond in afgeschermde frames die geen scripts kunnen uitvoeren. Playgrounds voeren je code uit in een sandbox die is afgesloten van de rest van de site. De SVG-tools waarschuwen je voor scripts en event handlers in een bestand.",
+  "privacyEraseTitle": "Je gegevens wissen",
+  "privacyErase": "‘Erase all local data’ in Instellingen verwijdert alles hierboven. Zet je offline gebruik uit, dan wordt de offline kopie verwijderd. Je kunt de gegevens van deze site ook wissen in de instellingen van je browser.",
+  "privacyTrackingTitle": "Geen tracking",
+  "privacyTracking": "Svakit heeft geen analytics, advertenties of cookies en ziet nooit je bestanden of wat je typt.",
+  "privacyLimitsTitle": "Beperkingen",
+  "privacyLimits": "Omdat alles op je apparaat draait, hangen een paar dingen ervan af:",
+  "privacyLimitMemory": "Heel grote bestanden worden beperkt door het geheugen van je apparaat.",
+  "privacyLimitHeic": "HEIC-foto’s openen alleen in browsers die ze ondersteunen, zoals Safari.",
+  "privacyLimitLocked": "Pdf’s met een wachtwoord moeten eerst door {tool}.",
+  "privacyLimitScanned": "Gescande pdf’s hebben geen tekst om te extraheren, omdat Svakit geen tekstherkenning (OCR) heeft.",
+  "faq": "FAQ",
+  "faqTitle": "Veelgestelde vragen",
+  "faqIntro": "Snelle antwoorden over Svakit. Alle details over je gegevens staan op de privacypagina.",
+  "commonQuestions": "Veelgestelde vragen",
+  "allQuestions": "Alle vragen",
+  "faqFreeQ": "Is Svakit gratis?",
+  "faqFreeA": "Ja. Elke tool is gratis, zonder account, zonder gebruikslimiet en zonder Svakit-watermerk op je resultaten.",
+  "faqUploadQ": "Worden mijn bestanden geüpload?",
+  "faqUploadA": "Nee. Elke tool draait in je browser, dus je bestanden en tekst blijven op je apparaat. De privacypagina noemt de paar functies die andere sites bereiken, en alleen als je ze gebruikt.",
+  "faqAccountQ": "Heb ik een account nodig?",
+  "faqAccountA": "Nee. Er zijn geen accounts. Je favorieten, recente tools en instellingen worden alleen in deze browser bewaard.",
+  "faqOfflineQ": "Werkt Svakit offline?",
+  "faqOfflineA": "Ja, als je offline gebruik aanzet in Instellingen. Pagina’s die je opent blijven dan op je apparaat, zodat ze de volgende keer zonder verbinding werken. Wil je alle tools vooraf klaarzetten, gebruik daar dan ‘Save all’.",
+  "faqBrowsersQ": "Welke browsers en apparaten werken?",
+  "faqBrowsersA": "Recente versies van Chrome, Edge, Firefox en Safari, op computers, telefoons en tablets. Een paar tools hebben functies nodig die sommige browsers missen, zoals schermopname op telefoons; die tools melden dat.",
+  "faqSizeQ": "Is er een maximale bestandsgrootte?",
+  "faqSizeA": "Svakit stelt geen limiet. Heel grote bestanden worden beperkt door het geheugen van je apparaat, dus een telefoon kan moeite hebben met een bestand dat een computer makkelijk aankan.",
+  "faqEnglishQ": "Waarom zijn de tools in het Engels?",
+  "faqEnglishA": "Menu’s, toolnamen en pagina’s zijn vertaald in 21 talen. De tools zelf zijn voorlopig in het Engels.",
+  "faqClearQ": "Hoe wis ik mijn gegevens?",
+  "faqClearA": "Wis de geschiedenis op de pagina Recent, verwijder favorieten op de pagina Favorieten, of wis alles in één keer in Instellingen. Je kunt de gegevens van deze site ook in je browser wissen.",
+  "faqInstallQ": "Kan ik Svakit als app installeren?",
+  "faqInstallA": "Ja. Kies in Chrome of Edge Installeren in de adresbalk of het menu. Tik op iPhone en iPad op Deel en daarna op Zet op beginscherm. Svakit opent dan in een eigen venster.",
+  "faqContactQ": "Hoe meld ik een bug of vraag ik een tool aan?",
+  "faqContactA": "Open een issue op GitHub of stuur ons een bericht op X. Beide links staan onderaan elke pagina.",
+  "privacyContactTitle": "Vragen",
+  "privacyContact": "Vragen of zorgen over privacy? Bereik ons via GitHub of X.",
+  "settingsInEnglish": "Instellingen zijn voorlopig in het Engels.",
+  "siteTitle": "Gratis browsertools, zonder upload | Svakit",
+  "siteDescription": "Tools voor afbeeldingen, PDF’s, data en ontwikkelaars die in je browser werken. Je bestanden verlaten nooit je apparaat.",
+  "toolMetaSuffix": "Gratis, werkt in je browser, zonder upload.",
+  "categoryTitle": "Tools: {category}",
+  "showAllTools": "Alle {count} tonen",
+  "filterTools": "Tools filteren",
+  "searchInCategory": "Zoeken in {category}",
+  "noCategoryMatches": "Niets in {category} komt overeen met ‘{query}’.",
+  "searchAllTools": "Alle tools doorzoeken"
+ },
+ "categories": {
+  "Images": {
+   "name": "Afbeeldingen",
+   "description": "Gratis afbeeldingstools in je browser: foto’s converteren, comprimeren, verkleinen, bijsnijden en bewerken. Zonder upload."
+  },
+  "PDF": {
+   "name": "PDF",
+   "description": "Gratis PDF-tools in je browser: PDF’s samenvoegen, splitsen, comprimeren, ondertekenen en converteren. Zonder upload."
+  },
+  "Data": {
+   "name": "Data",
+   "description": "Gratis datatools in je browser: CSV en JSON opschonen, converteren, in grafieken zetten en analyseren. Zonder upload."
+  },
+  "Developer": {
+   "name": "Ontwikkelaars",
+   "description": "Gratis tools voor ontwikkelaars in je browser: formatters, encoders, generators en testers. Zonder upload."
+  },
+  "Text": {
+   "name": "Tekst",
+   "description": "Gratis teksttools in je browser: tekst tellen, opschonen, converteren en vergelijken. Zonder upload."
+  },
+  "Design": {
+   "name": "Design",
+   "description": "Gratis designtools in je browser: kleuren, verlopen, schaduwen, lettertypen en SVG. Zonder upload."
+  },
+  "Files": {
+   "name": "Bestanden",
+   "description": "Gratis bestandstools in je browser: bestanden inspecteren, vergelijken, hernoemen, versleutelen en zippen. Zonder upload."
+  },
+  "Utilities": {
+   "name": "Hulpmiddelen",
+   "description": "Gratis rekenmachines, converters, timers en generators voor elke dag, gewoon in je browser."
+  },
+  "Business": {
+   "name": "Zakelijk",
+   "description": "Gratis generators voor facturen, offertes en bonnen, plus zakelijke rekenmachines, gewoon in je browser."
+  },
+  "Social": {
+   "name": "Social media",
+   "description": "Gratis socialmediatools in je browser: tekentellers, threadsplitters en afbeeldingssjablonen."
+  },
+  "Security": {
+   "name": "Beveiliging",
+   "description": "Gratis beveiligingstools in je browser: generators voor wachtwoorden, wachtwoordzinnen en sleutels, en tokeninspectie."
+  },
+  "Media": {
+   "name": "Media",
+   "description": "Gratis audio- en videotools in je browser: knippen, converteren, comprimeren en opnemen. Zonder upload."
+  }
+ },
+ "tools": {
+  "image-compress": [
+   "Afbeelding comprimeren",
+   "Maak een foto kleiner en vergelijk de nieuwe bestandsgrootte."
+  ],
+  "json-formatter": [
+   "JSON-formatter",
+   "Formatteer, minificeer en valideer JSON met duidelijke foutmeldingen."
+  ],
+  "csv-validator": [
+   "CSV-validator",
+   "Vind foute rijen, ongeldige aanhalingstekens en ontbrekende of dubbele kolomkoppen."
+  ],
+  "csv-to-json": [
+   "CSV naar JSON",
+   "Zet een CSV-tabel om in JSON-records en bekijk het resultaat."
+  ],
+  "json-to-csv": [
+   "JSON naar CSV",
+   "Zet JSON-records om in een CSV-bestand dat klaar is voor je spreadsheet."
+  ],
+  "word-counter": [
+   "Woorden tellen",
+   "Tel woorden, tekens, zinnen en alinea’s, met leestijd en meest gebruikte woorden."
+  ],
+  "image-convert": [
+   "Afbeelding converteren",
+   "Sla een afbeelding opnieuw op als PNG, JPEG of WebP."
+  ],
+  "image-resize": [
+   "Afbeelding verkleinen",
+   "Wijzig de afmetingen van een afbeelding met behoud van de beeldverhouding."
+  ],
+  "image-crop": [
+   "Afbeelding bijsnijden",
+   "Snijd een foto bij door een kader te slepen of exacte afmetingen in te voeren."
+  ],
+  "image-rotate": [
+   "Afbeelding draaien",
+   "Draai een foto 90° of zet hem een paar graden recht."
+  ],
+  "image-flip": [
+   "Afbeelding spiegelen",
+   "Spiegel één afbeelding of een hele reeks horizontaal, verticaal of allebei."
+  ],
+  "pdf-merge": [
+   "PDF samenvoegen",
+   "Voeg PDF-bestanden op volgorde samen en kies welke pagina’s erin komen."
+  ],
+  "pdf-split": [
+   "PDF splitsen",
+   "Haal pagina’s eruit, verwijder ze of splits een PDF in kleinere bestanden."
+  ],
+  "pdf-reorder": [
+   "Pagina’s herschikken",
+   "Bekijk, verplaats en verwijder pagina’s voordat je een nieuwe PDF opslaat."
+  ],
+  "pdf-rotate": [
+   "Pagina’s draaien",
+   "Draai geselecteerde PDF-pagina’s en controleer de stand voordat je opslaat."
+  ],
+  "pdf-to-images": [
+   "PDF naar afbeeldingen",
+   "Exporteer PDF-pagina’s als PNG-, JPG- of WebP-afbeeldingen."
+  ],
+  "pdf-to-jpg": [
+   "PDF naar JPG",
+   "Sla PDF-pagina’s op als JPEG-afbeeldingen met instelbare resolutie en kwaliteit."
+  ],
+  "pdf-to-png": [
+   "PDF naar PNG",
+   "Sla geselecteerde PDF-pagina’s op als verliesloze PNG-afbeeldingen."
+  ],
+  "images-to-pdf": [
+   "Afbeeldingen naar PDF",
+   "Zet afbeeldingen op volgorde, kies de pagina-indeling en sla ze op als één PDF."
+  ],
+  "pdf-compress": [
+   "PDF comprimeren",
+   "Maak een PDF kleiner voor e-mail of uploaden, terwijl de tekst selecteerbaar blijft."
+  ],
+  "pdf-watermark": [
+   "Watermerk toevoegen",
+   "Zet tekst of een logo over je PDF-pagina’s en bekijk het meteen op je document."
+  ],
+  "pdf-page-numbers": [
+   "Paginanummers toevoegen",
+   "Nummer PDF-pagina’s in elke hoek, met je eigen notatie en beginnummer."
+  ],
+  "pdf-organizer": [
+   "Pagina’s ordenen",
+   "Bekijk elke pagina als miniatuur en draai, dupliceer, verwijder, herschik of voeg lege pagina’s toe."
+  ],
+  "pdf-extract": [
+   "Pagina’s extraheren",
+   "Kies pagina’s uit de miniaturen en sla ze op als nieuwe PDF."
+  ],
+  "pdf-delete-pages": [
+   "Pagina’s verwijderen",
+   "Selecteer de pagina’s die je niet nodig hebt en sla de PDF zonder die pagina’s op."
+  ],
+  "pdf-delete-blank": [
+   "Pagina’s verwijderen op bereik",
+   "Verwijder pagina’s op nummer of bereik en vind lege pagina’s automatisch."
+  ],
+  "pdf-extract-odd-even": [
+   "Oneven of even pagina’s extraheren",
+   "Bewaar alleen de oneven of alleen de even pagina’s, bijvoorbeeld om dubbelzijdige scans te herstellen."
+  ],
+  "pdf-reverse": [
+   "Paginavolgorde omkeren",
+   "Draai de paginavolgorde van een PDF om, zodat de laatste pagina voorop staat."
+  ],
+  "pdf-duplicate": [
+   "Pagina’s dupliceren",
+   "Kopieer geselecteerde pagina’s en zet elke kopie direct na het origineel."
+  ],
+  "pdf-to-webp": [
+   "PDF naar WebP",
+   "Sla PDF-pagina’s op als kleine, scherpe WebP-afbeeldingen."
+  ],
+  "pdf-header-footer": [
+   "PDF-kop- en voettekst",
+   "Zet tekst boven- of onderaan pagina’s, met paginanummers, datums en bestandsnamen."
+  ],
+  "pdf-bates": [
+   "Bates-nummering",
+   "Zet doorlopende Bates-nummers met je eigen voorvoegsel op juridische documenten."
+  ],
+  "pdf-add-date": [
+   "Datum aan PDF toevoegen",
+   "Zet een datum, en desgewenst de tijd, op PDF-pagina’s."
+  ],
+  "pdf-inspector": [
+   "PDF-metadata",
+   "Bekijk en bewerk de titel, auteur, het onderwerp en de trefwoorden van een PDF."
+  ],
+  "pdf-remove-metadata": [
+   "PDF-metadata verwijderen",
+   "Verwijder auteur, software, datums en andere verborgen eigenschappen voordat je deelt."
+  ],
+  "pdf-page-counter": [
+   "PDF-pagina’s tellen",
+   "Tel de pagina’s van één of meerdere PDF’s tegelijk, met een totaal."
+  ],
+  "pdf-page-dimensions": [
+   "PDF-paginaformaat en -stand",
+   "Zie het formaat van elke pagina in punten, millimeters en inches, met de papiernaam."
+  ],
+  "pdf-version": [
+   "PDF-versie controleren",
+   "Controleer de versie, versleuteling, toegankelijkheidstags, lettertypen en bijlagen van een PDF."
+  ],
+  "pdf-crop": [
+   "PDF bijsnijden",
+   "Snijd de randen van PDF-pagina’s bij, of vind en verwijder witte marges automatisch."
+  ],
+  "pdf-margins": [
+   "Marges aan PDF toevoegen",
+   "Voeg witruimte rond de pagina-inhoud toe om te binden, aantekeningen te maken of af te drukken."
+  ],
+  "pdf-resize": [
+   "PDF-paginaformaat wijzigen",
+   "Zet elke pagina op hetzelfde papierformaat, zoals A4 of Letter, met passend geschaalde inhoud."
+  ],
+  "pdf-n-up": [
+   "Meerdere pagina’s per vel",
+   "Druk 2, 4 of meer pagina’s af op elk vel en bespaar papier."
+  ],
+  "pdf-booklet": [
+   "PDF-boekje maken",
+   "Zet pagina’s zo dat een dubbelzijdige afdruk tot een boekje gevouwen kan worden."
+  ],
+  "pdf-interleave": [
+   "Voor- en achterkant samenvoegen",
+   "Voeg apart gescande voor- en achterkanten samen in de juiste volgorde."
+  ],
+  "pdf-to-text": [
+   "PDF naar tekst",
+   "Haal de tekst uit een PDF als nette platte tekst om te kopiëren."
+  ],
+  "pdf-word-counter": [
+   "Woorden in PDF tellen",
+   "Tel woorden, tekens en leestijd in een PDF, per pagina."
+  ],
+  "pdf-attachments": [
+   "PDF-bijlagen extraheren",
+   "Vind ingesloten bestanden in een PDF en sla ze één voor één of allemaal tegelijk op."
+  ],
+  "pdf-fonts": [
+   "PDF-lettertypen inspecteren",
+   "Bekijk elk lettertype in een PDF, met het type, de pagina’s waarop het staat en of het is ingesloten."
+  ],
+  "pdf-color-space": [
+   "PDF-kleurruimte inspecteren",
+   "Controleer vóór het drukken of pagina’s en afbeeldingen RGB, CMYK, grijstinten of steunkleuren gebruiken."
+  ],
+  "pdf-structure": [
+   "PDF-structuur inspecteren",
+   "Blader door de objectboom van een PDF en kijk in dictionaries en streams."
+  ],
+  "pdf-size-analyzer": [
+   "PDF-grootte analyseren",
+   "Zie waardoor een PDF zo groot is: afbeeldingen, lettertypen, pagina-inhoud of bijlagen."
+  ],
+  "pdf-viewer": [
+   "PDF-viewer",
+   "Lees een PDF met zoomen, zoeken en selecteerbare tekst, zonder hem te uploaden."
+  ],
+  "pdf-presentation": [
+   "PDF-presentatiemodus",
+   "Toon een PDF als dia’s op volledig scherm, te bedienen met toetsenbord, klikken en vegen."
+  ],
+  "pdf-screenshot": [
+   "PDF-screenshot",
+   "Leg elk deel van een pagina vast als scherpe PNG-afbeelding."
+  ],
+  "text-to-pdf": [
+   "Tekst naar PDF",
+   "Zet platte tekst om in een nette PDF met je eigen papierformaat, marges en lettertype."
+  ],
+  "markdown-to-pdf": [
+   "Markdown naar PDF",
+   "Maak van Markdown een opgemaakte PDF met koppen, lijsten, tabellen en code."
+  ],
+  "html-to-pdf": [
+   "HTML naar PDF",
+   "Zet HTML met opmaak veilig om in een PDF, met scripts uitgeschakeld."
+  ],
+  "pdf-protect": [
+   "PDF beveiligen",
+   "Zet een wachtwoord op een PDF met AES-256-versleuteling en bepaal wat lezers mogen doen."
+  ],
+  "pdf-unlock": [
+   "PDF ontgrendelen",
+   "Verwijder het wachtwoord en de beperkingen van een PDF waarvan je het wachtwoord hebt."
+  ],
+  "pdf-change-password": [
+   "PDF-wachtwoord wijzigen",
+   "Vervang het wachtwoord of de rechten van een beveiligde PDF."
+  ],
+  "pdf-restrict": [
+   "PDF-rechten beperken",
+   "Voorkom dat lezers een PDF afdrukken, kopiëren of bewerken."
+  ],
+  "pdf-images": [
+   "Afbeeldingen uit PDF halen",
+   "Sla elke afbeelding in een PDF op in volledige resolutie, met behoud van transparantie."
+  ],
+  "pdf-flatten": [
+   "PDF-formulier platmaken",
+   "Maak ingevulde formulierwaarden onderdeel van de pagina, zodat ze goed afdrukken en niet meer te bewerken zijn."
+  ],
+  "pdf-redact": [
+   "PDF redigeren (veilig)",
+   "Maak tekst en gebieden definitief zwart. Geredigeerde pagina’s worden opnieuw opgebouwd, zodat er niets verborgen achterblijft."
+  ],
+  "pdf-compare": [
+   "PDF’s vergelijken",
+   "Vind de verschillen tussen twee versies van een PDF, visueel en woord voor woord."
+  ],
+  "pdf-studio": [
+   "PDF Studio",
+   "Orden pagina’s, combineer PDF’s en afbeeldingen, en annoteer of onderteken, alles op één plek."
+  ],
+  "pdf-editor": [
+   "PDF-editor",
+   "Voeg tekst, witte vlakken, tekeningen, afbeeldingen en handtekeningen toe aan elke pagina."
+  ],
+  "pdf-annotate": [
+   "PDF annoteren",
+   "Markeer, onderstreep, doorhaal, teken vormen en pijlen, en voeg notities toe."
+  ],
+  "pdf-sign": [
+   "PDF ondertekenen",
+   "Teken, typ of upload je handtekening en plaats hem waar je wilt in een PDF."
+  ],
+  "docx-to-pdf": [
+   "Word naar PDF",
+   "Zet een .docx-bestand om in een PDF met behoud van tekst, tabellen, afbeeldingen en opmaak."
+  ],
+  "pptx-to-pdf": [
+   "PowerPoint naar PDF",
+   "Zet een .pptx-presentatie om in een PDF met één dia per pagina."
+  ],
+  "pdf-to-html": [
+   "PDF naar HTML",
+   "Zet een PDF om in nette HTML met koppen, alinea’s en lijsten, of behoud de exacte opmaak."
+  ],
+  "avif-to-jpg": [
+   "AVIF naar JPG",
+   "Zet AVIF-afbeeldingen om in breed ondersteunde JPG-bestanden, één of meerdere tegelijk."
+  ],
+  "avif-to-png": [
+   "AVIF naar PNG",
+   "Zet AVIF-afbeeldingen om in verliesloze PNG-bestanden, met behoud van transparantie."
+  ],
+  "bmp-to-png": [
+   "BMP naar PNG",
+   "Zet grote BMP-bitmaps om in compacte, verliesloze PNG-bestanden."
+  ],
+  "gif-to-png": [
+   "GIF naar PNG",
+   "Sla GIF-afbeeldingen op als PNG, met behoud van transparantie."
+  ],
+  "jpg-to-png": [
+   "JPG naar PNG",
+   "Zet JPG-foto’s om in verliesloze PNG-bestanden."
+  ],
+  "jpg-to-webp": [
+   "JPG naar WebP",
+   "Zet JPG-foto’s om in kleinere WebP-bestanden voor het web."
+  ],
+  "png-to-jpg": [
+   "PNG naar JPG",
+   "Zet PNG-afbeeldingen om in JPG, met een achtergrondkleur voor transparante delen."
+  ],
+  "png-to-webp": [
+   "PNG naar WebP",
+   "Zet PNG-afbeeldingen om in WebP, met behoud van transparantie op een fractie van de grootte."
+  ],
+  "webp-to-jpg": [
+   "WebP naar JPG",
+   "Zet WebP-afbeeldingen om in JPG, zodat ze overal openen."
+  ],
+  "webp-to-png": [
+   "WebP naar PNG",
+   "Zet WebP-afbeeldingen om in verliesloze PNG-bestanden."
+  ],
+  "svg-to-png": [
+   "SVG naar PNG",
+   "Zet SVG-afbeeldingen om in scherpe PNG’s op het formaat dat je kiest."
+  ],
+  "batch-convert": [
+   "Batchconverter",
+   "Zet veel afbeeldingen tegelijk om in PNG, JPEG of WebP, desgewenst verkleind."
+  ],
+  "batch-compress": [
+   "Batchcompressie",
+   "Comprimeer veel foto’s tegelijk en zie per foto hoeveel je bespaart."
+  ],
+  "image-optimizer": [
+   "Afbeelding optimaliseren",
+   "Vind de kleinste versie van een afbeelding die er nog goed uitziet, met een voor-en-naslider."
+  ],
+  "batch-resize": [
+   "Batch verkleinen",
+   "Verklein veel afbeeldingen tot een maximale grootte, een percentage of exacte afmetingen."
+  ],
+  "batch-rotate": [
+   "Batch draaien",
+   "Draai of spiegel veel afbeeldingen tegelijk."
+  ],
+  "batch-crop": [
+   "Batch bijsnijden op verhouding",
+   "Snijd veel afbeeldingen bij tot dezelfde vorm, zoals vierkant of 16:9."
+  ],
+  "image-transform": [
+   "Draaien, spiegelen en bijsnijden (batch)",
+   "Pas dezelfde rotatie, spiegeling en uitsnede toe op veel afbeeldingen."
+  ],
+  "batch-images": [
+   "Afbeeldingen in batch bewerken",
+   "Draai, snijd bij, verklein en converteer veel afbeeldingen in één keer."
+  ],
+  "grayscale-image": [
+   "Afbeelding naar grijstinten",
+   "Zet een kleurenfoto helemaal of gedeeltelijk om in grijstinten."
+  ],
+  "sepia-filter": [
+   "Sepiafilter",
+   "Geef een foto een warme, ouderwetse bruine tint."
+  ],
+  "invert-image": [
+   "Kleuren omkeren",
+   "Zet elke kleur om in het tegenovergestelde, zoals een negatief."
+  ],
+  "blur-image": [
+   "Afbeelding vervagen",
+   "Maak een foto zachter met een instelbare vervaging."
+  ],
+  "sharpen-image": [
+   "Afbeelding verscherpen",
+   "Maak zachte of licht onscherpe foto’s scherper."
+  ],
+  "hue-shift": [
+   "Tint verschuiven",
+   "Draai elke kleur in een afbeelding rond de kleurencirkel."
+  ],
+  "gamma-correction": [
+   "Gammacorrectie",
+   "Maak middentonen lichter of donkerder zonder dat de hoge lichten uitbijten."
+  ],
+  "posterize-image": [
+   "Afbeelding posteriseren",
+   "Breng kleuren terug tot egale vlakken voor een posterlook."
+  ],
+  "threshold-image": [
+   "Zwart-witdrempel",
+   "Maak elke pixel puur zwart of wit, voor scans en sjablonen."
+  ],
+  "solarize-image": [
+   "Solariseren",
+   "Keer de lichtste tonen om voor een surrealistisch donkere-kamereffect."
+  ],
+  "emboss-image": [
+   "Reliëfeffect",
+   "Laat randen er verheven uitzien, als geslagen metaal."
+  ],
+  "edge-detection": [
+   "Randdetectie",
+   "Teken de vormen in een afbeelding uit met lijnen."
+  ],
+  "vignette-effect": [
+   "Vignet",
+   "Maak de hoeken donkerder om de aandacht naar het midden te trekken."
+  ],
+  "film-grain": [
+   "Filmkorrel",
+   "Geef een digitale foto de textuur van analoge film."
+  ],
+  "duotone-generator": [
+   "Duotone-effect",
+   "Zet een afbeelding om in twee kleuren, van schaduwen tot hoge lichten."
+  ],
+  "colorize-image": [
+   "Afbeelding inkleuren",
+   "Kleur een afbeelding in met één kleur."
+  ],
+  "image-pixelate": [
+   "Pixeleren",
+   "Zet een afbeelding om in grote vierkante blokken."
+  ],
+  "pixel-art-maker": [
+   "Pixelart maken",
+   "Maak van een foto retro pixelart met een beperkt kleurenpalet."
+  ],
+  "photo-to-sketch": [
+   "Foto naar potloodschets",
+   "Maak van een foto een zachte potloodtekening."
+  ],
+  "halftone-generator": [
+   "Rasterafbeelding maken",
+   "Maak het gedrukte stippenpatroon van kranten en strips na."
+  ],
+  "image-effects": [
+   "Afbeeldingseffecten",
+   "Pas een van 21 effecten toe, van duotone tot potloodschets, met instelbare sterkte."
+  ],
+  "image-filters": [
+   "Fotofilters",
+   "Fotolooks met één klik, zoals Cinematic, Vintage, Noir en Film."
+  ],
+  "color-blindness-simulator": [
+   "Kleurenblindheidssimulator",
+   "Zie hoe een afbeelding eruitziet met protanopie, deuteranopie, tritanopie of zonder kleurenzien."
+  ],
+  "image-color-blindness": [
+   "Kleurenblindheid testen (afbeelding)",
+   "Vergelijk een afbeelding naast elkaar door vier soorten kleurenzien."
+  ],
+  "screenshot-studio": [
+   "Screenshotstudio",
+   "Maak screenshots presentabel met een kader, verloopachtergrond, opvulling en schaduw."
+  ],
+  "macos-window-frame": [
+   "macOS-vensterkader",
+   "Zet een screenshot in een macOS-venster met de gekleurde vensterknoppen."
+  ],
+  "windows-window-frame": [
+   "Windows-vensterkader",
+   "Zet een screenshot in een vensterkader in Windows-stijl."
+  ],
+  "browser-mockup": [
+   "Browsermockup",
+   "Zet een screenshot in een browservenster met je eigen adres."
+  ],
+  "phone-mockup": [
+   "Telefoonmockup",
+   "Zet een screenshot in een modern telefoonframe."
+  ],
+  "laptop-mockup": [
+   "Laptopmockup",
+   "Zet een screenshot op een laptopscherm."
+  ],
+  "image-border": [
+   "Rand en lijst toevoegen",
+   "Voeg een effen rand of passe-partout toe rond een afbeelding."
+  ],
+  "rounded-corners": [
+   "Afgeronde hoeken",
+   "Rond de hoeken van een afbeelding af met transparante randen."
+  ],
+  "circle-crop": [
+   "Rond bijsnijden",
+   "Snijd een afbeelding rond bij, ideaal voor profielfoto’s."
+  ],
+  "meme-generator": [
+   "Memegenerator",
+   "Voeg klassieke memetekst boven en onder toe, een onderschriftbalk of vrije tekst."
+  ],
+  "add-caption": [
+   "Onderschrift toevoegen",
+   "Voeg een tekstbalk boven of onder een afbeelding toe."
+  ],
+  "add-text-to-image": [
+   "Tekst op afbeelding zetten",
+   "Zet tekst waar je wilt op een afbeelding, met je eigen lettertype en stijl."
+  ],
+  "image-watermark": [
+   "Watermerk op afbeelding",
+   "Voeg een tekst- of logowatermerk toe aan één of meerdere afbeeldingen."
+  ],
+  "image-combine": [
+   "Afbeeldingen combineren",
+   "Zet afbeeldingen naast elkaar, onder elkaar of in een raster, met tussenruimte en achtergrond."
+  ],
+  "screenshot-stitch-horizontal": [
+   "Afbeeldingen aan elkaar zetten (naast elkaar)",
+   "Zet afbeeldingen van links naar rechts aan elkaar op dezelfde hoogte, zonder tussenruimte."
+  ],
+  "screenshot-stitch-vertical": [
+   "Screenshots aan elkaar zetten (verticaal)",
+   "Zet screenshots onder elkaar tot één lange afbeelding."
+  ],
+  "contact-sheet": [
+   "Contactafdruk",
+   "Zet veel foto’s als miniaturen met labels op één vel."
+  ],
+  "sprite-sheet-generator": [
+   "Spritesheetgenerator",
+   "Bundel iconen of animatieframes in één PNG, met CSS en een JSON-atlas."
+  ],
+  "image-split": [
+   "Afbeelding opsplitsen",
+   "Knip een afbeelding in een raster van tegels, zoals een Instagram-raster van 3 × 3."
+  ],
+  "gif-maker": [
+   "GIF maken",
+   "Maak van een reeks afbeeldingen een geanimeerde GIF met je eigen timing."
+  ],
+  "gif-frames": [
+   "GIF-frames extraheren",
+   "Bekijk elk frame van een geanimeerde GIF en sla de frames die je wilt op als afbeelding."
+  ],
+  "image-compare": [
+   "Afbeeldingen vergelijken",
+   "Vergelijk twee afbeeldingen met een schuifregelaar, een overlay of een kaart van wat er veranderd is."
+  ],
+  "image-metadata": [
+   "Afbeeldingsmetadata",
+   "Bekijk de camera, instellingen, datum en gps-locatie van een foto, en elk EXIF-, XMP- en IPTC-veld."
+  ],
+  "remove-metadata": [
+   "Metadata verwijderen",
+   "Verwijder gps-locatie, camera- en datumgegevens uit foto’s zonder kwaliteitsverlies."
+  ],
+  "image-dimensions": [
+   "Afmetingen van afbeelding",
+   "Controleer de breedte, hoogte, beeldverhouding en megapixels van één of meerdere afbeeldingen."
+  ],
+  "image-viewer": [
+   "Afbeeldingsviewer",
+   "Bekijk foto’s privé met zoomen, verschuiven, draaien en ware pixelgrootte."
+  ],
+  "image-to-base64": [
+   "Afbeelding naar Base64",
+   "Zet een afbeelding om in een data-URL of een kant-en-klaar HTML-, CSS- of Markdown-fragment."
+  ],
+  "image-to-ico": [
+   "Afbeelding naar ICO",
+   "Maak een .ico-icoon voor Windows en browsers met meerdere formaten erin."
+  ],
+  "favicon-generator": [
+   "Favicongenerator",
+   "Maak alle favicons die een website nodig heeft uit één logo, met de HTML-tags om te plakken."
+  ],
+  "app-icon-generator": [
+   "App-icoongenerator",
+   "Maak iOS-, Android- en web-app-iconen in alle vereiste formaten uit één afbeelding."
+  ],
+  "text-favicon": [
+   "Favicon van letter of emoji",
+   "Maak een favicon van een letter of emoji op een gekleurde vorm."
+  ],
+  "color-extractor": [
+   "Kleur uit afbeelding halen",
+   "Klik op een pixel om de kleur in HEX, RGB of HSL te krijgen, met vergrootglas."
+  ],
+  "image-palette": [
+   "Palet uit afbeelding",
+   "Haal de hoofdkleuren uit een afbeelding als palet voor CSS, Tailwind of designtools."
+  ],
+  "image-to-ascii": [
+   "Afbeelding naar ASCII-art",
+   "Maak van een afbeelding tekstkunst, in gewone tekens of in kleur."
+  ],
+  "remove-background": [
+   "Effen achtergrond verwijderen",
+   "Maak een effen achtergrondkleur transparant, met strakke randen."
+  ],
+  "remove-white-background": [
+   "Witte achtergrond verwijderen",
+   "Maak de witte achtergrond van een logo of productfoto transparant."
+  ],
+  "green-screen-remover": [
+   "Green screen verwijderen",
+   "Key een groen of blauw scherm weg en verwijder kleurlekkage langs de randen."
+  ],
+  "signature-extractor": [
+   "Handtekening uitknippen",
+   "Haal een handtekening van papier als transparante PNG voor documenten."
+  ],
+  "image-redact": [
+   "Vervagen en onherkenbaar maken",
+   "Pixeleer, vervaag of maak gezichten, kentekens en persoonsgegevens zwart."
+  ],
+  "webcam-photo": [
+   "Webcamfoto",
+   "Maak foto’s met je webcam, met timer en spiegeloptie."
+  ],
+  "background-generator": [
+   "Achtergrondgenerator",
+   "Maak verloopwallpapers en achtergronden in elk formaat, met bijpassende CSS."
+  ],
+  "css-pattern-generator": [
+   "CSS-patroongenerator",
+   "Maak strepen, stippen, rasters en ruiten in pure CSS of als afbeelding."
+  ],
+  "mesh-gradient-generator": [
+   "Mesh-verloopgenerator",
+   "Maak zachte, vloeiende mesh-verlopen met bijpassende CSS."
+  ],
+  "noise-texture-generator": [
+   "Ruistextuurgenerator",
+   "Maak naadloze korrel-, wolken- en marmertexturen in je eigen kleuren."
+  ],
+  "pattern-generator": [
+   "Patroongenerator",
+   "Maak naadloze SVG-patronen zoals zeshoeken, golven en driehoeken."
+  ],
+  "placeholder-image": [
+   "Placeholder-afbeelding maken",
+   "Maak placeholder-afbeeldingen in elk formaat, als PNG, JPEG, WebP of SVG."
+  ],
+  "photo-editor": [
+   "Foto-editor",
+   "Pas belichting, kleur en witbalans aan, voeg filters toe en snijd foto’s bij of draai ze."
+  ],
+  "character-counter": [
+   "Tekens tellen",
+   "Tel tekens met en zonder spaties en controleer limieten voor posts, sms en SEO."
+  ],
+  "line-counter": [
+   "Regels tellen",
+   "Tel regels, lege regels en de langste regel in elke tekst."
+  ],
+  "paragraph-counter": [
+   "Alinea’s tellen",
+   "Tel alinea’s, zinnen en woorden per alinea."
+  ],
+  "sentence-counter": [
+   "Zinnen tellen",
+   "Tel zinnen, zie de gemiddelde lengte en vind zinnen die te lang zijn."
+  ],
+  "reading-time": [
+   "Leestijd berekenen",
+   "Schat hoe lang het duurt om een tekst te lezen en hardop voor te lezen."
+  ],
+  "text-analyzer": [
+   "Tekstanalyse",
+   "Alle tellingen op één plek, met leesbaarheidsscores en de meest gebruikte woorden."
+  ],
+  "duplicate-word-finder": [
+   "Dubbele woorden vinden",
+   "Vind verdubbelde woorden zoals “de de” en de woorden die je het vaakst herhaalt."
+  ],
+  "repeated-phrase-finder": [
+   "Herhaalde zinsdelen vinden",
+   "Vind zinsdelen die je vaker dan één keer gebruikt, van twee woorden tot hele zinnen."
+  ],
+  "case-converter": [
+   "Hoofdletters omzetten",
+   "Zet tekst om in zinsopbouw, kleine letters, HOOFDLETTERS, Title Case en meer."
+  ],
+  "fancy-text-generator": [
+   "Fancy tekst maken",
+   "Zet tekst om in vet, schrijfletters, gotisch, bubbels en andere Unicode-stijlen die je overal kunt plakken."
+  ],
+  "bold-text-generator": [
+   "Vetgedrukte tekst maken",
+   "Maak vette tekst die vet blijft als je hem in posts en bio’s plakt."
+  ],
+  "italic-text-generator": [
+   "Cursieve tekst maken",
+   "Maak schuine tekst die je overal kunt plakken, zelfs waar opmaak niet mag."
+  ],
+  "cursive-text-generator": [
+   "Schrijfletters maken",
+   "Schrijf in sierlijke schrijfletters en gotische letters om te kopiëren en plakken."
+  ],
+  "bubble-text": [
+   "Bubbeltekst",
+   "Zet letters in rondjes en vierkantjes: ⓑⓤⓑⓑⓛⓔ-tekst om te kopiëren en plakken."
+  ],
+  "small-caps-text": [
+   "Kleinkapitalen",
+   "Schrijf in ꜱᴍᴀʟʟ ᴄᴀᴘꜱ of in piepkleine superscriptletters."
+  ],
+  "strikethrough-text": [
+   "Doorgestreepte tekst",
+   "Streep tekst door of onderstreep hem op plekken waar opmaak niet mag."
+  ],
+  "upside-down-text": [
+   "Ondersteboven tekst",
+   "Zet tekst op zijn kop of schrijf hem achterstevoren."
+  ],
+  "fancy-to-plain-text": [
+   "Fancy tekst naar gewone tekst",
+   "Zet vette, sierlijke, bubbel- en andere fancy Unicode-letters terug om in normale tekst."
+  ],
+  "encrypt-text": [
+   "Tekst versleutelen",
+   "Beveilig een bericht met een wachtwoord via AES-256-versleuteling."
+  ],
+  "decrypt-text": [
+   "Tekst ontsleutelen",
+   "Ontgrendel een bericht dat hier met een wachtwoord is versleuteld."
+  ],
+  "text-redactor": [
+   "Tekst anonimiseren",
+   "Verberg e-mailadressen, telefoonnummers, kaartnummers en namen voordat je tekst deelt."
+  ],
+  "extract-emails": [
+   "E-mailadressen extraheren",
+   "Haal alle e-mailadressen uit een tekst, zonder dubbele."
+  ],
+  "extract-urls": [
+   "URL’s extraheren",
+   "Haal alle links uit een tekst, of alleen de domeinen."
+  ],
+  "extract-phone-numbers": [
+   "Telefoonnummers extraheren",
+   "Vind telefoonnummers in een tekst en zet ze in één notatie op een rij."
+  ],
+  "extract-numbers": [
+   "Getallen extraheren",
+   "Haal de getallen uit een tekst, met totaal en gemiddelde als je dat nodig hebt."
+  ],
+  "extract-hashtags": [
+   "Hashtags extraheren",
+   "Bekijk alle hashtags in een post of tekst en hoe vaak elke hashtag voorkomt."
+  ],
+  "extract-mentions": [
+   "Vermeldingen extraheren",
+   "Bekijk alle @vermeldingen in een post of tekst."
+  ],
+  "find-replace": [
+   "Zoeken en vervangen",
+   "Vervang woorden of patronen in tekst, hoofdlettergevoelig en op hele woorden."
+  ],
+  "remove-duplicate-lines": [
+   "Dubbele regels verwijderen",
+   "Verwijder herhaalde regels en bewaar de eerste of laatste."
+  ],
+  "remove-empty-lines": [
+   "Lege regels verwijderen",
+   "Verwijder lege regels, of laat er één staan tussen alinea’s."
+  ],
+  "remove-extra-spaces": [
+   "Extra spaties verwijderen",
+   "Vervang dubbele spaties en tabs door enkele spaties."
+  ],
+  "trim-whitespace": [
+   "Witruimte bijsnijden",
+   "Verwijder spaties en tabs aan het begin en eind van elke regel."
+  ],
+  "text-cleaner": [
+   "Tekst opschonen",
+   "Schoon tekst op die je uit PDF’s, Word of het web plakt: onzichtbare tekens, rare spaties en extra lege regels."
+  ],
+  "smart-quotes": [
+   "Krulquotes naar rechte quotes",
+   "Zet gekrulde aanhalingstekens en streepjes om in gewone, of andersom."
+  ],
+  "sort-lines": [
+   "Regels sorteren",
+   "Sorteer regels alfabetisch, op getal of op lengte."
+  ],
+  "reverse-lines": [
+   "Regels omkeren",
+   "Keer de volgorde van regels, de woorden per regel of de letters om."
+  ],
+  "shuffle-lines": [
+   "Regels husselen",
+   "Zet regels in willekeurige volgorde, voor lootjes, quizzen en lijsten."
+  ],
+  "line-numbers": [
+   "Regelnummers",
+   "Zet nummers aan het begin van elke regel, of haal ze weg."
+  ],
+  "strip-html-tags": [
+   "HTML-tags verwijderen",
+   "Verwijder HTML-tags en houd leesbare platte tekst over."
+  ],
+  "html-to-markdown": [
+   "HTML naar Markdown",
+   "Zet HTML, inclusief tabellen en code, om in nette Markdown."
+  ],
+  "markdown-to-html": [
+   "Markdown naar HTML",
+   "Zet Markdown om in HTML, als fragment of als volledige pagina."
+  ],
+  "markdown-editor": [
+   "Markdown-editor",
+   "Schrijf Markdown met een werkbalk en live voorbeeld. Je concept blijft op dit apparaat."
+  ],
+  "markdown-preview": [
+   "Markdown-voorbeeld",
+   "Plak Markdown en zie hoe het eruitziet, met tabellen en takenlijsten."
+  ],
+  "markdown-formatter": [
+   "Markdown-formatter",
+   "Maak Markdown netjes: consistente lijsten, uitgelijnde tabellen en strakke witruimte."
+  ],
+  "markdown-toc": [
+   "Markdown-inhoudsopgave maken",
+   "Maak een gelinkte inhoudsopgave van de koppen in een Markdown-document."
+  ],
+  "markdown-link-extractor": [
+   "Markdown-links extraheren",
+   "Bekijk alle links en afbeeldingen in een Markdown-document."
+  ],
+  "markdown-diff": [
+   "Markdown vergelijken",
+   "Vergelijk twee Markdown-documenten, met de optie om opmaakwijzigingen te negeren."
+  ],
+  "text-diff": [
+   "Tekst vergelijken",
+   "Vergelijk twee teksten en zie wat er veranderd is, per regel en per woord."
+  ],
+  "lorem-ipsum": [
+   "Lorem ipsum-generator",
+   "Maak opvultekst in alinea’s, zinnen, woorden of lijstitems."
+  ],
+  "unit-converter": [
+   "Eenheden omrekenen",
+   "Reken lengte, gewicht, volume, temperatuur, energie, druk en meer in één keer om."
+  ],
+  "length-converter": [
+   "Lengte omrekenen",
+   "Reken meters, feet, inches, mijlen en alle andere lengte-eenheden om."
+  ],
+  "area-converter": [
+   "Oppervlakte omrekenen",
+   "Reken vierkante meters, square feet, acres, hectares en meer om."
+  ],
+  "volume-converter": [
+   "Volume omrekenen",
+   "Reken liters, gallons, cups, fluid ounces en kubieke eenheden om."
+  ],
+  "weight-converter": [
+   "Gewicht omrekenen",
+   "Reken kilogrammen, ponden, ounces, stones en tonnen om."
+  ],
+  "speed-converter": [
+   "Snelheid omrekenen",
+   "Reken km/h, mph, knopen, meter per seconde en Mach om."
+  ],
+  "temperature-converter": [
+   "Temperatuur omrekenen",
+   "Reken Celsius, Fahrenheit, Kelvin en Rankine om."
+  ],
+  "bytes-converter": [
+   "Bytes omrekenen",
+   "Reken bytes, KB, MB, GB, TB en de 1024-varianten KiB, MiB en GiB om."
+  ],
+  "add-days": [
+   "Dagen optellen / aftrekken",
+   "Vind de datum die een aantal dagen, werkdagen, weken, maanden of jaren verderop ligt."
+  ],
+  "age-calculator": [
+   "Leeftijd berekenen",
+   "Bereken je exacte leeftijd in jaren, maanden en dagen, en het aantal dagen tot je volgende verjaardag."
+  ],
+  "date-difference": [
+   "Verschil tussen datums",
+   "Tel de dagen, weken, maanden en jaren tussen twee datums."
+  ],
+  "working-days": [
+   "Werkdagen berekenen",
+   "Tel de werkdagen tussen twee datums, zonder weekenden en je eigen feestdagen."
+  ],
+  "duration-calculator": [
+   "Tijdsduur berekenen",
+   "Bereken de tijd tussen twee datums en tijdstippen in dagen, uren en minuten."
+  ],
+  "time-calculator": [
+   "Tijd optellen en aftrekken",
+   "Tel uren, minuten en seconden op of trek ze af, zoals 1:45 + 2h 30m."
+  ],
+  "week-number": [
+   "Weeknummer",
+   "Vind het ISO-weeknummer van elke datum, met de datums die bij die week horen."
+  ],
+  "iso-8601-formatter": [
+   "ISO 8601-formatter",
+   "Schrijf een datum en tijd in ISO 8601, RFC 2822, week-, ordinale en Unix-notatie."
+  ],
+  "relative-time": [
+   "Relatieve tijd",
+   "Zet een datum om in “3 dagen geleden” of “over 2 uur”, in meerdere talen."
+  ],
+  "average-calculator": [
+   "Gemiddelde berekenen",
+   "Bereken het gemiddelde, de mediaan, modus, spreiding en standaarddeviatie van een reeks getallen."
+  ],
+  "weighted-average": [
+   "Gewogen gemiddelde",
+   "Middel waarden die niet even zwaar tellen, zoals cijfers met weging."
+  ],
+  "exponent-calculator": [
+   "Machten en wortels berekenen",
+   "Verhef getallen tot elke macht of trek elke wortel, met exacte grote uitkomsten."
+  ],
+  "factorial-calculator": [
+   "Faculteit berekenen",
+   "Bereken n! exact, zelfs voor getallen in de duizenden."
+  ],
+  "fraction-calculator": [
+   "Breuken berekenen",
+   "Tel breuken en gemengde getallen op, trek ze af, vermenigvuldig en deel ze."
+  ],
+  "gcd-lcm": [
+   "GGD en KGV berekenen",
+   "Vind de grootste gemene deler en het kleinste gemene veelvoud, met priemfactoren."
+  ],
+  "logarithm-calculator": [
+   "Logaritme berekenen",
+   "Bereken logaritmen met grondtal 10, e, 2 of elk ander grondtal."
+  ],
+  "modulo-calculator": [
+   "Modulo berekenen",
+   "Bereken a mod n, inclusief hoe negatieve getallen per programmeertaal verschillen."
+  ],
+  "percentage-calculator": [
+   "Procenten berekenen",
+   "Beantwoord elke procentvraag: X% van Y, X als percentage van Y en meer."
+  ],
+  "percentage-change": [
+   "Procentuele verandering",
+   "Bereken de procentuele stijging of daling tussen twee waarden."
+  ],
+  "prime-checker": [
+   "Priemgetal controleren",
+   "Controleer of een getal priem is en bekijk de priemfactoren, tot 40 cijfers."
+  ],
+  "proportion-calculator": [
+   "Verhoudingstabel",
+   "Los A : B = C : x op voor de ontbrekende waarde."
+  ],
+  "quadratic-solver": [
+   "Kwadratische vergelijking oplossen",
+   "Los ax² + bx + c = 0 op, met reële of complexe wortels en de top."
+  ],
+  "ratio-calculator": [
+   "Verhoudingen berekenen",
+   "Vereenvoudig verhoudingen en schaal ze naar nieuwe waarden."
+  ],
+  "roman-numerals": [
+   "Romeinse cijfers omzetten",
+   "Zet getallen om in Romeinse cijfers en terug, met elke stap uitgelegd."
+  ],
+  "number-to-words": [
+   "Getal in woorden",
+   "Schrijf elk getal uit in Engelse woorden, als hoofd- of rangtelwoord, in million- of lakh-stijl."
+  ],
+  "amount-in-words": [
+   "Bedrag in woorden (cheques)",
+   "Schrijf een geldbedrag uit in woorden voor cheques, in veel valuta."
+  ],
+  "emi-calculator": [
+   "Maandtermijn berekenen (EMI)",
+   "Bereken je maandelijkse EMI, de totale rente en het jaarlijkse restant van een lening."
+  ],
+  "loan-calculator": [
+   "Lening berekenen",
+   "Zie de maandlast en totale rente van een lening, en wat extra aflossen oplevert."
+  ],
+  "mortgage-calculator": [
+   "Hypotheek berekenen",
+   "Schat de volledige maandlast van een hypotheek, met belastingen, verzekering en PMI."
+  ],
+  "compound-interest": [
+   "Rente op rente",
+   "Zie hoe je spaargeld groeit met rente op rente en maandelijkse inleg."
+  ],
+  "simple-interest": [
+   "Enkelvoudige rente",
+   "Bereken enkelvoudige rente en het totaalbedrag."
+  ],
+  "sip-calculator": [
+   "SIP berekenen",
+   "Schat waartoe een maandelijkse belegging (SIP) kan groeien, met optionele jaarlijkse verhoging."
+  ],
+  "cagr-calculator": [
+   "CAGR berekenen",
+   "Bereken het gemiddelde jaarlijkse groeipercentage (CAGR) tussen twee waarden."
+  ],
+  "inflation-calculator": [
+   "Inflatie berekenen",
+   "Zie wat geld in de toekomst kost, of wat een toekomstig bedrag vandaag waard is."
+  ],
+  "roi-calculator": [
+   "ROI berekenen",
+   "Bereken het rendement op je investering, in totaal en per jaar."
+  ],
+  "rule-of-72": [
+   "Regel van 72",
+   "Schat hoe lang het duurt voordat geld verdubbelt bij een bepaald rendement, of welk rendement je nodig hebt."
+  ],
+  "savings-goal": [
+   "Spaardoel berekenen",
+   "Bereken hoeveel je per maand moet sparen om je doel op een bepaalde datum te halen."
+  ],
+  "salary-calculator": [
+   "Uurloon ↔ jaarsalaris",
+   "Reken loon om tussen per uur, per dag, per week, per maand en per jaar."
+  ],
+  "discount-calculator": [
+   "Korting berekenen",
+   "Bereken de prijs na korting en hoeveel je bespaart, met gestapelde kortingen en btw."
+  ],
+  "tip-calculator": [
+   "Fooi berekenen",
+   "Bereken de fooi en verdeel de rekening over meerdere personen."
+  ],
+  "split-bill": [
+   "Rekening splitsen",
+   "Verdeel een rekening naar wat ieder bestelde, met btw, fooi en gedeelde gerechten eerlijk verdeeld."
+  ],
+  "unit-price": [
+   "Prijs per eenheid vergelijken",
+   "Vergelijk de prijs per gram, liter of stuk en vind de beste deal."
+  ],
+  "vat-calculator": [
+   "Btw / GST / sales tax",
+   "Tel belasting op bij een prijs of haal hem uit een totaalbedrag."
+  ],
+  "freelance-rate-calculator": [
+   "Freelancetarief berekenen",
+   "Bereken het uur- en dagtarief dat je nodig hebt voor het inkomen dat je wilt."
+  ],
+  "electricity-cost-calculator": [
+   "Stroomkosten berekenen",
+   "Bereken wat een apparaat per dag, maand en jaar aan stroom kost."
+  ],
+  "fuel-cost-calculator": [
+   "Brandstofkosten berekenen",
+   "Schat de brandstofkosten van een rit in kilometers of mijlen."
+  ],
+  "bmi-calculator": [
+   "BMI berekenen",
+   "Bereken je body mass index in metrische of Amerikaanse eenheden, met een gezond gewichtsbereik."
+  ],
+  "calorie-calculator": [
+   "Calorieën berekenen (TDEE)",
+   "Schat hoeveel calorieën je per dag verbrandt en wat je nodig hebt om af of aan te komen."
+  ],
+  "pace-calculator": [
+   "Hardlooptempo berekenen",
+   "Bereken je tempo per kilometer en mijl, en voorspelde tijden van 5 km tot marathon."
+  ],
+  "resolution-calculator": [
+   "Resolutie berekenen",
+   "Bereken beeldverhouding, megapixels, afdrukformaat en pixeldichtheid op basis van een resolutie."
+  ],
+  "qr-generator": [
+   "QR-code maken",
+   "Maak QR-codes voor links, tekst, e-mail, telefoon, sms en locaties, met je eigen kleuren en logo."
+  ],
+  "vcard-qr": [
+   "Contact-QR-code (vCard)",
+   "Zet contactgegevens om in een QR-code die direct in de contacten van een telefoon wordt opgeslagen."
+  ],
+  "wifi-qr": [
+   "Wifi-QR-code",
+   "Maak een QR-code waarmee gasten scannen om op je wifi te komen, en druk er een kaartje voor af."
+  ],
+  "qr-scanner": [
+   "QR-code scannen",
+   "Scan QR-codes met je camera of vanaf een foto of screenshot."
+  ],
+  "barcode-generator": [
+   "Barcode maken",
+   "Maak Code 128-, EAN-, UPC-, Code 39-, ITF-14- en ISBN-barcodes als PNG of SVG."
+  ],
+  "ean-barcode": [
+   "EAN-13-barcode",
+   "Maak een EAN-13-productbarcode, met het controlecijfer automatisch berekend."
+  ],
+  "upc-barcode": [
+   "UPC-A-barcode",
+   "Maak een UPC-A-productbarcode voor de VS en Canada, met het controlecijfer toegevoegd."
+  ],
+  "timer": [
+   "Timer",
+   "Een timer met voorinstellingen, een alarm en een melding als de tijd om is."
+  ],
+  "countdown-timer": [
+   "Aftellen",
+   "Tel de dagen, uren en minuten af tot een datum of evenement."
+  ],
+  "stopwatch": [
+   "Stopwatch",
+   "Een nauwkeurige stopwatch met rondetijden, snelste en langzaamste ronde en sneltoetsen."
+  ],
+  "pomodoro-timer": [
+   "Pomodorotimer",
+   "Werk geconcentreerd in getimede sessies met korte en lange pauzes, en een alarm ertussen."
+  ],
+  "world-clock": [
+   "Wereldklok",
+   "Zie de tijd in steden over de hele wereld, en in één oogopslag of het er dag of nacht is."
+  ],
+  "timezone-converter": [
+   "Tijdzones omrekenen",
+   "Reken een tijd om tussen tijdzones en vind vergadertijden die overal uitkomen."
+  ],
+  "metronome": [
+   "Metronoom",
+   "Een stabiele metronoom met tap tempo, accenten en onderverdelingen."
+  ],
+  "noise-generator": [
+   "Witte / roze / bruine ruis",
+   "Speel witte, roze of bruine ruis af om te focussen of te slapen, met slaaptimer."
+  ],
+  "tone-generator": [
+   "Toongenerator",
+   "Speel een toon af op elke frequentie, met muzieknoten en golfvormen."
+  ],
+  "dice-roller": [
+   "Dobbelstenen en kop of munt",
+   "Gooi met elke dobbelsteen via notatie als 2d6+3, of gooi een munt op."
+  ],
+  "random-number": [
+   "Willekeurig getal",
+   "Trek willekeurige getallen in elk bereik, met of zonder herhalingen."
+  ],
+  "random-picker": [
+   "Willekeurige kiezer",
+   "Kies winnaars uit een lijst, verdeel mensen over teams of hussel een lijst."
+  ],
+  "random-name": [
+   "Willekeurige naam",
+   "Genereer willekeurige voor- en achternamen uit veel culturen."
+  ],
+  "random-color": [
+   "Willekeurige kleur",
+   "Genereer willekeurige kleuren en paletten, en zet de kleuren die je mooi vindt vast."
+  ],
+  "scientific-calculator": [
+   "Wetenschappelijke rekenmachine",
+   "Een wetenschappelijke rekenmachine met goniometrie, logaritmen, machten en geschiedenis."
+  ],
+  "scientific-calculator-pro": [
+   "Wetenschappelijke rekenmachine Pro",
+   "Complete wetenschappelijke rekenmachine: inverse en hyperbolische goniometrie, geheugen, constanten, getalnotaties en geschiedenis."
+  ],
+  "csv-analyzer": [
+   "CSV analyseren",
+   "Profileer elke kolom: types, ontbrekende waarden, unieke aantallen, bereiken en uitschieters."
+  ],
+  "csv-chart": [
+   "CSV-grafieken",
+   "Maak van CSV-data kolom-, staaf-, lijn- of spreidingsdiagrammen en sla ze op als PNG of SVG."
+  ],
+  "csv-studio": [
+   "CSV Studio",
+   "Bewerk CSV in een raster zoals een spreadsheet: cellen wijzigen, kolommen hernoemen en sorteren, rijen toevoegen of verwijderen."
+  ],
+  "csv-cleaner": [
+   "CSV opschonen",
+   "Verwijder overbodige spaties en lege rijen en kolommen, herstel getallen en maak kolomnamen netjes."
+  ],
+  "csv-duplicates": [
+   "Dubbele rijen vinden",
+   "Vind en verwijder dubbele rijen, op hele rijen of op de kolommen die je kiest."
+  ],
+  "csv-missing": [
+   "Ontbrekende waarden analyseren",
+   "Zie hoeveel waarden er per kolom ontbreken en vul ze aan of verwijder ze."
+  ],
+  "csv-sort-filter": [
+   "Data sorteren en filteren",
+   "Sorteer op meerdere kolommen en houd alleen de rijen over die aan je filters voldoen."
+  ],
+  "csv-split-column": [
+   "Kolom splitsen",
+   "Splits één kolom in meerdere, zoals volledige namen in voor- en achternaam."
+  ],
+  "csv-merge-columns": [
+   "Kolommen samenvoegen",
+   "Voeg kolommen samen tot één, met een scheidingsteken of sjabloon."
+  ],
+  "csv-formatter": [
+   "CSV-formatter",
+   "Herschrijf CSV met consistente aanhalingstekens en regeleinden, of als uitgelijnde of Markdown-tabel."
+  ],
+  "csv-delimiter-converter": [
+   "CSV-scheidingsteken wijzigen",
+   "Wissel tussen komma, puntkomma, tab en verticale streep als scheidingsteken."
+  ],
+  "csv-to-tsv": [
+   "CSV naar TSV",
+   "Zet kommagescheiden waarden om in tabgescheiden waarden."
+  ],
+  "tsv-to-csv": [
+   "TSV naar CSV",
+   "Zet tabgescheiden waarden, of cellen gekopieerd uit een spreadsheet, om in CSV."
+  ],
+  "statistics-calculator": [
+   "Statistiek berekenen",
+   "Gemiddelde, mediaan, modus, kwartielen, standaarddeviatie, scheefheid, betrouwbaarheidsinterval en uitschieters."
+  ],
+  "standard-deviation": [
+   "Standaarddeviatie berekenen",
+   "Bereken de standaarddeviatie en variantie van een steekproef of populatie, stap voor stap."
+  ],
+  "percentile-calculator": [
+   "Percentiel berekenen",
+   "Vind elk percentiel van een reeks getallen, of de percentielrang van een waarde."
+  ],
+  "camel-case": [
+   "camelCase",
+   "Zet namen en zinsdelen om in camelCase, één per regel."
+  ],
+  "pascal-case": [
+   "PascalCase",
+   "Zet namen en zinsdelen om in PascalCase voor klassen en types."
+  ],
+  "snake-case": [
+   "snake_case",
+   "Zet namen en zinsdelen om in snake_case."
+  ],
+  "constant-case": [
+   "CONSTANT_CASE",
+   "Zet namen om in CONSTANT_CASE voor constanten en omgevingsvariabelen."
+  ],
+  "kebab-case": [
+   "kebab-case",
+   "Zet namen en zinsdelen om in kebab-case voor URL’s en CSS."
+  ],
+  "dot-case": [
+   "dot.case",
+   "Zet namen om in dot.case voor configuratiesleutels."
+  ],
+  "path-case": [
+   "path/case",
+   "Zet namen om in path/case voor bestands- en routepaden."
+  ],
+  "title-case": [
+   "Title Case",
+   "Zet koppen correct in Title Case, met kleine woorden en afkortingen goed geschreven."
+  ],
+  "sentence-case": [
+   "Zinsopbouw",
+   "Herstel tekst in hoofdletters: kleine letters met een hoofdletter aan het begin van elke zin."
+  ],
+  "uppercase": [
+   "HOOFDLETTERS",
+   "Zet tekst volledig om in hoofdletters."
+  ],
+  "lowercase": [
+   "kleine letters",
+   "Zet tekst volledig om in kleine letters."
+  ],
+  "slug-generator": [
+   "Slug maken",
+   "Zet titels om in nette URL-slugs, zonder accenten en symbolen."
+  ],
+  "ascii-converter": [
+   "Tekst ⇄ ASCII-codes",
+   "Zet tekst om in tekencodes in decimaal of hex, en terug."
+  ],
+  "binary-converter": [
+   "Tekst ⇄ binair",
+   "Zet tekst om in binaire bytes en terug, met volledige Unicode-ondersteuning."
+  ],
+  "octal-converter": [
+   "Tekst ⇄ octaal",
+   "Zet tekst om in octale bytes en terug."
+  ],
+  "hex-encoder": [
+   "Hex-encoder",
+   "Zet tekst om in hexadecimale bytes, met een scheidingsteken naar keuze."
+  ],
+  "hex-decoder": [
+   "Hex-decoder",
+   "Zet hexadecimale bytes terug om in leesbare tekst."
+  ],
+  "base32-encoder": [
+   "Base32 coderen / decoderen",
+   "Codeer tekst als Base32 (RFC 4648) of decodeer hem terug."
+  ],
+  "code-point-converter": [
+   "Tekst ⇄ Unicode-codepunten",
+   "Toon het U+-codepunt van elk teken, of zet codepunten om in tekst."
+  ],
+  "unicode-converter": [
+   "Unicode-escapes omzetten",
+   "Escape en unescape Unicode voor JavaScript, JSON, Python, CSS of HTML."
+  ],
+  "html-entities": [
+   "HTML-encoder",
+   "Escape tekst voor veilig gebruik in HTML, met benoemde of numerieke entities."
+  ],
+  "html-decode": [
+   "HTML-decoder",
+   "Zet HTML-entities zoals &amp; en &eacute; terug om in tekens."
+  ],
+  "rot13": [
+   "ROT13",
+   "Codeer of decodeer tekst met ROT13 en ROT47."
+  ],
+  "morse-code": [
+   "Morsecode vertalen",
+   "Vertaal tekst naar morsecode en terug; de richting wordt automatisch herkend."
+  ],
+  "regex-escape": [
+   "Regex escapen",
+   "Escape speciale tekens zodat tekst letterlijk matcht in een reguliere expressie."
+  ],
+  "json-escape": [
+   "JSON escapen",
+   "Escape tekst voor gebruik binnen een JSON-string."
+  ],
+  "json-unescape": [
+   "JSON unescapen",
+   "Zet een ge-escapete JSON-string terug om in platte tekst."
+  ],
+  "json-minifier": [
+   "JSON minificeren",
+   "Verwijder alle witruimte uit JSON om het zo klein mogelijk te maken."
+  ],
+  "json-sort-keys": [
+   "JSON-sleutels sorteren",
+   "Sorteer de sleutels van elk JSON-object alfabetisch."
+  ],
+  "json-flatten": [
+   "JSON afvlakken",
+   "Maak geneste JSON plat tot sleutels op één niveau, zoals user.address.city."
+  ],
+  "json-unflatten": [
+   "JSON nesten",
+   "Bouw geneste JSON opnieuw op uit sleutels met punten, zoals user.address.city."
+  ],
+  "json-validator": [
+   "JSON-validator",
+   "Controleer of JSON geldig is en zie precies waar een fout zit."
+  ],
+  "json-to-typescript": [
+   "JSON naar TypeScript",
+   "Genereer TypeScript-interfaces of -types uit voorbeeld-JSON."
+  ],
+  "json-schema": [
+   "JSON Schema-generator",
+   "Genereer een JSON Schema uit voorbeeld-JSON, met verplichte sleutels en formaten."
+  ],
+  "yaml-json": [
+   "YAML ⇄ JSON",
+   "Zet YAML om in JSON of JSON in YAML."
+  ],
+  "json-to-sql": [
+   "JSON naar SQL INSERT",
+   "Zet JSON-records om in SQL INSERT-statements, met optioneel een CREATE TABLE."
+  ],
+  "csv-to-sql": [
+   "CSV naar SQL INSERT",
+   "Zet een CSV-bestand om in SQL INSERT-statements, met automatisch herkende kolomtypes."
+  ],
+  "sql-in-clause": [
+   "SQL IN-clausule maken",
+   "Zet een lijst waarden om in een SQL IN (...)-clausule."
+  ],
+  "css-formatter": [
+   "CSS-formatter",
+   "Formatteer geminificeerde of rommelige CSS tot nette, leesbare regels."
+  ],
+  "css-minifier": [
+   "CSS minificeren",
+   "Maak CSS veilig kleiner door commentaar en witruimte te verwijderen."
+  ],
+  "html-formatter": [
+   "HTML-formatter",
+   "Spring HTML in en maak het netjes, zodat de structuur goed leesbaar is."
+  ],
+  "html-minifier": [
+   "HTML minificeren",
+   "Maak HTML kleiner door commentaar en overbodige witruimte te verwijderen."
+  ],
+  "xml-formatter": [
+   "XML-formatter",
+   "Spring XML in voor leesbaarheid, na een controle of het goedgevormd is."
+  ],
+  "xml-validator": [
+   "XML-validator",
+   "Controleer of XML goedgevormd is en vind de regel van elke fout."
+  ],
+  "yaml-formatter": [
+   "YAML-formatter",
+   "Spring YAML opnieuw in en maak het netjes, met behoud van je commentaar."
+  ],
+  "sql-formatter": [
+   "SQL-formatter",
+   "Formatteer SQL-query’s voor PostgreSQL, MySQL, SQL Server en meer."
+  ],
+  "sql-minifier": [
+   "SQL minificeren",
+   "Comprimeer SQL tot zo weinig mogelijk regels, zonder strings aan te raken."
+  ],
+  "uuid-generator": [
+   "UUID-generator",
+   "Genereer UUID’s (v4 willekeurig of v7 tijdgesorteerd) in bulk."
+  ],
+  "nanoid-generator": [
+   "Nano ID-generator",
+   "Genereer korte, URL-veilige unieke ID’s met je eigen lengte en alfabet."
+  ],
+  "random-string": [
+   "Willekeurige string",
+   "Genereer willekeurige strings met de tekens en lengte die je kiest."
+  ],
+  "secret-generator": [
+   "Geheime sleutel maken",
+   "Genereer sterke geheime sleutels voor JWT’s, sessies en API-tokens."
+  ],
+  "rsa-key-generator": [
+   "RSA-sleutelgenerator",
+   "Genereer RSA-sleutelparen (2048–4096 bit) als PEM of JWK."
+  ],
+  "ssh-key-generator": [
+   "SSH-sleutelgenerator",
+   "Genereer Ed25519- of RSA-SSH-sleutels in OpenSSH-formaat."
+  ],
+  "key-pair-generator": [
+   "Sleutelpaargenerator",
+   "Genereer ECDSA-, Ed25519- of RSA-sleutelparen als PEM of JWK."
+  ],
+  "jwt-generator": [
+   "JWT maken en ondertekenen",
+   "Maak en onderteken JWT’s met HS256, RS256 of ES256, en verifieer handtekeningen."
+  ],
+  "totp-generator": [
+   "2FA-codegenerator (TOTP)",
+   "Toon live 2FA-codes uit een geheim, en maak testgeheimen en instellinks."
+  ],
+  "file-hash": [
+   "Bestandshash / checksum",
+   "Bereken MD5-, SHA-1-, SHA-256- en SHA-512-checksums van bestanden en vergelijk ze."
+  ],
+  "hash-generator": [
+   "Hashgenerator",
+   "Hash tekst met MD5, SHA-1, SHA-256, SHA-512, CRC32 of HMAC."
+  ],
+  "jwt-decoder": [
+   "JWT-decoder",
+   "Decodeer een JWT om de header, claims en vervaldatum te lezen."
+  ],
+  "regex-tester": [
+   "Regex-tester",
+   "Test reguliere expressies met live markering, groepen en vervangen."
+  ],
+  "regex-library": [
+   "Regex-patronen",
+   "Kant-en-klare, geteste reguliere expressies voor e-mailadressen, URL’s, datums, IP-adressen en meer."
+  ],
+  "regex-match-extractor": [
+   "Regex-matches extraheren",
+   "Haal elke match van een reguliere expressie uit een tekst."
+  ],
+  "regex-splitter": [
+   "Splitsen met regex",
+   "Splits tekst in regels met een reguliere expressie als scheidingsteken."
+  ],
+  "url-parser": [
+   "URL ontleden",
+   "Splits een URL op in protocol, host, pad, queryparameters en fragment."
+  ],
+  "query-string-parser": [
+   "Querystring ontleden",
+   "Zet een URL-querystring om in leesbare JSON."
+  ],
+  "query-string-builder": [
+   "Querystring opbouwen",
+   "Bouw een URL met correct gecodeerde queryparameters."
+  ],
+  "url-cleaner": [
+   "URL opschonen",
+   "Verwijder trackingparameters zoals utm_, fbclid en gclid uit links."
+  ],
+  "utm-cleaner": [
+   "UTM verwijderen",
+   "Verwijder alleen de utm_-parameters uit links."
+  ],
+  "utm-builder": [
+   "UTM-links maken",
+   "Maak campagnelinks met tracking via utm_source, utm_medium en utm_campaign."
+  ],
+  "github-url-parser": [
+   "GitHub-URL ontleden",
+   "Haal de eigenaar, repo, branch en het pad uit elke GitHub-URL, plus clone- en raw-links."
+  ],
+  "ip-converter": [
+   "IP-adres omzetten",
+   "Zet IPv4-adressen om in integer-, hex-, binaire en IPv6-vorm."
+  ],
+  "subnet-calculator": [
+   "Subnet / CIDR berekenen",
+   "Bereken het netwerk, het masker, het broadcastadres en het hostbereik van een subnet."
+  ],
+  "cidr-splitter": [
+   "Subnet splitsen",
+   "Splits een netwerk in kleinere, even grote subnetten."
+  ],
+  "ip-range-to-cidr": [
+   "IP-bereik naar CIDR",
+   "Zet een IP-bereik van begin tot eind om in de kortste lijst CIDR-blokken."
+  ],
+  "ipv6-calculator": [
+   "IPv6 berekenen",
+   "Schrijf IPv6-adressen en -prefixen voluit, verkort ze en analyseer ze."
+  ],
+  "timestamp-converter": [
+   "Timestamp omzetten",
+   "Reken om tussen Unix-timestamps, ISO 8601 en datums in elke tijdzone."
+  ],
+  "unix-timestamp": [
+   "Unix-timestamp",
+   "Zie de huidige Unix-timestamp live en zet elke timestamp om in een datum."
+  ],
+  "cron-helper": [
+   "Cron-expressies uitgelegd",
+   "Leg een cron-expressie uit in gewone taal en bekijk de volgende uitvoertijden."
+  ],
+  "semver-parser": [
+   "SemVer ontleden",
+   "Splits versienummers op in major, minor, patch, pre-release en build."
+  ],
+  "semver-calculator": [
+   "SemVer-calculator",
+   "Sorteer versies, toets ze aan bereiken zoals ^1.2 en bekijk de volgende versies."
+  ],
+  "curl-generator": [
+   "cURL-generator",
+   "Bouw een cURL-commando via een formulier: methode, URL, headers, authenticatie en body."
+  ],
+  "fetch-generator": [
+   "fetch()-codegenerator",
+   "Genereer JavaScript fetch()-code voor een HTTP-request."
+  ],
+  "axios-generator": [
+   "Axios-codegenerator",
+   "Genereer Axios-code voor een HTTP-request."
+  ],
+  "httpie-generator": [
+   "HTTPie-commandogenerator",
+   "Genereer een HTTPie-commando voor een HTTP-request."
+  ],
+  "curl-converter": [
+   "cURL omzetten",
+   "Zet een cURL-commando om in fetch-, Axios-, Python requests- of HTTPie-code."
+  ],
+  "http-client": [
+   "HTTP-client",
+   "Verstuur HTTP-requests vanuit je browser en inspecteer het antwoord."
+  ],
+  "html-playground": [
+   "HTML / CSS / JS-playground",
+   "Schrijf HTML, CSS en JavaScript met een live voorbeeld in een sandbox en een console."
+  ],
+  "javascript-playground": [
+   "JavaScript-playground",
+   "Voer JavaScript uit in een veilige sandbox en bekijk de console-uitvoer."
+  ],
+  "json-viewer": [
+   "JSON-viewer",
+   "Verken JSON als inklapbare boom met zoeken en kopieerbare paden."
+  ],
+  "json-studio": [
+   "JSON Studio",
+   "Bewerk, formatteer, minificeer, sorteer, verken en doorzoek JSON op één plek."
+  ],
+  "json-diff": [
+   "JSON vergelijken",
+   "Vergelijk twee JSON-documenten en zie elke toegevoegde, verwijderde en gewijzigde waarde."
+  ],
+  "json-path": [
+   "JSONPath-tester",
+   "Test JSONPath-expressies, inclusief filters, op je JSON."
+  ],
+  "diff-checker": [
+   "Verschillen vinden",
+   "Vergelijk twee teksten naast elkaar en zie gewijzigde regels en woorden."
+  ],
+  "mock-data-generator": [
+   "Testdata genereren",
+   "Genereer realistische nepgegevens als JSON, CSV of SQL."
+  ],
+  "mock-json": [
+   "Nep-JSON genereren",
+   "Genereer nep-JSON-data met de velden die je kiest."
+  ],
+  "mock-csv": [
+   "Nep-CSV genereren",
+   "Genereer nep-CSV-bestanden met de kolommen die je kiest."
+  ],
+  "sql-insert-generator": [
+   "SQL INSERT-generator",
+   "Zet rijen uit een spreadsheet, CSV of JSON om in SQL INSERT-statements."
+  ],
+  "hex-viewer": [
+   "Hexviewer",
+   "Bekijk de bytes van elk bestand als hex en ASCII, en herken het echte bestandstype."
+  ],
+  "keyboard-tester": [
+   "Toetsenbord inspecteren",
+   "Zie key, code en keyCode van elke toets die je indrukt, en test je toetsenbord."
+  ],
+  "browser-info": [
+   "Browserinformatie",
+   "Bekijk je browser, scherm, voorkeuren, hardware en ondersteunde functies."
+  ],
+  "user-agent": [
+   "User-agent inspecteren",
+   "Lees de browser, het systeem en het apparaat uit elke user-agentstring."
+  ],
+  "chmod-calculator": [
+   "chmod-calculator",
+   "Zet Unix-rechten om tussen vinkjes, octaal (755) en rwx-notatie."
+  ],
+  "number-base-converter": [
+   "Talstelsels omrekenen",
+   "Reken getallen om tussen decimaal, hex, octaal, binair en grondtal 36."
+  ],
+  "unicode-inspector": [
+   "Unicode-tekens inspecteren",
+   "Zie het codepunt, de categorie en de UTF-8-bytes van elk teken."
+  ],
+  "whitespace-visualizer": [
+   "Witruimte zichtbaar maken",
+   "Maak spaties, tabs, regeleinden en onzichtbare tekens in tekst zichtbaar."
+  ],
+  "git-branch-name": [
+   "Git-branchnaam maken",
+   "Zet een taaktitel om in een nette git-branchnaam."
+  ],
+  "conventional-commit": [
+   "Conventional Commit-builder",
+   "Schrijf commitberichten in het Conventional Commits-formaat."
+  ],
+  "gitignore-generator": [
+   "Gitignore-generator",
+   "Stel een .gitignore samen uit sjablonen voor talen, frameworks en editors."
+  ],
+  "git-commands": [
+   "Git-commando’s",
+   "Doorzoek veelgebruikte git-commando’s met heldere uitleg."
+  ],
+  "http-status": [
+   "HTTP-statuscodes",
+   "Zoek op wat elke HTTP-statuscode betekent."
+  ],
+  "http-headers-reference": [
+   "HTTP-headers",
+   "Zoek veelgebruikte HTTP-headers op met voorbeelden, inclusief CORS- en beveiligingsheaders."
+  ],
+  "mime-lookup": [
+   "MIME-type opzoeken",
+   "Vind het MIME-type van een bestandsextensie, of de extensie van een type."
+  ],
+  "ascii-table": [
+   "ASCII-tabel",
+   "Alle 128 ASCII-codes in decimaal, hex, octaal en binair."
+  ],
+  "base64": [
+   "Base64-encoder",
+   "Zet Unicode-tekst om in een Base64-string."
+  ],
+  "base64-decode": [
+   "Base64-decoder",
+   "Decodeer Base64 naar leesbare UTF-8-tekst."
+  ],
+  "url-encoder": [
+   "URL-encoder",
+   "Codeer tekst met procentcodering voor gebruik in een URL-onderdeel."
+  ],
+  "url-decoder": [
+   "URL-decoder",
+   "Zet procentgecodeerde tekst terug om in leesbare tekens."
+  ],
+  "color-tools": [
+   "Kleurkiezer",
+   "Kies een kleur en zet hem om tussen HEX, RGB, HSL, HSV, HWB, CMYK, Lab en OKLCH, met lichtere en donkerdere tinten."
+  ],
+  "palette-generator": [
+   "Paletgenerator",
+   "Maak een kleurenpalet op basis van kleurharmonieën of een schaal van 50–950, zet favoriete kleuren vast en exporteer naar CSS of Tailwind."
+  ],
+  "contrast-checker": [
+   "Contrast controleren",
+   "Toets tekst- en achtergrondkleuren aan WCAG AA en AAA, en krijg de dichtstbijzijnde kleuren die wel voldoen."
+  ],
+  "gradient-generator": [
+   "Verloopgenerator",
+   "Ontwerp lineaire, radiale en conische CSS-verlopen met zoveel kleurstops als je wilt, en sla ze op als afbeelding."
+  ],
+  "css-shadow": [
+   "Schaduwgenerator",
+   "Stapel box-shadows met verschuiving, vervaging, spreiding en kleur, begin vanuit voorinstellingen en kopieer de CSS."
+  ],
+  "border-radius": [
+   "Border-radius",
+   "Rond elke hoek apart af, of gebruik acht waarden voor organische vormen, en kopieer de border-radius-CSS."
+  ],
+  "css-blob-generator": [
+   "CSS-blobgenerator",
+   "Maak organische blobvormen met pure CSS border-radius, en animeer desgewenst tussen vormen."
+  ],
+  "css-button-generator": [
+   "CSS-knopgenerator",
+   "Style een knop met kleuren, opvulling, hoeken, randen en hovereffecten, en kopieer de HTML en CSS."
+  ],
+  "css-noise-generator": [
+   "CSS-ruisgenerator",
+   "Voeg filmkorrel toe aan een kleur- of verloopachtergrond met een piepklein SVG-filter, zonder afbeeldingsbestand."
+  ],
+  "glassmorphism-generator": [
+   "Glassmorphism-generator",
+   "Maak kaarten van matglas met backdrop-blur, tint en randen, bekeken op een kleurrijke achtergrond."
+  ],
+  "neumorphism-generator": [
+   "Neumorphism-generator",
+   "Maak zachte, uitgeperste UI-vormen met lichte en donkere schaduwparen: plat, hol, bol of ingedrukt."
+  ],
+  "neo-brutalism-generator": [
+   "Neo-brutalism-generator",
+   "Dikke randen, harde verschoven schaduwen en egale kleuren voor kaarten en knoppen, met een tastbaar drukeffect."
+  ],
+  "text-shadow-generator": [
+   "Tekstschaduwgenerator",
+   "Stapel tekstschaduwen voor neon-, 3D-, omlijnings- en retro-effecten, en kopieer de CSS."
+  ],
+  "type-scale": [
+   "Typografische schaal",
+   "Genereer een modulaire typeschaal vanuit een basisgrootte en verhouding, vast of fluid, met live voorbeeld en CSS-tokens."
+  ],
+  "clamp-generator": [
+   "CSS clamp()-generator",
+   "Maak een fluid CSS clamp()-waarde die tussen twee schermbreedtes meegroeit van een minimum naar een maximum."
+  ],
+  "responsive-font-calculator": [
+   "Responsieve lettergrootte",
+   "Bereken fluid lettergroottes van telefoon tot desktop, zie de grootte bij gangbare schermbreedtes en kopieer de CSS."
+  ],
+  "spacing-calculator": [
+   "Spacing berekenen",
+   "Stel een consistente spacingschaal samen (lineair, t-shirtmaten, Fibonacci of modulair) en exporteer hem als CSS-tokens."
+  ],
+  "px-to-rem": [
+   "px ⇄ rem / em omrekenen",
+   "Reken pixels om naar rem en em en terug, voor elke basislettergrootte, met een tabel van gangbare maten."
+  ],
+  "viewport-calculator": [
+   "Viewport-eenheden berekenen",
+   "Reken om tussen vw, vh, vmin, vmax en pixels voor elk schermformaat."
+  ],
+  "grid-calculator": [
+   "8px-grid berekenen",
+   "Rond elke maat af op het dichtstbijzijnde veelvoud van je grideenheid en zie de stappen eromheen."
+  ],
+  "golden-ratio": [
+   "Gulden snede berekenen",
+   "Verdeel een lengte volgens de gulden snede, of vind het grotere en kleinere deel, met een bijpassende maatschaal."
+  ],
+  "aspect-ratio": [
+   "Beeldverhouding berekenen",
+   "Vind de ontbrekende breedte of hoogte bij een beeldverhouding, vereenvoudig een verhouding en krijg gangbare maten en CSS."
+  ],
+  "dpi-calculator": [
+   "DPI en afdrukformaat",
+   "Zie hoe groot een afbeelding wordt afgedrukt bij een bepaalde DPI, hoeveel pixels je nodig hebt voor een afdrukformaat, of de PPI van een scherm."
+  ],
+  "svg-tools": [
+   "SVG-viewer",
+   "Open of plak een SVG om hem op elke achtergrond te bekijken, in te zoomen en op te slaan als PNG, data-URI of JSX."
+  ],
+  "svg-inspector": [
+   "SVG inspecteren",
+   "Bekijk de grootte, viewBox, elementen, kleuren, lettertypen en ID’s van een SVG, met waarschuwingen voor scripts en ontbrekende titels."
+  ],
+  "svg-optimizer": [
+   "SVG optimaliseren",
+   "Maak SVG-bestanden kleiner met SVGO: verwijder metadata, rond getallen af en voeg paden samen, en vergelijk voor en na."
+  ],
+  "font-inspector": [
+   "Lettertype bekijken",
+   "Open TTF-, OTF-, WOFF- of WOFF2-lettertypen om ze te bekijken, zie elke glyph en lees namen, assen en features."
+  ],
+  "font-pairing": [
+   "Lettertypen combineren",
+   "Probeer combinaties van kop- en broodtekstlettertypen op een voorbeeldartikel, ook met je eigen lettertypebestanden, en kopieer de CSS."
+  ],
+  "code-to-image": [
+   "Code naar afbeelding",
+   "Zet code om in een afbeelding met syntaxmarkering, vensterkader en achtergrond, klaar om te delen."
+  ],
+  "css-playground": [
+   "CSS-playground",
+   "Schrijf CSS op je eigen HTML met een live voorbeeld op telefoon-, tablet- en desktopbreedte."
+  ],
+  "invoice-generator": [
+   "Factuur maken",
+   "Maak een professionele factuur met je logo, factuurregels, btw en kortingen, en sla hem op als PDF."
+  ],
+  "proforma-invoice": [
+   "Proformafactuur",
+   "Stuur een voorlopige factuur vóór levering, met koper, verkoper, afleveradres en verkoopvoorwaarden."
+  ],
+  "quote-generator": [
+   "Offerte maken",
+   "Stel een offerte of prijsopgave op met geldigheidsdatum, regels en een handtekeningregel, en sla hem op als PDF."
+  ],
+  "receipt-generator": [
+   "Kwitantie maken",
+   "Maak een betalingsbewijs met betaalmethode, artikelen en een ‘betaald’-stempel, klaar om af te drukken of op te slaan."
+  ],
+  "bill-generator": [
+   "Eenvoudige rekening maken",
+   "Schrijf snel een rekening voor een winkel, café of dienst met artikelen, aantallen en een totaal."
+  ],
+  "credit-note": [
+   "Creditnota",
+   "Maak een creditnota op een eerdere factuur voor terugbetalingen, retouren of correcties."
+  ],
+  "purchase-order": [
+   "Inkooporder maken",
+   "Maak een inkooporder voor een leverancier met SKU’s, aantallen, prijzen, leverdatum en afleveradres."
+  ],
+  "packing-slip": [
+   "Pakbon",
+   "Druk een pakbon af met wat er in de doos zit, bestelde en verzonden aantallen en trackinggegevens."
+  ],
+  "expense-report": [
+   "Onkostendeclaratie",
+   "Zet zakelijke uitgaven op datum en categorie, trek voorschotten af en krijg het te vergoeden bedrag als PDF."
+  ],
+  "invoice-hours": [
+   "Urenstaat naar factuur",
+   "Zet gewerkte uren om in een factuur: voer tijd in als 1:30 of 9:00–10:30, rond af op factureereenheden en reken af per tarief."
+  ],
+  "break-even-calculator": [
+   "Break-evenpunt berekenen",
+   "Bereken hoeveel eenheden je moet verkopen om je vaste kosten te dekken, en de winst bij andere verkoopaantallen."
+  ],
+  "commission-calculator": [
+   "Commissie berekenen",
+   "Bereken verkoopcommissie tegen een vast percentage of met staffels, plus het totale loon met basissalaris."
+  ],
+  "conversion-rate": [
+   "Conversieratio berekenen",
+   "Bereken de conversieratio, de omzet per bezoeker en het aantal conversies bij een doelratio."
+  ],
+  "cpc-calculator": [
+   "CPC berekenen",
+   "Bereken de kosten per klik van een advertentiecampagne, of hoeveel klikken een budget oplevert."
+  ],
+  "cpm-calculator": [
+   "CPM berekenen",
+   "Bereken de CPM, de campagnekosten of het aantal vertoningen uit de andere twee."
+  ],
+  "ctr-calculator": [
+   "CTR berekenen",
+   "Bereken de klikratio uit klikken en vertoningen, en hoeveel klikken een doel-CTR vraagt."
+  ],
+  "markup-calculator": [
+   "Opslag berekenen",
+   "Bereken de verkoopprijs uit kostprijs en opslag, of de opslag en marge uit een prijs."
+  ],
+  "profit-margin": [
+   "Winstmarge berekenen",
+   "Bereken bruto- en nettomarge, winst en opslag, of de prijs voor een doelmarge."
+  ],
+  "revenue-calculator": [
+   "Omzet berekenen",
+   "Bereken de omzet uit prijs en aantallen, per dag tot per jaar, met optioneel een maandelijkse groeiprognose."
+  ],
+  "roas-calculator": [
+   "ROAS berekenen",
+   "Meet het rendement op advertentie-uitgaven, de break-even-ROAS voor je marge en de winst na advertentiekosten."
+  ],
+  "social-character-counter": [
+   "Tekens tellen voor social media",
+   "Tel tekens voor X, Threads, Bluesky, Instagram, LinkedIn, YouTube, sms en meer, volgens de regels van elk platform."
+  ],
+  "thread-splitter": [
+   "Thread splitsen",
+   "Splits lange tekst in een genummerde thread voor X, Threads, Bluesky of Mastodon, afgebroken bij zinnen."
+  ],
+  "caption-formatter": [
+   "Bijschrift opmaken",
+   "Behoud lege regels in Instagram-bijschriften en verplaats hashtags naar het eind of naar een eerste reactie."
+  ],
+  "line-break-formatter": [
+   "Regeleinden opmaken",
+   "Behoud lege regels in posts, voeg afgebroken regels uit PDF’s samen tot alinea’s, of verwijder onzichtbare spaties."
+  ],
+  "hashtag-formatter": [
+   "Hashtags opmaken",
+   "Zet woorden en zinsdelen om in nette hashtags in CamelCase of kleine letters, zonder dubbele."
+  ],
+  "social-image-maker": [
+   "Social media-afbeelding maken",
+   "Ontwerp een postafbeelding voor elk platform met een foto, achtergrond, kop en hulplijnen voor de veilige zone."
+  ],
+  "profile-picture-maker": [
+   "Profielfoto maken",
+   "Maak een ronde of vierkante profielfoto van een foto of initialen, met een kleurrijke achtergrond."
+  ],
+  "instagram-post-image": [
+   "Instagram-post (1080×1080)",
+   "Maak een vierkante Instagram-postafbeelding met je foto, kleuren en tekst."
+  ],
+  "instagram-story-image": [
+   "Instagram-story (1080×1920)",
+   "Maak een verticale story of Reel-cover, met hulplijnen voor de delen die Instagram afdekt."
+  ],
+  "linkedin-banner-image": [
+   "LinkedIn-banner (1584×396)",
+   "Maak een LinkedIn-profielbanner, met een hulplijn voor waar je profielfoto overlapt."
+  ],
+  "linkedin-post-image": [
+   "LinkedIn-post (1200×627)",
+   "Maak een LinkedIn-post- of linkafbeelding met een kop en je foto."
+  ],
+  "x-header-image": [
+   "X / Twitter-header (1500×500)",
+   "Maak een X-headerafbeelding met hulplijnen voor de profielfoto en het bijsnijden op telefoons."
+  ],
+  "x-post-image": [
+   "X / Twitter-postafbeelding (1600×900)",
+   "Maak een 16:9-afbeelding voor X-posts die niet wordt bijgesneden in de tijdlijn."
+  ],
+  "youtube-banner-image": [
+   "YouTube-banner (2560×1440)",
+   "Maak een YouTube-kanaalbanner met de veilige zone die zichtbaar is op telefoons, desktops en tv’s."
+  ],
+  "youtube-thumbnail-image": [
+   "YouTube-thumbnail (1280×720)",
+   "Ontwerp een opvallende YouTube-thumbnail met een foto, grote tekst en contrasterende kleuren."
+  ],
+  "og-image-maker": [
+   "Open Graph-afbeelding (1200×630)",
+   "Maak de previewafbeelding die verschijnt als je pagina wordt gedeeld in sociale apps en chats."
+  ],
+  "social-image-resizer": [
+   "Social media-afbeeldingen schalen",
+   "Snijd één foto in één keer bij voor elk platform rond een focuspunt, en download ze allemaal als ZIP."
+  ],
+  "file-inspector": [
+   "Bestand inspecteren",
+   "Zie wat een bestand echt is op basis van de inhoud, of de naam klopt, de hashes, entropie en de eerste bytes."
+  ],
+  "file-type-detector": [
+   "Bestandstype herkennen",
+   "Controleer het echte type van veel bestanden tegelijk en markeer namen die niet kloppen, zoals een programma hernoemd naar .pdf."
+  ],
+  "file-size-analyzer": [
+   "Bestandsgrootte analyseren",
+   "Zie welke bestandstypen en bestanden de meeste ruimte innemen in een map, met een grafiek en een lijst van de grootste."
+  ],
+  "folder-inspector": [
+   "Mapoverzicht",
+   "Bekijk een map als boom met groottes en aantallen bestanden, en vind verborgen bestanden, lege bestanden en paden die te lang zijn voor Windows."
+  ],
+  "duplicate-files": [
+   "Dubbele bestanden vinden",
+   "Vind bestanden met identieke inhoud, ook met andere namen, en zie hoeveel ruimte dubbele bestanden verspillen."
+  ],
+  "file-compare": [
+   "Bestanden vergelijken",
+   "Controleer of twee bestanden byte voor byte identiek zijn, vind het eerste verschil of zie gewijzigde regels in tekstbestanden."
+  ],
+  "batch-rename": [
+   "Bestanden in batch hernoemen",
+   "Hernoem veel bestanden met een patroon, nummering, datums en zoeken en vervangen, bekijk elke naam vooraf en download ze als ZIP."
+  ],
+  "encrypt-file": [
+   "Bestand versleutelen",
+   "Beveilig elk bestand met een wachtwoord via AES-256-GCM. Alleen jouw wachtwoord kan het openen."
+  ],
+  "decrypt-file": [
+   "Bestand ontsleutelen",
+   "Open een bestand dat met Bestand versleutelen is versleuteld, met controle of het niet is gewijzigd."
+  ],
+  "zip-browser": [
+   "Archief bekijken",
+   "Kijk in ZIP-, TAR- en GZ-archieven, en in ZIP-gebaseerde bestanden zoals DOCX en EPUB, met voorbeelden, zonder alles uit te pakken."
+  ],
+  "zip-tool": [
+   "ZIP uitpakken",
+   "Pak alle of enkele bestanden uit een ZIP-, TAR- of GZ-archief uit, direct naar een map als je browser dat toestaat."
+  ],
+  "zip-create": [
+   "ZIP maken",
+   "Pak bestanden en mappen in een ZIP in, met behoud van de mapstructuur en een keuze in compressie."
+  ],
+  "exif-viewer": [
+   "EXIF-viewer",
+   "Zie wat een foto prijsgeeft: locatie, camera, serienummer, datums en elk EXIF-, XMP- en IPTC-veld."
+  ],
+  "exif-remover": [
+   "EXIF verwijderen",
+   "Verwijder locatie-, camera- en datumgegevens uit foto’s zonder ze opnieuw te comprimeren."
+  ],
+  "jwt-inspect": [
+   "Token inspecteren",
+   "Decodeer JWT’s, controleer vervaldatum en handtekening, en herken gelekte API-sleutels van GitHub, Stripe, AWS en meer."
+  ],
+  "password-generator": [
+   "Wachtwoordgenerator",
+   "Maak sterke willekeurige wachtwoorden met de tekens die je kiest, met een schatting van sterkte en kraaktijd."
+  ],
+  "passphrase-generator": [
+   "Wachtwoordzin maken",
+   "Maak goed te onthouden wachtwoordzinnen van willekeurige woorden (EFF-woordenlijst), sterk genoeg voor een hoofdwachtwoord."
+  ],
+  "pin-generator": [
+   "Pincode maken",
+   "Maak willekeurige pincodes zonder makkelijk te raden combinaties zoals 1234, 1111 en geboortejaren."
+  ],
+  "random-hex": [
+   "Willekeurige hex",
+   "Genereer willekeurige hexadecimale strings voor ID’s, nonces en sleutels uit de veilige willekeurbron van je browser."
+  ],
+  "random-base64": [
+   "Willekeurige Base64 / sleutel",
+   "Genereer willekeurige geheime sleutels in Base64, Base64url of hex voor HMAC, JWT, sessies en API-tokens."
+  ],
+  "audio-converter": [
+   "Audio converteren",
+   "Zet MP3, M4A, FLAC, OGG, WAV of het geluid van een video om in WAV, MP3, M4A of OGG."
+  ],
+  "audio-trimmer": [
+   "Audio knippen",
+   "Knip een fragment uit een nummer of opname door over de golfvorm te slepen, of verwijder een deel."
+  ],
+  "audio-fade": [
+   "Audio in- en uitfaden",
+   "Voeg vloeiende fade-ins en fade-outs toe aan het begin en eind van een track."
+  ],
+  "audio-volume": [
+   "Audiovolume aanpassen",
+   "Maak audio harder of zachter in decibel, met begrensde pieken in plaats van vervorming."
+  ],
+  "normalize-audio": [
+   "Audio normaliseren",
+   "Breng de luidheid op −14 LUFS voor streaming, −16 voor podcasts of op een piekniveau."
+  ],
+  "audio-speed": [
+   "Audiosnelheid aanpassen",
+   "Maak audio sneller of langzamer zoals een bandje, waarbij de toonhoogte meeverandert."
+  ],
+  "audio-tempo": [
+   "Tempo aanpassen (toonhoogte behouden)",
+   "Maak spraak of muziek sneller of langzamer zonder de toonhoogte te veranderen."
+  ],
+  "audio-pitch": [
+   "Toonhoogte aanpassen",
+   "Verhoog of verlaag de toonhoogte in halve tonen zonder de lengte te veranderen."
+  ],
+  "remove-silence": [
+   "Stilte verwijderen",
+   "Knip lange pauzes automatisch uit opnames, met een beetje ruimte rond de spraak."
+  ],
+  "reverse-audio": [
+   "Audio omkeren",
+   "Speel audio achterstevoren af en sla het op."
+  ],
+  "stereo-to-mono": [
+   "Stereo ↔ mono",
+   "Mix stereo naar mono, maak van mono stereo, gebruik één kant voor beide of wissel links en rechts om."
+  ],
+  "audio-joiner": [
+   "Audio samenvoegen",
+   "Voeg meerdere audiobestanden samen tot één, in elke volgorde, met optioneel een crossfade."
+  ],
+  "audio-inspector": [
+   "Audio inspecteren",
+   "Bekijk het formaat, de bitrate, samplerate, luidheid, piek en clipping van een audiobestand."
+  ],
+  "audio-waveform": [
+   "Golfvorm bekijken",
+   "Bekijk de golfvorm van elk audiobestand, zoom in en sla hem op als PNG of SVG."
+  ],
+  "audio-spectrogram": [
+   "Audiospectrogram",
+   "Zie welke frequenties wanneer klinken, op een logaritmische of lineaire schaal, en sla het op als afbeelding."
+  ],
+  "video-trim": [
+   "Video knippen",
+   "Knip het begin en eind van een video af, zo mogelijk zonder opnieuw te coderen."
+  ],
+  "video-crop": [
+   "Video bijsnijden",
+   "Snijd een video bij tot elk gebied of formaat, zoals 1:1, 9:16 of 4:5 voor social media."
+  ],
+  "video-resize": [
+   "Videoformaat wijzigen",
+   "Schaal een video terug naar 1080p, 720p of kleiner."
+  ],
+  "video-rotate": [
+   "Video draaien / spiegelen",
+   "Zet een gekantelde video rechtop of spiegel hem."
+  ],
+  "video-speed": [
+   "Videosnelheid aanpassen",
+   "Maak een timelapse of slowmotionversie van een video."
+  ],
+  "video-compress": [
+   "Video comprimeren",
+   "Maak een videobestand veel kleiner, met de kwaliteit en grootte die je kiest."
+  ],
+  "video-converter": [
+   "Video converteren",
+   "Zet video’s om tussen MP4, WebM, MOV en MKV."
+  ],
+  "mute-video": [
+   "Geluid uit video verwijderen",
+   "Haal het geluid uit een video zonder het beeld opnieuw te coderen."
+  ],
+  "extract-audio": [
+   "Audio uit video halen",
+   "Sla het geluidsspoor van een video op als M4A, MP3, WAV of OGG, zo mogelijk zonder kwaliteitsverlies gekopieerd."
+  ],
+  "video-inspector": [
+   "Videometadata",
+   "Bekijk de codec, resolutie, framerate, bitrate, audio en tags van een video."
+  ],
+  "video-frames": [
+   "Videoframes extraheren",
+   "Sla elk frame op ware grootte op, of veel gelijkmatig verdeelde frames als afbeeldingen."
+  ],
+  "video-thumbnails": [
+   "Videothumbnails",
+   "Maak een contactafdruk van thumbnails verspreid over een video, met tijdcodes."
+  ],
+  "video-to-gif": [
+   "Video naar GIF",
+   "Maak van een korte videoclip een geanimeerde GIF, met framerate, formaat en kleuren naar keuze."
+  ],
+  "gif-maker-media": [
+   "Afbeeldingen naar GIF",
+   "Maak een geanimeerde GIF van een reeks afbeeldingen, met opties voor timing en herhalen."
+  ],
+  "screen-recorder": [
+   "Schermrecorder",
+   "Neem je scherm, een venster of een tabblad op, met geluid en je microfoon."
+  ],
+  "webcam-recorder": [
+   "Webcamrecorder",
+   "Neem video op met je webcam, inclusief geluid, en sla hem op als WebM of MP4."
+  ],
+  "voice-recorder": [
+   "Spraakrecorder",
+   "Neem je stem op met een niveaumeter en sla de opname op als WebM, MP3 of WAV."
+  ],
+  "binaural-beats": [
+   "Binaurale beats",
+   "Genereer binaurale beats voor koptelefoons, met voorinstellingen van delta tot gamma."
+  ],
+  "dtmf-generator": [
+   "DTMF-toongenerator",
+   "Speel telefoontoetstonen af voor elke cijferreeks en sla ze op."
+  ],
+  "frequency-sweep": [
+   "Frequentiesweep",
+   "Genereer een sweep van lage naar hoge frequenties om speakers en je gehoor te testen."
+  ]
+ }
+}

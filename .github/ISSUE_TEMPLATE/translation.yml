@@ -1,0 +1,25 @@
+name: Translation fix
+description: A menu, tool name, or page reads wrong in your language.
+labels: [translation]
+body:
+  - type: markdown
+    attributes:
+      value: Menus, tool names, descriptions, and pages are translated; tool screens are in English for now.
+  - type: input
+    id: language
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Current text and your suggestion
+    validations:
+      required: true

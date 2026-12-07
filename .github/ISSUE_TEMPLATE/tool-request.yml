@@ -1,0 +1,22 @@
+name: Tool request
+description: Suggest a new tool or an improvement to an existing one.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Svakit's tools run entirely in the browser, so ideas that need a server or an account are out of scope.
+  - type: textarea
+    id: job
+    attributes:
+      label: What do you want to get done?
+      description: Describe the task, not just the feature. For example, "shrink a scanned PDF so I can email it".
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+  - type: input
+    id: similar
+    attributes:
+      label: Related Svakit tool, if any

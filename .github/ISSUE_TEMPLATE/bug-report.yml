@@ -1,0 +1,42 @@
+name: Bug report
+description: A tool gives a wrong result, breaks, or is hard to use.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve Svakit. Please don't attach private files; a small sample that shows the problem is best.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool or page
+      description: The address of the page, such as https://…/tools/json-formatter/
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Drop …
+        3. See …
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 143 on Windows 11, Safari on iPhone 16, …
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Site language
+      options: [English, Another language (mention it above)]

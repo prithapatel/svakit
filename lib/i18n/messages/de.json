@@ -1,0 +1,2375 @@
+{
+ "ui": {
+  "skipToContent": "Zum Inhalt springen",
+  "home": "Startseite",
+  "recent": "Zuletzt",
+  "recentTitle": "Zuletzt verwendet",
+  "favorites": "Favoriten",
+  "categories": "Kategorien",
+  "settings": "Einstellungen",
+  "privacy": "Datenschutz",
+  "tools": "Tools",
+  "language": "Sprache",
+  "menu": "Menü",
+  "openMenu": "Menü öffnen",
+  "closeMenu": "Menü schließen",
+  "mainNavigation": "Hauptnavigation",
+  "breadcrumb": "Brotkrumennavigation",
+  "collapseSidebar": "Seitenleiste einklappen",
+  "expandSidebar": "Seitenleiste ausklappen",
+  "searchTools": "Tools durchsuchen",
+  "findATool": "Tool finden",
+  "closeSearch": "Suche schließen",
+  "searchPlaceholderHome": "Suchen, z. B. „PDF zusammenfügen“",
+  "searchPlaceholder": "Probier „Foto verkleinern“",
+  "matchingTools": "Passende Tools",
+  "matchingToolOne": "{count} passendes Tool",
+  "matchingToolMany": "{count} passende Tools",
+  "noMatchingTools": "Keine passenden Tools. Probier einen Dateityp oder eine andere Aktion.",
+  "colorTheme": "Farbschema",
+  "themeSystem": "System",
+  "themeLight": "Hell",
+  "themeDark": "Dunkel",
+  "themeTitle": "Farbschema: {theme}",
+  "homeTitle": "Kostenlose Tools, die in deinem Browser laufen",
+  "homeSubtitle": "{count} Tools für Bilder, PDFs, Daten und Code. Ohne Anmeldung, ohne Upload.",
+  "openAnyFile": "Beliebige Datei öffnen",
+  "dropToOpen": "Zum Öffnen ablegen",
+  "openFileHint": "PDF, Bild, CSV, JSON oder Text. Wir schlagen dir das passende Tool vor.",
+  "chooseFiles": "Dateien auswählen",
+  "orDropHere": "oder hier ablegen",
+  "nothingUploaded": "Nichts wird hochgeladen. Deine Dateien bleiben auf diesem Gerät.",
+  "openWith": "Was möchtest du mit {name} machen?",
+  "fileCount": "{count} Dateien",
+  "chooseDifferentFiles": "Andere Dateien auswählen",
+  "cantOpenTogether": "Diese Dateien lassen sich nicht zusammen öffnen. Wähle nur PDFs oder nur Bilder.",
+  "noToolForType": "Für diesen Dateityp gibt es noch kein Tool. Probier eine PDF-, Bild-, CSV-, JSON- oder Textdatei.",
+  "jumpBackIn": "Weitermachen",
+  "favorite": "Favorit",
+  "addToFavorites": "Zu Favoriten hinzufügen",
+  "removeFromFavorites": "Aus Favoriten entfernen",
+  "removeToolFromFavorites": "{name} aus den Favoriten entfernen",
+  "removeToolFromHistory": "{name} aus dem Verlauf entfernen",
+  "removedFromFavorites": "{name} aus den Favoriten entfernt",
+  "removedFromHistory": "{name} aus dem Verlauf entfernt",
+  "clearHistory": "Verlauf löschen",
+  "historyCleared": "Verlauf gelöscht",
+  "undo": "Rückgängig",
+  "dismiss": "Schließen",
+  "allCount": "Alle {count}",
+  "toolCountOne": "{count} Tool",
+  "toolCountMany": "{count} Tools",
+  "relatedTools": "Ähnliche Tools",
+  "toolInEnglish": "Das Tool selbst ist vorerst auf Englisch.",
+  "favoritesEmpty": "Markiere ein Tool auf seiner Seite mit einem Stern, dann erscheint es hier.",
+  "recentEmpty": "Tools, die du öffnest, erscheinen hier.",
+  "browseTools": "Tools entdecken",
+  "privacyIntro": "Svakit hat keine Konten, keine Werbung, keine Analyse und keine Cookies. Deine Dateien verlassen nie dein Gerät.",
+  "onThisPage": "Auf dieser Seite",
+  "privacyFilesTitle": "Deine Dateien bleiben auf deinem Gerät",
+  "privacyLocal": "Jedes Tool läuft in diesem Browser-Tab. Dateien, Text sowie Kamera- und Mikrofoneingaben werden auf deinem Gerät verarbeitet und nie hochgeladen.",
+  "privacyStoredTitle": "Was dein Browser speichert",
+  "privacyStorage": "Einiges wird im lokalen Speicher dieses Browsers gesichert, damit die Seite sich deine Auswahl merkt. Es verlässt nie dieses Gerät, und du kannst es jederzeit in den Einstellungen löschen.",
+  "privacyItemPrefs": "Dein Farbschema sowie Seitenleisten- und Offline-Einstellungen",
+  "privacyItemTools": "Deine Favoriten und zuletzt verwendeten Tools",
+  "privacyItemDrafts": "Entwürfe, die manche Tools für dich aufbewahren, etwa Markdown-Text, Rechnungen, Unterschriften und Uhren",
+  "privacyOfflineTitle": "Offline-Kopie",
+  "privacyOffline": "Die Offline-Nutzung ist aus, bis du sie in den Einstellungen einschaltest. Wenn die Offline-Nutzung an ist, werden geöffnete Seiten im Cache dieses Browsers gespeichert, damit sie ohne Verbindung funktionieren. Wenn du sie in den Einstellungen ausschaltest, wird diese Kopie gelöscht.",
+  "privacyNetworkTitle": "Wann Svakit online geht",
+  "privacyNetwork": "Svakit geht nur online, um die eigenen Seiten zu laden. Zwei Funktionen erreichen andere Websites, und nur, wenn du sie benutzt:",
+  "privacyNetworkRequest": "{tool} sendet die Anfrage, die du schreibst, an die Adresse, die du eingibst.",
+  "privacyNetworkMap": "Der Kartenlink in den Foto-Metadaten-Tools öffnet OpenStreetMap am Aufnahmeort des Fotos.",
+  "privacyHost": "Svakit wird bei Vercel gehostet. Wie jeder Webhost kann Vercel grundlegende Anfragedaten wie deine IP-Adresse und deinen Browsertyp protokollieren, um die Seite auszuliefern und zu schützen. Svakit fügt kein eigenes Tracking hinzu.",
+  "privacyWorkers": "Du brauchst kein Konto. Aufwendige Arbeit, etwa das Darstellen und Verarbeiten von PDFs, läuft in Hintergrund-Workern, damit die Seite flüssig bleibt.",
+  "privacyNetworkContent": "Auch Inhalte, die du mitbringst, können auf das Web verweisen: Bilder in einer Markdown- oder HTML-Vorschau und Code, den du in einem Playground ausführst, werden von den genannten Adressen geladen, wie in jedem Browser.",
+  "privacyContentTitle": "Nicht vertrauenswürdige Inhalte",
+  "privacyContent": "Vorschauen von HTML, Markdown und Dokumenten werden in abgeschotteten Frames angezeigt, die keine Skripte ausführen können. Playgrounds führen deinen Code in einer Sandbox aus, die vom Rest der Seite getrennt ist. Die SVG-Tools warnen dich vor Skripten und Event-Handlern in einer Datei.",
+  "privacyEraseTitle": "Deine Daten löschen",
+  "privacyErase": "„Erase all local data“ in den Einstellungen entfernt alles oben Genannte. Wenn du die Offline-Nutzung ausschaltest, wird die Offline-Kopie gelöscht. Du kannst die Daten dieser Seite auch in den Einstellungen deines Browsers löschen.",
+  "privacyTrackingTitle": "Kein Tracking",
+  "privacyTracking": "Svakit hat keine Analyse, keine Werbung und keine Cookies und sieht nie deine Dateien oder deine Eingaben.",
+  "privacyLimitsTitle": "Grenzen",
+  "privacyLimits": "Da alles auf deinem Gerät läuft, hängt einiges davon ab:",
+  "privacyLimitMemory": "Sehr große Dateien sind durch den Arbeitsspeicher deines Geräts begrenzt.",
+  "privacyLimitHeic": "HEIC-Fotos lassen sich nur in Browsern öffnen, die sie unterstützen, etwa Safari.",
+  "privacyLimitLocked": "Passwortgeschützte PDFs brauchen zuerst {tool}.",
+  "privacyLimitScanned": "Gescannte PDFs enthalten keinen Text zum Extrahieren, da Svakit keine Texterkennung (OCR) enthält.",
+  "faq": "FAQ",
+  "faqTitle": "Häufige Fragen",
+  "faqIntro": "Kurze Antworten zu Svakit. Alle Details zu deinen Daten findest du auf der Datenschutzseite.",
+  "commonQuestions": "Häufige Fragen",
+  "allQuestions": "Alle Fragen",
+  "faqFreeQ": "Ist Svakit kostenlos?",
+  "faqFreeA": "Ja. Jedes Tool ist kostenlos, ohne Anmeldung, ohne Nutzungslimits und ohne Svakit-Wasserzeichen auf deinen Ergebnissen.",
+  "faqUploadQ": "Werden meine Dateien hochgeladen?",
+  "faqUploadA": "Nein. Jedes Tool läuft in deinem Browser, deine Dateien und Texte bleiben also auf deinem Gerät. Die Datenschutzseite nennt die wenigen Funktionen, die andere Websites erreichen, und das nur, wenn du sie nutzt.",
+  "faqAccountQ": "Brauche ich ein Konto?",
+  "faqAccountA": "Nein. Es gibt keine Konten. Deine Favoriten, zuletzt verwendeten Tools und Einstellungen werden nur in diesem Browser gespeichert.",
+  "faqOfflineQ": "Funktioniert Svakit offline?",
+  "faqOfflineA": "Ja, wenn du die Offline-Nutzung in den Einstellungen einschaltest. Geöffnete Seiten bleiben dann auf deinem Gerät, sodass sie beim nächsten Mal ohne Verbindung funktionieren. Damit jedes Tool vorab bereitsteht, nutze dort „Save all“.",
+  "faqBrowsersQ": "Welche Browser und Geräte funktionieren?",
+  "faqBrowsersA": "Aktuelle Versionen von Chrome, Edge, Firefox und Safari auf Computern, Smartphones und Tablets. Einige Tools brauchen Funktionen, die manchen Browsern fehlen, etwa Bildschirmaufnahme auf Smartphones; diese Tools weisen darauf hin.",
+  "faqSizeQ": "Gibt es eine Dateigrößenbegrenzung?",
+  "faqSizeA": "Svakit setzt keine Grenze. Sehr große Dateien sind durch den Arbeitsspeicher deines Geräts begrenzt, daher kann ein Smartphone mit einer Datei kämpfen, die ein Computer mühelos verarbeitet.",
+  "faqEnglishQ": "Warum sind die Tool-Oberflächen auf Englisch?",
+  "faqEnglishA": "Menüs, Tool-Namen und Seiten sind in 21 Sprachen übersetzt. Die Tools selbst sind vorerst auf Englisch.",
+  "faqClearQ": "Wie lösche ich meine Daten?",
+  "faqClearA": "Lösche den Verlauf auf der Seite „Zuletzt“, entferne Favoriten auf der Seite „Favoriten“ oder lösche alles auf einmal in den Einstellungen. Du kannst die Daten dieser Seite auch in deinem Browser löschen.",
+  "faqInstallQ": "Kann ich Svakit als App installieren?",
+  "faqInstallA": "Ja. Wähle in Chrome oder Edge „Installieren“ in der Adressleiste oder im Menü. Tippe auf iPhone und iPad auf „Teilen“ und dann auf „Zum Home-Bildschirm“. Svakit öffnet sich dann in einem eigenen Fenster.",
+  "faqContactQ": "Wie melde ich einen Fehler oder wünsche mir ein Tool?",
+  "faqContactA": "Eröffne ein Issue auf GitHub oder schreib uns auf X. Beide Links stehen unten auf jeder Seite.",
+  "privacyContactTitle": "Fragen",
+  "privacyContact": "Fragen oder Bedenken zum Datenschutz? Erreiche uns auf GitHub oder X.",
+  "settingsInEnglish": "Die Einstellungen sind vorerst auf Englisch.",
+  "siteTitle": "Kostenlose Browser-Tools ohne Upload | Svakit",
+  "siteDescription": "Tools für Bilder, PDFs, Daten und Entwicklung, die in deinem Browser laufen. Deine Dateien verlassen nie dein Gerät.",
+  "toolMetaSuffix": "Kostenlos, läuft im Browser, ohne Upload.",
+  "categoryTitle": "Tools für {category}",
+  "showAllTools": "Alle {count} anzeigen",
+  "filterTools": "Tools filtern",
+  "searchInCategory": "In {category} suchen",
+  "noCategoryMatches": "Nichts in {category} passt zu „{query}“.",
+  "searchAllTools": "Alle Tools durchsuchen"
+ },
+ "categories": {
+  "Images": {
+   "name": "Bilder",
+   "description": "Kostenlose Bild-Tools für deinen Browser: Fotos konvertieren, komprimieren, skalieren, zuschneiden und bearbeiten. Ohne Upload."
+  },
+  "PDF": {
+   "name": "PDF",
+   "description": "Kostenlose PDF-Tools für deinen Browser: PDFs zusammenfügen, teilen, komprimieren, unterschreiben und konvertieren. Ohne Upload."
+  },
+  "Data": {
+   "name": "Daten",
+   "description": "Kostenlose Daten-Tools für deinen Browser: CSV und JSON bereinigen, konvertieren, visualisieren und analysieren. Ohne Upload."
+  },
+  "Developer": {
+   "name": "Entwicklung",
+   "description": "Kostenlose Entwickler-Tools für deinen Browser: Formatierer, Encoder, Generatoren und Tester. Ohne Upload."
+  },
+  "Text": {
+   "name": "Text",
+   "description": "Kostenlose Text-Tools für deinen Browser: Text zählen, bereinigen, umwandeln und vergleichen. Ohne Upload."
+  },
+  "Design": {
+   "name": "Design",
+   "description": "Kostenlose Design-Tools für deinen Browser: Farben, Verläufe, Schatten, Schriften und SVG. Ohne Upload."
+  },
+  "Files": {
+   "name": "Dateien",
+   "description": "Kostenlose Datei-Tools für deinen Browser: Dateien analysieren, vergleichen, umbenennen, verschlüsseln und zippen. Ohne Upload."
+  },
+  "Utilities": {
+   "name": "Alltagshelfer",
+   "description": "Kostenlose Rechner, Umrechner, Timer und Generatoren für den Alltag, direkt in deinem Browser."
+  },
+  "Business": {
+   "name": "Business",
+   "description": "Kostenlose Vorlagen für Rechnungen, Angebote und Quittungen sowie Business-Rechner, direkt in deinem Browser."
+  },
+  "Social": {
+   "name": "Social Media",
+   "description": "Kostenlose Social-Media-Tools für deinen Browser: Zeichenzähler, Thread-Splitter und Bildvorlagen."
+  },
+  "Security": {
+   "name": "Sicherheit",
+   "description": "Kostenlose Sicherheits-Tools für deinen Browser: Passwort-, Passphrasen- und Schlüsselgeneratoren sowie Token-Inspektoren."
+  },
+  "Media": {
+   "name": "Medien",
+   "description": "Kostenlose Audio- und Video-Tools für deinen Browser: schneiden, konvertieren, komprimieren und aufnehmen. Ohne Upload."
+  }
+ },
+ "tools": {
+  "image-compress": [
+   "Bild komprimieren",
+   "Verkleinere ein Foto und vergleiche die neue Dateigröße."
+  ],
+  "json-formatter": [
+   "JSON-Formatierer",
+   "JSON formatieren, minifizieren und validieren – mit verständlichen Fehlermeldungen."
+  ],
+  "csv-validator": [
+   "CSV-Validator",
+   "Finde fehlerhafte Zeilen, ungültige Anführungszeichen sowie fehlende oder doppelte Spaltenköpfe."
+  ],
+  "csv-to-json": [
+   "CSV in JSON",
+   "Wandle eine CSV-Tabelle in JSON-Datensätze um und sieh dir das Ergebnis in der Vorschau an."
+  ],
+  "json-to-csv": [
+   "JSON in CSV",
+   "Wandle JSON-Datensätze in eine CSV-Datei um, die du direkt in Excel & Co. öffnen kannst."
+  ],
+  "word-counter": [
+   "Wörter zählen",
+   "Zähle Wörter, Zeichen, Sätze und Absätze – mit Lesezeit und häufigsten Wörtern."
+  ],
+  "image-convert": [
+   "Bildkonverter",
+   "Speichere ein Bild neu als PNG, JPEG oder WebP."
+  ],
+  "image-resize": [
+   "Bildgröße ändern",
+   "Ändere die Abmessungen eines Bildes, ohne das Seitenverhältnis zu verzerren."
+  ],
+  "image-crop": [
+   "Bild zuschneiden",
+   "Schneide ein Foto per Zuschneiderahmen oder mit exakten Maßen zu."
+  ],
+  "image-rotate": [
+   "Bild drehen",
+   "Drehe ein Foto um 90° oder richte es um ein paar Grad gerade aus."
+  ],
+  "image-flip": [
+   "Bild spiegeln",
+   "Spiegle ein oder mehrere Bilder horizontal, vertikal oder beides."
+  ],
+  "pdf-merge": [
+   "PDF zusammenfügen",
+   "Füge PDF-Dateien in der gewünschten Reihenfolge zusammen und wähle die Seiten aus, die enthalten sein sollen."
+  ],
+  "pdf-split": [
+   "PDF teilen",
+   "Extrahiere oder entferne Seiten oder teile ein PDF in kleinere Dateien auf."
+  ],
+  "pdf-reorder": [
+   "Seiten neu anordnen",
+   "Sieh dir Seiten in der Vorschau an, verschiebe oder entferne sie und speichere ein neues PDF."
+  ],
+  "pdf-rotate": [
+   "Seiten drehen",
+   "Drehe ausgewählte PDF-Seiten und prüfe ihre Ausrichtung vor dem Speichern."
+  ],
+  "pdf-to-images": [
+   "PDF in Bilder",
+   "Exportiere PDF-Seiten als PNG-, JPG- oder WebP-Bilder."
+  ],
+  "pdf-to-jpg": [
+   "PDF in JPG",
+   "Speichere PDF-Seiten als JPEG-Bilder mit einstellbarer Auflösung und Qualität."
+  ],
+  "pdf-to-png": [
+   "PDF in PNG",
+   "Speichere ausgewählte PDF-Seiten als verlustfreie PNG-Bilder."
+  ],
+  "images-to-pdf": [
+   "Bilder in PDF",
+   "Ordne Bilder an, lege das Seitenlayout fest und speichere alles als ein PDF."
+  ],
+  "pdf-compress": [
+   "PDF komprimieren",
+   "Verkleinere ein PDF für E-Mail oder Upload, wobei der Text markierbar bleibt."
+  ],
+  "pdf-watermark": [
+   "Wasserzeichen hinzufügen",
+   "Setze Text oder ein Logo als Stempel auf PDF-Seiten und sieh dir das Ergebnis direkt in deinem Dokument an."
+  ],
+  "pdf-page-numbers": [
+   "Seitenzahlen hinzufügen",
+   "Nummeriere PDF-Seiten in einer beliebigen Ecke, mit eigenem Format und eigener Startnummer."
+  ],
+  "pdf-organizer": [
+   "Seiten organisieren",
+   "Sieh alle Seiten als Miniaturen und drehe, dupliziere, lösche, sortiere sie oder füge leere Seiten hinzu."
+  ],
+  "pdf-extract": [
+   "Seiten extrahieren",
+   "Wähle Seiten anhand der Miniaturen aus und speichere sie als neues PDF."
+  ],
+  "pdf-delete-pages": [
+   "Seiten löschen",
+   "Wähle die Seiten aus, die du nicht brauchst, und speichere das PDF ohne sie."
+  ],
+  "pdf-delete-blank": [
+   "Seiten nach Bereich entfernen",
+   "Entferne Seiten nach Nummer oder Bereich und finde leere Seiten automatisch."
+  ],
+  "pdf-extract-odd-even": [
+   "Gerade oder ungerade Seiten extrahieren",
+   "Speichere nur die ungeraden oder nur die geraden Seiten, z. B. um doppelseitige Scans zu korrigieren."
+  ],
+  "pdf-reverse": [
+   "Seitenreihenfolge umkehren",
+   "Kehre die Seitenreihenfolge eines PDFs um, sodass die letzte Seite zuerst kommt."
+  ],
+  "pdf-duplicate": [
+   "Seiten duplizieren",
+   "Kopiere ausgewählte Seiten und füge jede Kopie direkt hinter dem Original ein."
+  ],
+  "pdf-to-webp": [
+   "PDF in WebP",
+   "Speichere PDF-Seiten als kleine, scharfe WebP-Bilder."
+  ],
+  "pdf-header-footer": [
+   "PDF-Kopf- und Fußzeile",
+   "Füge oben oder unten auf den Seiten Text hinzu, mit Seitenzahlen, Datum und Dateinamen."
+  ],
+  "pdf-bates": [
+   "Bates-Nummerierung",
+   "Versieh juristische Dokumente mit fortlaufenden Bates-Nummern und eigenem Präfix."
+  ],
+  "pdf-add-date": [
+   "Datum zu PDF hinzufügen",
+   "Stempele ein Datum und optional die Uhrzeit auf PDF-Seiten."
+  ],
+  "pdf-inspector": [
+   "PDF-Metadaten",
+   "Zeige und bearbeite Titel, Autor, Betreff und Stichwörter eines PDFs."
+  ],
+  "pdf-remove-metadata": [
+   "PDF-Metadaten entfernen",
+   "Entferne Autor, Software, Datumsangaben und andere versteckte Eigenschaften, bevor du die Datei teilst."
+  ],
+  "pdf-page-counter": [
+   "PDF-Seitenzähler",
+   "Zähle die Seiten eines oder mehrerer PDFs auf einmal, inklusive Gesamtsumme."
+  ],
+  "pdf-page-dimensions": [
+   "PDF-Seitengröße und -Ausrichtung",
+   "Sieh die Größe jeder Seite in Punkt, Millimetern und Zoll, samt Papierformat."
+  ],
+  "pdf-version": [
+   "PDF-Version prüfen",
+   "Prüfe Version, Verschlüsselung, Barrierefreiheits-Tags, Schriften und Anhänge eines PDFs."
+  ],
+  "pdf-crop": [
+   "PDF zuschneiden",
+   "Schneide die Ränder von PDF-Seiten zu oder erkenne und entferne weiße Ränder automatisch."
+  ],
+  "pdf-margins": [
+   "Ränder zu PDF hinzufügen",
+   "Füge Weißraum um den Seiteninhalt hinzu – für Bindung, Notizen oder den Druck."
+  ],
+  "pdf-resize": [
+   "PDF-Seitengröße ändern",
+   "Bringe alle Seiten auf dasselbe Papierformat wie A4 oder Letter, mit passend skaliertem Inhalt."
+  ],
+  "pdf-n-up": [
+   "Mehrere Seiten pro Blatt (N-up)",
+   "Drucke 2, 4 oder mehr Seiten auf ein Blatt und spare Papier."
+  ],
+  "pdf-booklet": [
+   "PDF-Broschüre erstellen",
+   "Ordne die Seiten so an, dass sich ein doppelseitiger Ausdruck zu einer Broschüre falten lässt."
+  ],
+  "pdf-interleave": [
+   "Vorder- und Rückseiten-Scans zusammenführen",
+   "Füge separat gescannte Vorder- und Rückseiten in der richtigen Reihenfolge zusammen."
+  ],
+  "pdf-to-text": [
+   "PDF in Text",
+   "Extrahiere den Text eines PDFs als sauberen, kopierbaren Klartext."
+  ],
+  "pdf-word-counter": [
+   "PDF-Wortzähler",
+   "Zähle Wörter, Zeichen und Lesezeit in einem PDF, Seite für Seite."
+  ],
+  "pdf-attachments": [
+   "PDF-Anhänge extrahieren",
+   "Finde in ein PDF eingebettete Dateien und speichere sie einzeln oder alle auf einmal."
+  ],
+  "pdf-fonts": [
+   "PDF-Schriften anzeigen",
+   "Liste alle Schriften eines PDFs auf, mit Typ, den Seiten, auf denen sie vorkommen, und ob sie eingebettet sind."
+  ],
+  "pdf-color-space": [
+   "PDF-Farbraum prüfen",
+   "Prüfe vor dem Druck, ob Seiten und Bilder RGB, CMYK, Graustufen oder Sonderfarben verwenden."
+  ],
+  "pdf-structure": [
+   "PDF-Struktur anzeigen",
+   "Durchsuche den Objektbaum eines PDFs und wirf einen Blick in Dictionaries und Streams."
+  ],
+  "pdf-size-analyzer": [
+   "PDF-Größe analysieren",
+   "Finde heraus, was ein PDF so groß macht: Bilder, Schriften, Seiteninhalte oder Anhänge."
+  ],
+  "pdf-viewer": [
+   "PDF-Viewer",
+   "Lies ein PDF mit Zoom, Suche und markierbarem Text, ganz ohne Upload."
+  ],
+  "pdf-presentation": [
+   "PDF-Präsentationsmodus",
+   "Zeige ein PDF als Vollbild-Folien und steuere es per Tastatur, Klick oder Wischen."
+  ],
+  "pdf-screenshot": [
+   "PDF-Screenshot",
+   "Nimm einen beliebigen Bereich einer Seite als scharfes PNG-Bild auf."
+  ],
+  "text-to-pdf": [
+   "Text in PDF",
+   "Wandle Klartext in ein sauberes PDF um – mit Papierformat, Rändern und Schrift deiner Wahl."
+  ],
+  "markdown-to-pdf": [
+   "Markdown in PDF",
+   "Gib Markdown als gestaltetes PDF mit Überschriften, Listen, Tabellen und Code aus."
+  ],
+  "html-to-pdf": [
+   "HTML in PDF",
+   "Wandle HTML samt Styles sicher in ein PDF um, mit deaktivierten Skripten."
+  ],
+  "pdf-protect": [
+   "PDF schützen",
+   "Versieh ein PDF mit einem Passwort und AES-256-Verschlüsselung und lege fest, was Leser dürfen."
+  ],
+  "pdf-unlock": [
+   "PDF entsperren",
+   "Entferne Passwort und Einschränkungen von einem PDF, dessen Passwort du kennst."
+  ],
+  "pdf-change-password": [
+   "PDF-Passwort ändern",
+   "Ersetze das Passwort oder die Berechtigungen eines geschützten PDFs."
+  ],
+  "pdf-restrict": [
+   "PDF-Berechtigungen einschränken",
+   "Verhindere, dass Leser ein PDF drucken, kopieren oder bearbeiten."
+  ],
+  "pdf-images": [
+   "PDF-Bilder extrahieren",
+   "Speichere jedes Bild aus einem PDF in voller Auflösung, mit erhaltener Transparenz."
+  ],
+  "pdf-flatten": [
+   "PDF-Formular reduzieren",
+   "Mache ausgefüllte Formularwerte zum festen Teil der Seite, damit sie korrekt gedruckt werden und nicht mehr bearbeitbar sind."
+  ],
+  "pdf-redact": [
+   "PDF schwärzen (sicher)",
+   "Schwärze Text und Bereiche dauerhaft. Geschwärzte Seiten werden neu aufgebaut, sodass nichts Verstecktes übrig bleibt."
+  ],
+  "pdf-compare": [
+   "PDFs vergleichen",
+   "Finde die Unterschiede zwischen zwei Versionen eines PDFs, visuell und Wort für Wort."
+  ],
+  "pdf-studio": [
+   "PDF-Studio",
+   "Seiten organisieren, PDFs und Bilder kombinieren, kommentieren oder unterschreiben – alles an einem Ort."
+  ],
+  "pdf-editor": [
+   "PDF-Editor",
+   "Füge auf jeder Seite Text, Abdeckungen, Zeichnungen, Bilder und Unterschriften hinzu."
+  ],
+  "pdf-annotate": [
+   "PDF kommentieren",
+   "Markiere, unterstreiche, streiche durch, zeichne Formen und Pfeile und füge Notizen hinzu."
+  ],
+  "pdf-sign": [
+   "PDF unterschreiben",
+   "Zeichne, tippe oder lade deine Unterschrift hoch und platziere sie an beliebiger Stelle im PDF."
+  ],
+  "docx-to-pdf": [
+   "Word in PDF",
+   "Wandle eine .docx-Datei in ein PDF um, das Text, Tabellen, Bilder und Seitenlayout beibehält."
+  ],
+  "pptx-to-pdf": [
+   "PowerPoint in PDF",
+   "Wandle eine .pptx-Präsentation in ein PDF mit einer Folie pro Seite um."
+  ],
+  "pdf-to-html": [
+   "PDF in HTML",
+   "Wandle ein PDF in sauberes HTML mit Überschriften, Absätzen und Listen um oder behalte sein exaktes Aussehen bei."
+  ],
+  "avif-to-jpg": [
+   "AVIF in JPG",
+   "Wandle AVIF-Bilder in überall unterstützte JPG-Dateien um, einzeln oder viele auf einmal."
+  ],
+  "avif-to-png": [
+   "AVIF in PNG",
+   "Wandle AVIF-Bilder in verlustfreie PNG-Dateien um, mit erhaltener Transparenz."
+  ],
+  "bmp-to-png": [
+   "BMP in PNG",
+   "Mach aus großen BMP-Bitmaps kompakte, verlustfreie PNG-Dateien."
+  ],
+  "gif-to-png": [
+   "GIF in PNG",
+   "Speichere GIF-Bilder als PNG, mit erhaltener Transparenz."
+  ],
+  "jpg-to-png": [
+   "JPG in PNG",
+   "Wandle JPG-Fotos in verlustfreie PNG-Dateien um."
+  ],
+  "jpg-to-webp": [
+   "JPG in WebP",
+   "Wandle JPG-Fotos in kleinere WebP-Dateien fürs Web um."
+  ],
+  "png-to-jpg": [
+   "PNG in JPG",
+   "Wandle PNG-Bilder in JPG um, mit einer Hintergrundfarbe für transparente Bereiche."
+  ],
+  "png-to-webp": [
+   "PNG in WebP",
+   "Wandle PNG-Bilder in WebP um – mit Transparenz und zu einem Bruchteil der Größe."
+  ],
+  "webp-to-jpg": [
+   "WebP in JPG",
+   "Wandle WebP-Bilder in JPG um, damit sie sich überall öffnen lassen."
+  ],
+  "webp-to-png": [
+   "WebP in PNG",
+   "Wandle WebP-Bilder in verlustfreie PNG-Dateien um."
+  ],
+  "svg-to-png": [
+   "SVG in PNG",
+   "Gib SVG-Grafiken als scharfe PNG-Bilder in der gewünschten Größe aus."
+  ],
+  "batch-convert": [
+   "Stapelkonverter",
+   "Wandle viele Bilder auf einmal in PNG, JPEG oder WebP um, auf Wunsch auch skaliert."
+  ],
+  "batch-compress": [
+   "Bilder stapelweise komprimieren",
+   "Komprimiere viele Fotos auf einmal und sieh die Ersparnis für jedes einzelne."
+  ],
+  "image-optimizer": [
+   "Bildoptimierer",
+   "Finde die kleinste Version eines Bildes, die noch gut aussieht – mit Vorher-Nachher-Regler."
+  ],
+  "batch-resize": [
+   "Bildgröße stapelweise ändern",
+   "Skaliere viele Bilder auf eine Maximalgröße, einen Prozentsatz oder exakte Maße."
+  ],
+  "batch-rotate": [
+   "Bilder stapelweise drehen",
+   "Drehe oder spiegle viele Bilder auf einmal."
+  ],
+  "batch-crop": [
+   "Stapelweise auf Seitenverhältnis zuschneiden",
+   "Schneide viele Bilder auf dieselbe Form zu, z. B. quadratisch oder 16:9."
+  ],
+  "image-transform": [
+   "Drehen, Spiegeln & Zuschneiden (Stapel)",
+   "Wende dieselbe Drehung, Spiegelung und denselben Zuschnitt auf viele Bilder an."
+  ],
+  "batch-images": [
+   "Bilder-Stapelverarbeitung",
+   "Drehe, beschneide, skaliere und konvertiere viele Bilder in einem Durchgang."
+  ],
+  "grayscale-image": [
+   "Bild in Graustufen",
+   "Verwandle ein Farbfoto ganz oder teilweise in Graustufen."
+  ],
+  "sepia-filter": [
+   "Sepia-Filter",
+   "Gib einem Foto einen warmen, nostalgischen Braunton."
+  ],
+  "invert-image": [
+   "Farben umkehren",
+   "Kehre jede Farbe in ihr Gegenteil um, wie bei einem Negativ."
+  ],
+  "blur-image": [
+   "Bild weichzeichnen",
+   "Zeichne ein Foto mit einstellbarer Unschärfe weich."
+  ],
+  "sharpen-image": [
+   "Bild schärfen",
+   "Mach weiche oder leicht unscharfe Fotos knackiger."
+  ],
+  "hue-shift": [
+   "Farbton verschieben",
+   "Drehe alle Farben eines Bildes über den Farbkreis."
+  ],
+  "gamma-correction": [
+   "Gammakorrektur",
+   "Helle Mitteltöne auf oder dunkle sie ab, ohne dass Lichter ausbrennen."
+  ],
+  "posterize-image": [
+   "Bild posterisieren",
+   "Reduziere Farben auf flächige Stufen für einen Plakat-Look."
+  ],
+  "threshold-image": [
+   "Schwarz-Weiß-Schwellenwert",
+   "Mach jedes Pixel rein schwarz oder weiß – ideal für Scans und Schablonen."
+  ],
+  "solarize-image": [
+   "Solarisation",
+   "Kehre die hellsten Töne um und erzeuge einen surrealen Dunkelkammer-Effekt."
+  ],
+  "emboss-image": [
+   "Prägeeffekt",
+   "Lass Kanten erhaben wirken, wie geprägtes Metall."
+  ],
+  "edge-detection": [
+   "Kantenerkennung",
+   "Zeichne die Formen in einem Bild als Linien nach."
+  ],
+  "vignette-effect": [
+   "Vignette",
+   "Dunkle die Ecken ab, um den Blick auf die Mitte zu lenken."
+  ],
+  "film-grain": [
+   "Filmkorn",
+   "Verleihe einem Digitalfoto die Textur von analogem Film."
+  ],
+  "duotone-generator": [
+   "Duoton-Effekt",
+   "Bilde ein Bild auf zwei Farben ab, von den Schatten bis zu den Lichtern."
+  ],
+  "colorize-image": [
+   "Bild einfärben",
+   "Färbe ein Bild mit einer einzigen Farbe ein."
+  ],
+  "image-pixelate": [
+   "Verpixeln",
+   "Verwandle ein Bild in große quadratische Blöcke."
+  ],
+  "pixel-art-maker": [
+   "Pixel-Art erstellen",
+   "Verwandle ein Foto in Retro-Pixel-Art mit begrenzter Farbpalette."
+  ],
+  "photo-to-sketch": [
+   "Foto in Bleistiftzeichnung",
+   "Verwandle ein Foto in eine weiche Bleistiftzeichnung."
+  ],
+  "halftone-generator": [
+   "Rasterpunkt-Generator",
+   "Bilde das gedruckte Punktraster von Zeitungen und Comics nach."
+  ],
+  "image-effects": [
+   "Bildeffekte",
+   "Wende einen von 21 Effekten an, von Duoton bis Bleistiftzeichnung, mit einstellbarer Stärke."
+  ],
+  "image-filters": [
+   "Bildfilter",
+   "Foto-Looks mit einem Klick, z. B. Cinematic, Vintage, Noir und Film."
+  ],
+  "color-blindness-simulator": [
+   "Farbenblindheit-Simulator",
+   "Sieh, wie ein Bild bei Protanopie, Deuteranopie, Tritanopie oder völliger Farbenblindheit aussieht."
+  ],
+  "image-color-blindness": [
+   "Farbenblindheit-Check (Bild)",
+   "Vergleiche ein Bild nebeneinander mit vier Arten des Farbsehens."
+  ],
+  "screenshot-studio": [
+   "Screenshot-Studio",
+   "Mach Screenshots präsentabel – mit Rahmen, Verlaufshintergrund, Innenabstand und Schatten."
+  ],
+  "macos-window-frame": [
+   "macOS-Fensterrahmen",
+   "Setze einen Screenshot in ein macOS-Fenster mit Ampel-Buttons."
+  ],
+  "windows-window-frame": [
+   "Windows-Fensterrahmen",
+   "Setze einen Screenshot in einen Fensterrahmen im Windows-Stil."
+  ],
+  "browser-mockup": [
+   "Browser-Mockup",
+   "Setze einen Screenshot in ein Browserfenster mit eigener Adresse."
+  ],
+  "phone-mockup": [
+   "Smartphone-Mockup",
+   "Setze einen Screenshot in einen modernen Smartphone-Rahmen."
+  ],
+  "laptop-mockup": [
+   "Laptop-Mockup",
+   "Setze einen Screenshot auf einen Laptop-Bildschirm."
+  ],
+  "image-border": [
+   "Rand & Rahmen hinzufügen",
+   "Füge einen einfarbigen Rand oder ein Passepartout um ein Bild hinzu."
+  ],
+  "rounded-corners": [
+   "Abgerundete Ecken",
+   "Runde die Ecken eines Bildes mit transparenten Rändern ab."
+  ],
+  "circle-crop": [
+   "Bild rund zuschneiden",
+   "Schneide ein Bild kreisförmig zu – perfekt für Profilbilder."
+  ],
+  "meme-generator": [
+   "Meme-Generator",
+   "Füge klassischen Meme-Text oben und unten, eine Bildunterschrift-Leiste oder freien Text hinzu."
+  ],
+  "add-caption": [
+   "Bildunterschrift hinzufügen",
+   "Füge über oder unter einem Bild eine Textleiste hinzu."
+  ],
+  "add-text-to-image": [
+   "Text zu Bild hinzufügen",
+   "Platziere Text an beliebiger Stelle auf einem Bild, mit Schrift und Stil deiner Wahl."
+  ],
+  "image-watermark": [
+   "Bild-Wasserzeichen",
+   "Füge einem oder vielen Bildern ein Text- oder Logo-Wasserzeichen hinzu."
+  ],
+  "image-combine": [
+   "Bilder kombinieren",
+   "Füge Bilder nebeneinander, übereinander oder im Raster zusammen, mit Abstand und Hintergrund."
+  ],
+  "screenshot-stitch-horizontal": [
+   "Bilder zusammenfügen (nebeneinander)",
+   "Füge Bilder von links nach rechts in gleicher Höhe und ohne Lücken zusammen."
+  ],
+  "screenshot-stitch-vertical": [
+   "Screenshots zusammenfügen (vertikal)",
+   "Staple Screenshots von oben nach unten zu einem langen Bild."
+  ],
+  "contact-sheet": [
+   "Kontaktabzug",
+   "Ordne viele Fotos als beschriftete Miniaturen auf einem Blatt an."
+  ],
+  "sprite-sheet-generator": [
+   "Sprite-Sheet-Generator",
+   "Packe Icons oder Animationsframes in ein PNG, mit CSS und JSON-Atlas."
+  ],
+  "image-split": [
+   "Bild aufteilen",
+   "Zerschneide ein Bild in ein Kachelraster, z. B. ein 3 × 3-Instagram-Raster."
+  ],
+  "gif-maker": [
+   "GIF erstellen",
+   "Mach aus einer Bildfolge ein animiertes GIF mit eigenem Timing."
+  ],
+  "gif-frames": [
+   "GIF-Frames extrahieren",
+   "Sieh jeden Frame eines animierten GIFs und speichere die gewünschten als Bilder."
+  ],
+  "image-compare": [
+   "Bilder vergleichen",
+   "Vergleiche zwei Bilder per Schieberegler, Überlagerung oder Differenzkarte."
+  ],
+  "image-metadata": [
+   "Bild-Metadaten",
+   "Sieh Kamera, Einstellungen, Datum, GPS-Standort und alle EXIF-, XMP- und IPTC-Felder eines Fotos."
+  ],
+  "remove-metadata": [
+   "Metadaten entfernen",
+   "Entferne GPS-Standort, Kamera- und Datumsangaben aus Fotos, ohne Qualitätsverlust."
+  ],
+  "image-dimensions": [
+   "Bildabmessungen",
+   "Prüfe Breite, Höhe, Seitenverhältnis und Megapixel eines oder vieler Bilder."
+  ],
+  "image-viewer": [
+   "Bildbetrachter",
+   "Sieh dir Fotos privat an – mit Zoom, Verschieben, Drehen und echter Pixelgröße."
+  ],
+  "image-to-base64": [
+   "Bild in Base64",
+   "Wandle ein Bild in eine Data-URL oder ein fertiges HTML-, CSS- oder Markdown-Snippet um."
+  ],
+  "image-to-ico": [
+   "Bild in ICO",
+   "Erstelle ein .ico-Icon für Windows und Browser mit mehreren Größen in einer Datei."
+  ],
+  "favicon-generator": [
+   "Favicon-Generator",
+   "Erstelle aus einem Logo alle Favicons, die eine Website braucht, samt HTML-Tags zum Einfügen."
+  ],
+  "app-icon-generator": [
+   "App-Icon-Generator",
+   "Erstelle aus einem Bild App-Icons für iOS, Android und Web in allen benötigten Größen."
+  ],
+  "text-favicon": [
+   "Buchstaben-/Emoji-Favicon",
+   "Erstelle ein Favicon aus einem Buchstaben oder Emoji auf einer farbigen Form."
+  ],
+  "color-extractor": [
+   "Farbe aus Bild auslesen",
+   "Klicke auf ein beliebiges Pixel, um seine Farbe als HEX, RGB oder HSL zu erhalten – mit Lupe."
+  ],
+  "image-palette": [
+   "Farbpalette aus Bild",
+   "Hol dir die Hauptfarben eines Bildes als Palette für CSS, Tailwind oder Design-Tools."
+  ],
+  "image-to-ascii": [
+   "Bild in ASCII-Art",
+   "Verwandle ein Bild in Textkunst, aus einfachen Zeichen oder in Farbe."
+  ],
+  "remove-background": [
+   "Einfarbigen Hintergrund entfernen",
+   "Mach eine einfarbige Hintergrundfarbe transparent, mit sauberen Kanten."
+  ],
+  "remove-white-background": [
+   "Weißen Hintergrund entfernen",
+   "Mach den weißen Hintergrund eines Logos oder Produktfotos transparent."
+  ],
+  "green-screen-remover": [
+   "Greenscreen entfernen",
+   "Stanze einen grünen oder blauen Hintergrund aus und entferne Farbsäume an den Kanten."
+  ],
+  "signature-extractor": [
+   "Unterschrift extrahieren",
+   "Löse eine Unterschrift vom Papier als transparentes PNG für Dokumente."
+  ],
+  "image-redact": [
+   "Unkenntlich machen",
+   "Verpixle, verwische oder schwärze Gesichter, Kennzeichen und persönliche Daten."
+  ],
+  "webcam-photo": [
+   "Webcam-Foto",
+   "Mach Fotos mit deiner Webcam, mit Selbstauslöser und Spiegeloption."
+  ],
+  "background-generator": [
+   "Hintergrund-Generator",
+   "Erstelle Verlaufs-Hintergründe und Wallpaper in jeder Größe, mit passendem CSS."
+  ],
+  "css-pattern-generator": [
+   "CSS-Muster-Generator",
+   "Erstelle Streifen, Punkte, Raster und Karos in reinem CSS oder als Bild."
+  ],
+  "mesh-gradient-generator": [
+   "Mesh-Gradient-Generator",
+   "Erstelle weiche, fließende Mesh-Verläufe mit passendem CSS."
+  ],
+  "noise-texture-generator": [
+   "Rauschtextur-Generator",
+   "Erstelle nahtlose Körnungs-, Wolken- und Marmortexturen in deinen Farben."
+  ],
+  "pattern-generator": [
+   "Muster-Generator",
+   "Erstelle nahtlose SVG-Muster wie Sechsecke, Wellen und Dreiecke."
+  ],
+  "placeholder-image": [
+   "Platzhalterbild-Generator",
+   "Erstelle Platzhalterbilder in jeder Größe, als PNG, JPEG, WebP oder SVG."
+  ],
+  "photo-editor": [
+   "Fotoeditor",
+   "Passe Belichtung, Farbe und Weißabgleich an, füge Filter hinzu und schneide Fotos zu oder drehe sie."
+  ],
+  "character-counter": [
+   "Zeichenzähler",
+   "Zähle Zeichen mit und ohne Leerzeichen und prüfe Limits für Posts, SMS und SEO."
+  ],
+  "line-counter": [
+   "Zeilenzähler",
+   "Zähle Zeilen, Leerzeilen und die längste Zeile in jedem Text."
+  ],
+  "paragraph-counter": [
+   "Absatzzähler",
+   "Zähle Absätze, Sätze und Wörter pro Absatz."
+  ],
+  "sentence-counter": [
+   "Satzzähler",
+   "Zähle Sätze, sieh die durchschnittliche Länge und finde zu lange Sätze."
+  ],
+  "reading-time": [
+   "Lesezeit berechnen",
+   "Schätze, wie lange ein Text zum Lesen und zum Vorlesen braucht."
+  ],
+  "text-analyzer": [
+   "Textanalyse",
+   "Alle Zählwerte an einem Ort, mit Lesbarkeitswerten und den häufigsten Wörtern."
+  ],
+  "duplicate-word-finder": [
+   "Doppelte Wörter finden",
+   "Finde verdoppelte Wörter wie „die die“ und die Wörter, die du am häufigsten wiederholst."
+  ],
+  "repeated-phrase-finder": [
+   "Wiederholte Phrasen finden",
+   "Finde Phrasen, die du mehrfach verwendest, von zwei Wörtern bis zu ganzen Sätzen."
+  ],
+  "case-converter": [
+   "Groß-/Kleinschreibung umwandeln",
+   "Ändere Text in Satzschreibung, kleinbuchstaben, GROSSBUCHSTABEN, Title Case und mehr."
+  ],
+  "fancy-text-generator": [
+   "Schöne Schriften Generator",
+   "Verwandle Text in fette, Schreibschrift-, Fraktur-, Blasen- und andere Unicode-Stile, die du überall einfügen kannst."
+  ],
+  "bold-text-generator": [
+   "Fettschrift-Generator",
+   "Erstelle fetten Text, der fett bleibt, wenn du ihn in Posts und Bios einfügst."
+  ],
+  "italic-text-generator": [
+   "Kursivschrift-Generator",
+   "Erstelle kursiven Text, den du überall einfügen kannst, auch wo keine Formatierung erlaubt ist."
+  ],
+  "cursive-text-generator": [
+   "Schreibschrift-Generator",
+   "Schreibe in Schreibschrift und Frakturbuchstaben zum Kopieren und Einfügen."
+  ],
+  "bubble-text": [
+   "Blasenschrift",
+   "Setze Buchstaben in Kreise und Quadrate: ⓑⓤⓑⓑⓛⓔ-Text zum Kopieren und Einfügen."
+  ],
+  "small-caps-text": [
+   "Kapitälchen-Text",
+   "Schreibe in ꜱᴍᴀʟʟ ᴄᴀᴘꜱ oder winzigen hochgestellten Buchstaben."
+  ],
+  "strikethrough-text": [
+   "Durchgestrichener Text",
+   "Streiche Text durch oder unterstreiche ihn, auch wo keine Formatierung erlaubt ist."
+  ],
+  "upside-down-text": [
+   "Text auf den Kopf stellen",
+   "Stelle Text auf den Kopf oder schreibe ihn rückwärts."
+  ],
+  "fancy-to-plain-text": [
+   "Schöne Schrift in normalen Text",
+   "Wandle fette, kursive, Blasen- und andere Unicode-Zierbuchstaben zurück in normalen Text."
+  ],
+  "encrypt-text": [
+   "Text verschlüsseln",
+   "Sichere eine Nachricht mit einem Passwort und AES-256-Verschlüsselung."
+  ],
+  "decrypt-text": [
+   "Text entschlüsseln",
+   "Entsperre eine Nachricht, die hier mit einem Passwort verschlüsselt wurde."
+  ],
+  "text-redactor": [
+   "Text schwärzen",
+   "Verberge E-Mail-Adressen, Telefonnummern, Kartennummern und Namen, bevor du Text teilst."
+  ],
+  "extract-emails": [
+   "E-Mail-Adressen extrahieren",
+   "Zieh alle E-Mail-Adressen aus einem beliebigen Text, ohne Duplikate."
+  ],
+  "extract-urls": [
+   "URLs extrahieren",
+   "Zieh alle Links aus einem beliebigen Text, oder nur die Domains."
+  ],
+  "extract-phone-numbers": [
+   "Telefonnummern extrahieren",
+   "Finde Telefonnummern in einem beliebigen Text und liste sie in einem einheitlichen Format auf."
+  ],
+  "extract-numbers": [
+   "Zahlen extrahieren",
+   "Zieh die Zahlen aus einem Text, bei Bedarf mit Summe und Durchschnitt."
+  ],
+  "extract-hashtags": [
+   "Hashtags extrahieren",
+   "Liste alle Hashtags in einem Post oder Text auf und wie oft jeder vorkommt."
+  ],
+  "extract-mentions": [
+   "Erwähnungen extrahieren",
+   "Liste alle @Erwähnungen in einem Post oder Text auf."
+  ],
+  "find-replace": [
+   "Suchen & Ersetzen",
+   "Ersetze Wörter oder Muster in einem Text, mit Beachtung von Groß-/Kleinschreibung und ganzen Wörtern."
+  ],
+  "remove-duplicate-lines": [
+   "Doppelte Zeilen entfernen",
+   "Lösche wiederholte Zeilen und behalte die erste oder letzte Kopie."
+  ],
+  "remove-empty-lines": [
+   "Leerzeilen entfernen",
+   "Lösche leere Zeilen oder behalte eine zwischen Absätzen."
+  ],
+  "remove-extra-spaces": [
+   "Überflüssige Leerzeichen entfernen",
+   "Fasse doppelte Leerzeichen und Tabs zu einfachen Leerzeichen zusammen."
+  ],
+  "trim-whitespace": [
+   "Leerraum trimmen",
+   "Entferne Leerzeichen und Tabs am Anfang und Ende jeder Zeile."
+  ],
+  "text-cleaner": [
+   "Text bereinigen",
+   "Bereinige Text aus PDFs, Word oder dem Web: unsichtbare Zeichen, seltsame Leerzeichen und überflüssige Leerzeilen."
+  ],
+  "smart-quotes": [
+   "Typografische in gerade Anführungszeichen",
+   "Wandle typografische Anführungszeichen und Gedankenstriche in einfache um, oder umgekehrt."
+  ],
+  "sort-lines": [
+   "Zeilen sortieren",
+   "Sortiere Zeilen alphabetisch, nach Zahl oder nach Länge."
+  ],
+  "reverse-lines": [
+   "Zeilen umkehren",
+   "Kehre die Reihenfolge der Zeilen, der Wörter in jeder Zeile oder der Buchstaben um."
+  ],
+  "shuffle-lines": [
+   "Zeilen mischen",
+   "Bringe Zeilen in eine zufällige Reihenfolge – für Verlosungen, Quizze und Listen."
+  ],
+  "line-numbers": [
+   "Zeilennummern",
+   "Füge am Anfang jeder Zeile Nummern hinzu oder entferne sie."
+  ],
+  "strip-html-tags": [
+   "HTML-Tags entfernen",
+   "Entferne HTML-Tags und behalte lesbaren Klartext."
+  ],
+  "html-to-markdown": [
+   "HTML in Markdown",
+   "Wandle HTML samt Tabellen und Code in sauberes Markdown um."
+  ],
+  "markdown-to-html": [
+   "Markdown in HTML",
+   "Wandle Markdown in HTML um, als Snippet oder vollständige Seite."
+  ],
+  "markdown-editor": [
+   "Markdown-Editor",
+   "Schreibe Markdown mit Werkzeugleiste und Live-Vorschau. Dein Entwurf bleibt auf diesem Gerät."
+  ],
+  "markdown-preview": [
+   "Markdown-Vorschau",
+   "Füge Markdown ein und sieh, wie es dargestellt wird, mit Tabellen und Aufgabenlisten."
+  ],
+  "markdown-formatter": [
+   "Markdown-Formatierer",
+   "Räume Markdown auf: einheitliche Listen, ausgerichtete Tabellen und saubere Abstände."
+  ],
+  "markdown-toc": [
+   "Markdown-Inhaltsverzeichnis",
+   "Erstelle aus den Überschriften eines Markdown-Dokuments ein verlinktes Inhaltsverzeichnis."
+  ],
+  "markdown-link-extractor": [
+   "Markdown-Links extrahieren",
+   "Liste alle Links und Bilder in einem Markdown-Dokument auf."
+  ],
+  "markdown-diff": [
+   "Markdown vergleichen",
+   "Vergleiche zwei Markdown-Dokumente, auf Wunsch ohne Formatierungsänderungen."
+  ],
+  "text-diff": [
+   "Texte vergleichen",
+   "Vergleiche zwei Texte und sieh, was sich geändert hat, Zeile für Zeile und Wort für Wort."
+  ],
+  "lorem-ipsum": [
+   "Lorem-Ipsum-Generator",
+   "Erstelle Blindtext nach Absätzen, Sätzen, Wörtern oder Listenpunkten."
+  ],
+  "unit-converter": [
+   "Einheitenumrechner",
+   "Rechne Länge, Gewicht, Volumen, Temperatur, Energie, Druck und mehr um, alles auf einmal."
+  ],
+  "length-converter": [
+   "Längenumrechner",
+   "Rechne zwischen Metern, Fuß, Zoll, Meilen und allen anderen Längeneinheiten um."
+  ],
+  "area-converter": [
+   "Flächenumrechner",
+   "Rechne Quadratmeter, Quadratfuß, Acres, Hektar und mehr um."
+  ],
+  "volume-converter": [
+   "Volumenumrechner",
+   "Rechne Liter, Gallonen, Cups, Flüssigunzen und Kubikeinheiten um."
+  ],
+  "weight-converter": [
+   "Gewichtsumrechner",
+   "Rechne Kilogramm, Pfund, Unzen, Stones und Tonnen um."
+  ],
+  "speed-converter": [
+   "Geschwindigkeitsumrechner",
+   "Rechne km/h, mph, Knoten, Meter pro Sekunde und Mach um."
+  ],
+  "temperature-converter": [
+   "Temperaturumrechner",
+   "Rechne Celsius, Fahrenheit, Kelvin und Rankine um."
+  ],
+  "bytes-converter": [
+   "Byte-Umrechner",
+   "Rechne Bytes, KB, MB, GB, TB und die 1024-basierten KiB, MiB, GiB um."
+  ],
+  "add-days": [
+   "Tage addieren / subtrahieren",
+   "Finde das Datum, das eine bestimmte Anzahl von Tagen, Werktagen, Wochen, Monaten oder Jahren entfernt liegt."
+  ],
+  "age-calculator": [
+   "Altersrechner",
+   "Berechne das genaue Alter in Jahren, Monaten und Tagen und die Tage bis zum nächsten Geburtstag."
+  ],
+  "date-difference": [
+   "Datumsdifferenz",
+   "Zähle die Tage, Wochen, Monate und Jahre zwischen zwei Daten."
+  ],
+  "working-days": [
+   "Arbeitstage berechnen",
+   "Zähle die Werktage zwischen zwei Daten, ohne Wochenenden und deine Feiertage."
+  ],
+  "duration-calculator": [
+   "Zeitspanne berechnen",
+   "Ermittle die Zeit zwischen zwei Daten und Uhrzeiten in Tagen, Stunden und Minuten."
+  ],
+  "time-calculator": [
+   "Zeitrechner",
+   "Addiere und subtrahiere Stunden, Minuten und Sekunden, z. B. 1:45 + 2h 30m."
+  ],
+  "week-number": [
+   "Kalenderwoche",
+   "Finde die ISO-Kalenderwoche eines beliebigen Datums, samt den Tagen dieser Woche."
+  ],
+  "iso-8601-formatter": [
+   "ISO-8601-Formatierer",
+   "Gib Datum und Uhrzeit in ISO 8601, RFC 2822, als Wochen- und Ordinaldatum sowie im Unix-Format aus."
+  ],
+  "relative-time": [
+   "Relative Zeit",
+   "Mach aus einem Datum „vor 3 Tagen“ oder „in 2 Stunden“, in mehreren Sprachen."
+  ],
+  "average-calculator": [
+   "Durchschnitt berechnen",
+   "Ermittle Mittelwert, Median, Modus, Spannweite und Standardabweichung einer Zahlenliste."
+  ],
+  "weighted-average": [
+   "Gewichteter Durchschnitt",
+   "Berechne den Durchschnitt unterschiedlich gewichteter Werte, z. B. Noten mit Gewichtung."
+  ],
+  "exponent-calculator": [
+   "Potenz- & Wurzelrechner",
+   "Potenziere Zahlen beliebig oder ziehe beliebige Wurzeln, mit exakten großen Ergebnissen."
+  ],
+  "factorial-calculator": [
+   "Fakultät berechnen",
+   "Berechne n! exakt, sogar für Zahlen im Tausenderbereich."
+  ],
+  "fraction-calculator": [
+   "Bruchrechner",
+   "Addiere, subtrahiere, multipliziere und dividiere Brüche und gemischte Zahlen."
+  ],
+  "gcd-lcm": [
+   "ggT- & kgV-Rechner",
+   "Ermittle den größten gemeinsamen Teiler und das kleinste gemeinsame Vielfache, mit Primfaktoren."
+  ],
+  "logarithm-calculator": [
+   "Logarithmus-Rechner",
+   "Berechne Logarithmen zur Basis 10, e, 2 oder einer beliebigen Basis."
+  ],
+  "modulo-calculator": [
+   "Modulo-Rechner",
+   "Berechne a mod n, inklusive der Unterschiede bei negativen Zahlen zwischen Programmiersprachen."
+  ],
+  "percentage-calculator": [
+   "Prozentrechner",
+   "Beantworte jede Prozentfrage: X % von Y, X als Prozentsatz von Y und mehr."
+  ],
+  "percentage-change": [
+   "Prozentuale Veränderung",
+   "Ermittle den prozentualen Anstieg oder Rückgang zwischen zwei Werten."
+  ],
+  "prime-checker": [
+   "Primzahl prüfen",
+   "Prüfe, ob eine Zahl eine Primzahl ist, und sieh ihre Primfaktoren – bis zu 40 Stellen."
+  ],
+  "proportion-calculator": [
+   "Dreisatz-Rechner",
+   "Löse A : B = C : x nach dem fehlenden Wert auf."
+  ],
+  "quadratic-solver": [
+   "Quadratische Gleichungen lösen",
+   "Löse ax² + bx + c = 0, mit reellen oder komplexen Lösungen und dem Scheitelpunkt."
+  ],
+  "ratio-calculator": [
+   "Verhältnisrechner",
+   "Kürze Verhältnisse und skaliere sie auf neue Werte."
+  ],
+  "roman-numerals": [
+   "Römische Zahlen umrechnen",
+   "Wandle Zahlen in römische Zahlen um und zurück, mit jedem Rechenschritt."
+  ],
+  "number-to-words": [
+   "Zahl in Worten",
+   "Schreibe jede Zahl in englischen Worten aus, als Grund- oder Ordnungszahl, im Million- oder Lakh-Stil."
+  ],
+  "amount-in-words": [
+   "Betrag in Worten (Scheck)",
+   "Schreibe einen Geldbetrag für Schecks in Worten aus, in vielen Währungen."
+  ],
+  "emi-calculator": [
+   "EMI-Rechner",
+   "Berechne deine monatliche Rate (EMI), die Gesamtzinsen und die jährliche Restschuld eines Kredits."
+  ],
+  "loan-calculator": [
+   "Kreditrechner",
+   "Sieh die monatliche Rate und die Gesamtzinsen eines Kredits und was Sondertilgungen sparen."
+  ],
+  "mortgage-calculator": [
+   "Baufinanzierungsrechner",
+   "Schätze die gesamten monatlichen Kosten eines Immobilienkredits, mit Steuern, Versicherung und PMI."
+  ],
+  "compound-interest": [
+   "Zinseszins",
+   "Sieh, wie Ersparnisse mit Zinseszins und monatlichen Einzahlungen wachsen."
+  ],
+  "simple-interest": [
+   "Einfache Zinsen",
+   "Berechne einfache Zinsen und den Gesamtbetrag."
+  ],
+  "sip-calculator": [
+   "Sparplan-Rechner (SIP)",
+   "Schätze, wie stark eine monatliche Anlage (SIP) wachsen kann, optional mit jährlicher Erhöhung."
+  ],
+  "cagr-calculator": [
+   "CAGR-Rechner",
+   "Ermittle die durchschnittliche jährliche Wachstumsrate zwischen zwei Werten."
+  ],
+  "inflation-calculator": [
+   "Inflationsrechner",
+   "Sieh, was Geld in Zukunft kostet oder was ein künftiger Betrag heute wert ist."
+  ],
+  "roi-calculator": [
+   "ROI-Rechner",
+   "Berechne die Kapitalrendite, insgesamt und pro Jahr."
+  ],
+  "rule-of-72": [
+   "72er-Regel",
+   "Schätze, wie lange sich Geld bei einer bestimmten Rendite verdoppelt, oder welche Rendite du dafür brauchst."
+  ],
+  "savings-goal": [
+   "Sparziel-Rechner",
+   "Finde heraus, wie viel du monatlich sparen musst, um ein Ziel bis zu einem Datum zu erreichen."
+  ],
+  "salary-calculator": [
+   "Stundenlohn ↔ Jahresgehalt",
+   "Rechne Gehalt zwischen Stunden-, Tages-, Wochen-, Monats- und Jahresbasis um."
+  ],
+  "discount-calculator": [
+   "Rabattrechner",
+   "Ermittle den reduzierten Preis und deine Ersparnis, mit kombinierten Rabatten und Steuer."
+  ],
+  "tip-calculator": [
+   "Trinkgeldrechner",
+   "Berechne das Trinkgeld und teile die Rechnung unter mehreren Personen auf."
+  ],
+  "split-bill": [
+   "Rechnung teilen",
+   "Teile eine Rechnung danach auf, was jeder bestellt hat – mit fairer Aufteilung von Steuer, Trinkgeld und geteilten Gerichten."
+  ],
+  "unit-price": [
+   "Grundpreisvergleich",
+   "Vergleiche den Preis pro Gramm, Liter oder Stück und finde das beste Angebot."
+  ],
+  "vat-calculator": [
+   "MwSt.-Rechner",
+   "Schlage Mehrwertsteuer auf einen Preis auf oder rechne sie aus einem Bruttobetrag heraus."
+  ],
+  "freelance-rate-calculator": [
+   "Freelancer-Stundensatz",
+   "Ermittle den Stunden- und Tagessatz, den du für dein Wunscheinkommen brauchst."
+  ],
+  "electricity-cost-calculator": [
+   "Stromkostenrechner",
+   "Ermittle, was ein Gerät pro Tag, Monat und Jahr an Strom kostet."
+  ],
+  "fuel-cost-calculator": [
+   "Spritkostenrechner",
+   "Schätze die Spritkosten einer Fahrt in Kilometern oder Meilen."
+  ],
+  "bmi-calculator": [
+   "BMI-Rechner",
+   "Berechne den Body-Mass-Index in metrischen oder US-Einheiten, mit gesundem Gewichtsbereich."
+  ],
+  "calorie-calculator": [
+   "Kalorienrechner (TDEE)",
+   "Schätze deinen täglichen Kalorienverbrauch und Zielwerte zum Ab- oder Zunehmen."
+  ],
+  "pace-calculator": [
+   "Pace-Rechner",
+   "Ermittle deine Pace pro Kilometer und Meile sowie voraussichtliche Zeiten von 5 km bis Marathon."
+  ],
+  "resolution-calculator": [
+   "Auflösungsrechner",
+   "Ermittle aus einer Auflösung Seitenverhältnis, Megapixel, Druckgröße und Pixeldichte."
+  ],
+  "qr-generator": [
+   "QR-Code-Generator",
+   "Erstelle QR-Codes für Links, Text, E-Mail, Telefon, SMS und Orte – mit deinen Farben und deinem Logo."
+  ],
+  "vcard-qr": [
+   "Kontakt-QR-Code (vCard)",
+   "Mach aus Kontaktdaten einen QR-Code, der direkt in den Kontakten des Smartphones gespeichert wird."
+  ],
+  "wifi-qr": [
+   "WLAN-QR-Code",
+   "Erstelle einen QR-Code, mit dem Gäste per Scan in dein WLAN kommen, und drucke eine Karte dafür."
+  ],
+  "qr-scanner": [
+   "QR-Code-Scanner",
+   "Scanne QR-Codes mit deiner Kamera oder aus einem Foto oder Screenshot."
+  ],
+  "barcode-generator": [
+   "Barcode-Generator",
+   "Erstelle Barcodes in Code 128, EAN, UPC, Code 39, ITF-14 und ISBN als PNG oder SVG."
+  ],
+  "ean-barcode": [
+   "EAN-13-Barcode",
+   "Erstelle einen EAN-13-Produktbarcode, die Prüfziffer wird automatisch berechnet."
+  ],
+  "upc-barcode": [
+   "UPC-A-Barcode",
+   "Erstelle einen UPC-A-Produktbarcode für die USA und Kanada, mit automatisch ergänzter Prüfziffer."
+  ],
+  "timer": [
+   "Timer",
+   "Ein Timer mit Voreinstellungen, Alarm und Benachrichtigung, wenn die Zeit abgelaufen ist."
+  ],
+  "countdown-timer": [
+   "Countdown",
+   "Zähle die Tage, Stunden und Minuten bis zu einem beliebigen Datum oder Ereignis herunter."
+  ],
+  "stopwatch": [
+   "Stoppuhr",
+   "Eine präzise Stoppuhr mit Runden, schnellsten und langsamsten Zwischenzeiten und Tastenkürzeln."
+  ],
+  "pomodoro-timer": [
+   "Pomodoro-Timer",
+   "Arbeite konzentriert in getakteten Einheiten mit kurzen und langen Pausen und einem Signal dazwischen."
+  ],
+  "world-clock": [
+   "Weltuhr",
+   "Sieh die Uhrzeit in Städten weltweit und auf einen Blick, wo Tag oder Nacht ist."
+  ],
+  "timezone-converter": [
+   "Zeitzonenrechner",
+   "Rechne Uhrzeiten zwischen Zeitzonen um und finde Meeting-Zeiten, die überall passen."
+  ],
+  "metronome": [
+   "Metronom",
+   "Ein gleichmäßiges Metronom mit Tap-Tempo, Akzenten und Unterteilungen."
+  ],
+  "noise-generator": [
+   "Weißes / rosa / braunes Rauschen",
+   "Spiele weißes, rosa oder braunes Rauschen zum Konzentrieren oder Einschlafen ab, mit Sleep-Timer."
+  ],
+  "tone-generator": [
+   "Tongenerator",
+   "Spiele einen Ton in jeder Frequenz ab, mit Musiknoten und Wellenformen."
+  ],
+  "dice-roller": [
+   "Würfel & Münzwurf",
+   "Wirf beliebige Würfel mit Notation wie 2d6+3 oder wirf Münzen."
+  ],
+  "random-number": [
+   "Zufallszahlengenerator",
+   "Ziehe Zufallszahlen in einem beliebigen Bereich, mit oder ohne Wiederholungen."
+  ],
+  "random-picker": [
+   "Zufallsauswahl",
+   "Lose Gewinner aus einer Liste aus, teile Leute in Teams ein oder mische eine Liste."
+  ],
+  "random-name": [
+   "Zufallsnamen-Generator",
+   "Erzeuge zufällige Vor- und Nachnamen aus vielen Kulturen."
+  ],
+  "random-color": [
+   "Zufallsfarben-Generator",
+   "Erzeuge zufällige Farben und Paletten und fixiere die, die dir gefallen."
+  ],
+  "scientific-calculator": [
+   "Wissenschaftlicher Taschenrechner",
+   "Ein wissenschaftlicher Taschenrechner mit Trigonometrie, Logarithmen, Potenzen und Verlauf."
+  ],
+  "scientific-calculator-pro": [
+   "Wissenschaftlicher Taschenrechner Pro",
+   "Voll ausgestatteter wissenschaftlicher Taschenrechner: Umkehr- und Hyperbelfunktionen, Speicher, Konstanten, Zahlenformate und Verlauf."
+  ],
+  "csv-analyzer": [
+   "CSV-Analyse",
+   "Erstelle ein Profil jeder Spalte: Typen, fehlende Werte, eindeutige Werte, Wertebereiche und Ausreißer."
+  ],
+  "csv-chart": [
+   "CSV-Diagramme",
+   "Mach aus CSV-Daten Säulen-, Balken-, Linien- oder Streudiagramme und speichere sie als PNG oder SVG."
+  ],
+  "csv-studio": [
+   "CSV-Studio",
+   "Bearbeite CSV in einer Tabellenansicht: Zellen ändern, Spalten umbenennen und sortieren, Zeilen hinzufügen oder löschen."
+  ],
+  "csv-cleaner": [
+   "CSV bereinigen",
+   "Entferne überflüssige Leerzeichen, leere Zeilen und Spalten, korrigiere Zahlen und räume Spaltennamen auf."
+  ],
+  "csv-duplicates": [
+   "Doppelte Zeilen finden",
+   "Finde und entferne doppelte Zeilen, anhand ganzer Zeilen oder der Spalten deiner Wahl."
+  ],
+  "csv-missing": [
+   "Fehlende Werte analysieren",
+   "Sieh, wie viele Werte in jeder Spalte fehlen, und fülle sie auf oder entferne sie."
+  ],
+  "csv-sort-filter": [
+   "Daten sortieren & filtern",
+   "Sortiere nach mehreren Spalten und behalte nur die Zeilen, die zu deinen Filtern passen."
+  ],
+  "csv-split-column": [
+   "Spalte aufteilen",
+   "Teile eine Spalte in mehrere auf, z. B. vollständige Namen in Vor- und Nachname."
+  ],
+  "csv-merge-columns": [
+   "Spalten zusammenführen",
+   "Füge Spalten mit einem Trennzeichen oder einer Vorlage zu einer zusammen."
+  ],
+  "csv-formatter": [
+   "CSV-Formatierer",
+   "Schreibe CSV mit einheitlichen Anführungszeichen und Zeilenenden neu oder als ausgerichtete oder Markdown-Tabelle."
+  ],
+  "csv-delimiter-converter": [
+   "CSV-Trennzeichen ändern",
+   "Wechsle zwischen Komma, Semikolon, Tab und senkrechtem Strich als Trennzeichen."
+  ],
+  "csv-to-tsv": [
+   "CSV in TSV",
+   "Wandle kommagetrennte Werte in tabulatorgetrennte Werte um."
+  ],
+  "tsv-to-csv": [
+   "TSV in CSV",
+   "Wandle tabulatorgetrennte Werte oder aus einer Tabelle kopierte Zellen in CSV um."
+  ],
+  "statistics-calculator": [
+   "Statistikrechner",
+   "Mittelwert, Median, Modus, Quartile, Standardabweichung, Schiefe, Konfidenzintervall und Ausreißer."
+  ],
+  "standard-deviation": [
+   "Standardabweichung berechnen",
+   "Berechne Standardabweichung und Varianz für Stichprobe oder Grundgesamtheit, Schritt für Schritt."
+  ],
+  "percentile-calculator": [
+   "Perzentil-Rechner",
+   "Ermittle ein beliebiges Perzentil einer Zahlenliste oder den Perzentilrang eines Werts."
+  ],
+  "camel-case": [
+   "camelCase",
+   "Wandle Namen und Phrasen in camelCase um, eine pro Zeile."
+  ],
+  "pascal-case": [
+   "PascalCase",
+   "Wandle Namen und Phrasen in PascalCase für Klassen und Typen um."
+  ],
+  "snake-case": [
+   "snake_case",
+   "Wandle Namen und Phrasen in snake_case um."
+  ],
+  "constant-case": [
+   "CONSTANT_CASE",
+   "Wandle Namen in CONSTANT_CASE für Konstanten und Umgebungsvariablen um."
+  ],
+  "kebab-case": [
+   "kebab-case",
+   "Wandle Namen und Phrasen in kebab-case für URLs und CSS um."
+  ],
+  "dot-case": [
+   "dot.case",
+   "Wandle Namen in dot.case für Konfigurationsschlüssel um."
+  ],
+  "path-case": [
+   "path/case",
+   "Wandle Namen in path/case für Datei- und Routenpfade um."
+  ],
+  "title-case": [
+   "Title Case",
+   "Schreibe englische Überschriften korrekt groß und behalte kleine Wörter und Akronyme richtig bei."
+  ],
+  "sentence-case": [
+   "Satzschreibung",
+   "Korrigiere in Großbuchstaben geschriebenen Text: klein, mit Großbuchstaben am Satzanfang."
+  ],
+  "uppercase": [
+   "GROSSBUCHSTABEN",
+   "Wandle Text komplett in Großbuchstaben um."
+  ],
+  "lowercase": [
+   "kleinbuchstaben",
+   "Wandle Text komplett in Kleinbuchstaben um."
+  ],
+  "slug-generator": [
+   "Slug-Generator",
+   "Mach aus Titeln saubere URL-Slugs, ohne Akzente und Sonderzeichen."
+  ],
+  "ascii-converter": [
+   "Text ⇄ ASCII-Codes",
+   "Wandle Text in Zeichencodes (dezimal oder hexadezimal) um und zurück."
+  ],
+  "binary-converter": [
+   "Text ⇄ Binär",
+   "Wandle Text in binäre Bytes um und zurück, mit voller Unicode-Unterstützung."
+  ],
+  "octal-converter": [
+   "Text ⇄ Oktal",
+   "Wandle Text in oktale Bytes um und zurück."
+  ],
+  "hex-encoder": [
+   "Hex-Encoder",
+   "Wandle Text in hexadezimale Bytes um, mit Trennzeichen deiner Wahl."
+  ],
+  "hex-decoder": [
+   "Hex-Decoder",
+   "Wandle hexadezimale Bytes zurück in lesbaren Text."
+  ],
+  "base32-encoder": [
+   "Base32 kodieren / dekodieren",
+   "Kodiere Text als Base32 (RFC 4648) oder dekodiere ihn zurück."
+  ],
+  "code-point-converter": [
+   "Text ⇄ Unicode-Codepoints",
+   "Zeige den U+-Codepoint jedes Zeichens an oder wandle Codepoints in Text um."
+  ],
+  "unicode-converter": [
+   "Unicode-Escape-Konverter",
+   "Maskiere Unicode für JavaScript, JSON, Python, CSS oder HTML und hebe die Maskierung wieder auf."
+  ],
+  "html-entities": [
+   "HTML-Encoder",
+   "Maskiere Text für die sichere Verwendung in HTML, mit benannten oder numerischen Entities."
+  ],
+  "html-decode": [
+   "HTML-Decoder",
+   "Wandle HTML-Entities wie &amp; und &eacute; zurück in Zeichen."
+  ],
+  "rot13": [
+   "ROT13",
+   "Kodiere oder dekodiere Text mit ROT13 und ROT47."
+  ],
+  "morse-code": [
+   "Morsecode-Übersetzer",
+   "Übersetze Text in Morsecode und zurück – die Richtung wird automatisch erkannt."
+  ],
+  "regex-escape": [
+   "Regex maskieren",
+   "Maskiere Sonderzeichen, damit Text in einem regulären Ausdruck wörtlich gefunden wird."
+  ],
+  "json-escape": [
+   "JSON maskieren",
+   "Maskiere Text für die Verwendung in einem JSON-String."
+  ],
+  "json-unescape": [
+   "JSON-Maskierung aufheben",
+   "Wandle einen maskierten JSON-String zurück in Klartext."
+  ],
+  "json-minifier": [
+   "JSON minifizieren",
+   "Entferne alle Leerzeichen aus JSON, um es so klein wie möglich zu machen."
+  ],
+  "json-sort-keys": [
+   "JSON-Schlüssel sortieren",
+   "Sortiere die Schlüssel jedes JSON-Objekts alphabetisch."
+  ],
+  "json-flatten": [
+   "JSON abflachen",
+   "Mach aus verschachteltem JSON einstufige Schlüssel wie user.address.city."
+  ],
+  "json-unflatten": [
+   "JSON verschachteln",
+   "Baue verschachteltes JSON aus Schlüsseln mit Punkten wie user.address.city wieder auf."
+  ],
+  "json-validator": [
+   "JSON-Validator",
+   "Prüfe, ob JSON gültig ist, und sieh genau, wo ein Fehler steckt."
+  ],
+  "json-to-typescript": [
+   "JSON in TypeScript",
+   "Erzeuge TypeScript-Interfaces oder -Typen aus Beispiel-JSON."
+  ],
+  "json-schema": [
+   "JSON-Schema-Generator",
+   "Erzeuge ein JSON-Schema aus Beispiel-JSON, mit Pflichtfeldern und Formaten."
+  ],
+  "yaml-json": [
+   "YAML ⇄ JSON",
+   "Wandle YAML in JSON oder JSON in YAML um."
+  ],
+  "json-to-sql": [
+   "JSON in SQL INSERT",
+   "Mach aus JSON-Datensätzen SQL-INSERT-Anweisungen, optional mit CREATE TABLE."
+  ],
+  "csv-to-sql": [
+   "CSV in SQL INSERT",
+   "Mach aus einer CSV-Datei SQL-INSERT-Anweisungen, mit automatisch erkannten Spaltentypen."
+  ],
+  "sql-in-clause": [
+   "SQL-IN-Klausel-Generator",
+   "Mach aus einer Werteliste eine SQL-Klausel IN (...)."
+  ],
+  "css-formatter": [
+   "CSS-Formatierer",
+   "Formatiere minifiziertes oder unordentliches CSS zu sauberen, lesbaren Regeln."
+  ],
+  "css-minifier": [
+   "CSS minifizieren",
+   "Verkleinere CSS sicher, indem Kommentare und Leerzeichen entfernt werden."
+  ],
+  "html-formatter": [
+   "HTML-Formatierer",
+   "Rücke HTML ein und räume es auf, damit die Struktur gut lesbar ist."
+  ],
+  "html-minifier": [
+   "HTML minifizieren",
+   "Verkleinere HTML, indem Kommentare und überflüssige Leerzeichen entfernt werden."
+  ],
+  "xml-formatter": [
+   "XML-Formatierer",
+   "Rücke XML lesbar ein, nachdem geprüft wurde, ob es wohlgeformt ist."
+  ],
+  "xml-validator": [
+   "XML-Validator",
+   "Prüfe, ob XML wohlgeformt ist, und finde die Zeile jedes Fehlers."
+  ],
+  "yaml-formatter": [
+   "YAML-Formatierer",
+   "Rücke YAML neu ein und räume es auf, ohne deine Kommentare zu verlieren."
+  ],
+  "sql-formatter": [
+   "SQL-Formatierer",
+   "Formatiere SQL-Abfragen für PostgreSQL, MySQL, SQL Server und mehr."
+  ],
+  "sql-minifier": [
+   "SQL minifizieren",
+   "Komprimiere SQL auf so wenige Zeilen wie möglich, ohne Strings anzutasten."
+  ],
+  "uuid-generator": [
+   "UUID-Generator",
+   "Erzeuge UUIDs (v4 zufällig oder v7 zeitlich sortiert) in großen Mengen."
+  ],
+  "nanoid-generator": [
+   "Nano-ID-Generator",
+   "Erzeuge kurze, URL-sichere eindeutige IDs mit eigener Länge und eigenem Alphabet."
+  ],
+  "random-string": [
+   "Zufallsstring-Generator",
+   "Erzeuge zufällige Zeichenketten mit Zeichen und Länge deiner Wahl."
+  ],
+  "secret-generator": [
+   "Secret-Key-Generator",
+   "Erzeuge starke geheime Schlüssel für JWTs, Sessions und API-Tokens."
+  ],
+  "rsa-key-generator": [
+   "RSA-Schlüsselgenerator",
+   "Erzeuge RSA-Schlüsselpaare (2048–4096 Bit) als PEM oder JWK."
+  ],
+  "ssh-key-generator": [
+   "SSH-Schlüsselgenerator",
+   "Erzeuge Ed25519- oder RSA-SSH-Schlüssel im OpenSSH-Format."
+  ],
+  "key-pair-generator": [
+   "Schlüsselpaar-Generator",
+   "Erzeuge ECDSA-, Ed25519- oder RSA-Schlüsselpaare als PEM oder JWK."
+  ],
+  "jwt-generator": [
+   "JWT erstellen / signieren",
+   "Erstelle und signiere JWTs mit HS256, RS256 oder ES256 und prüfe Signaturen."
+  ],
+  "totp-generator": [
+   "2FA-Code-Generator (TOTP)",
+   "Zeige live 2FA-Codes aus einem Secret an und erstelle Test-Secrets und Einrichtungslinks."
+  ],
+  "file-hash": [
+   "Datei-Hash / Prüfsumme",
+   "Berechne MD5-, SHA-1-, SHA-256- und SHA-512-Prüfsummen von Dateien und vergleiche sie."
+  ],
+  "hash-generator": [
+   "Hash-Generator",
+   "Hashe Text mit MD5, SHA-1, SHA-256, SHA-512, CRC32 oder HMAC."
+  ],
+  "jwt-decoder": [
+   "JWT-Decoder",
+   "Dekodiere ein JWT und lies Header, Claims und Ablaufzeit."
+  ],
+  "regex-tester": [
+   "Regex-Tester",
+   "Teste reguläre Ausdrücke mit Live-Hervorhebung, Gruppen und Ersetzen."
+  ],
+  "regex-library": [
+   "Regex-Muster",
+   "Fertige, getestete reguläre Ausdrücke für E-Mails, URLs, Datumsangaben, IPs und mehr."
+  ],
+  "regex-match-extractor": [
+   "Regex-Treffer extrahieren",
+   "Zieh alle Treffer eines regulären Ausdrucks aus einem Text."
+  ],
+  "regex-splitter": [
+   "Regex-Splitter",
+   "Teile Text in Zeilen auf, mit einem regulären Ausdruck als Trennzeichen."
+  ],
+  "url-parser": [
+   "URL-Parser",
+   "Zerlege eine URL in Protokoll, Host, Pfad, Query-Parameter und Fragment."
+  ],
+  "query-string-parser": [
+   "Query-String-Parser",
+   "Wandle einen URL-Query-String in lesbares JSON um."
+  ],
+  "query-string-builder": [
+   "Query-String-Builder",
+   "Baue eine URL mit korrekt kodierten Query-Parametern."
+  ],
+  "url-cleaner": [
+   "URL bereinigen",
+   "Entferne Tracking-Parameter wie utm_, fbclid und gclid aus Links."
+  ],
+  "utm-cleaner": [
+   "UTM-Parameter entfernen",
+   "Entferne nur die utm_-Parameter aus Links."
+  ],
+  "utm-builder": [
+   "UTM-Link-Builder",
+   "Erstelle Kampagnen-Tracking-Links mit utm_source, utm_medium und utm_campaign."
+  ],
+  "github-url-parser": [
+   "GitHub-URL-Parser",
+   "Lies Owner, Repo, Branch und Pfad aus jeder GitHub-URL aus, plus Clone- und Raw-Links."
+  ],
+  "ip-converter": [
+   "IP-Adressen-Konverter",
+   "Wandle IPv4-Adressen in Ganzzahl-, Hex-, Binär- und IPv6-Darstellung um."
+  ],
+  "subnet-calculator": [
+   "Subnetz-/CIDR-Rechner",
+   "Ermittle Netzwerk, Maske, Broadcast und Hostbereich eines Subnetzes."
+  ],
+  "cidr-splitter": [
+   "Subnetz aufteilen",
+   "Teile ein Netzwerk in kleinere, gleich große Subnetze auf."
+  ],
+  "ip-range-to-cidr": [
+   "IP-Bereich in CIDR",
+   "Mach aus einem IP-Bereich (Start–Ende) die kleinstmögliche Liste von CIDR-Blöcken."
+  ],
+  "ipv6-calculator": [
+   "IPv6-Rechner",
+   "Erweitere, kürze und analysiere IPv6-Adressen und -Präfixe."
+  ],
+  "timestamp-converter": [
+   "Zeitstempel-Konverter",
+   "Rechne zwischen Unix-Zeitstempeln, ISO 8601 und Datumsangaben in jeder Zeitzone um."
+  ],
+  "unix-timestamp": [
+   "Unix-Zeitstempel",
+   "Sieh den aktuellen Unix-Zeitstempel live und wandle jeden Zeitstempel in ein Datum um."
+  ],
+  "cron-helper": [
+   "Cron-Ausdruck erklären",
+   "Lass dir einen cron-Ausdruck in einfachem Englisch erklären und sieh die nächsten Ausführungszeiten."
+  ],
+  "semver-parser": [
+   "SemVer-Parser",
+   "Zerlege Versionsnummern in Major, Minor, Patch, Pre-Release und Build."
+  ],
+  "semver-calculator": [
+   "SemVer-Rechner",
+   "Sortiere Versionen, prüfe sie gegen Bereiche wie ^1.2 und sieh die nächsten Versionen."
+  ],
+  "curl-generator": [
+   "cURL-Generator",
+   "Erstelle einen cURL-Befehl per Formular: Methode, URL, Header, Authentifizierung und Body."
+  ],
+  "fetch-generator": [
+   "fetch()-Code-Generator",
+   "Erstelle JavaScript-fetch()-Code für eine HTTP-Anfrage."
+  ],
+  "axios-generator": [
+   "Axios-Code-Generator",
+   "Erstelle Axios-Code für eine HTTP-Anfrage."
+  ],
+  "httpie-generator": [
+   "HTTPie-Befehlsgenerator",
+   "Erstelle einen HTTPie-Befehl für eine HTTP-Anfrage."
+  ],
+  "curl-converter": [
+   "cURL-Konverter",
+   "Wandle einen cURL-Befehl in fetch-, Axios-, Python-requests- oder HTTPie-Code um."
+  ],
+  "http-client": [
+   "HTTP-Client",
+   "Sende HTTP-Anfragen aus deinem Browser und untersuche die Antwort."
+  ],
+  "html-playground": [
+   "HTML-/CSS-/JS-Playground",
+   "Schreibe HTML, CSS und JavaScript mit Live-Vorschau in einer Sandbox und Konsole."
+  ],
+  "javascript-playground": [
+   "JavaScript-Playground",
+   "Führe JavaScript in einer sicheren Sandbox aus und sieh die Konsolenausgabe."
+  ],
+  "json-viewer": [
+   "JSON-Viewer",
+   "Erkunde JSON als aufklappbaren Baum, mit Suche und kopierbaren Pfaden."
+  ],
+  "json-studio": [
+   "JSON-Studio",
+   "JSON bearbeiten, formatieren, minifizieren, sortieren, erkunden und abfragen – alles an einem Ort."
+  ],
+  "json-diff": [
+   "JSON vergleichen",
+   "Vergleiche zwei JSON-Dokumente und liste alle hinzugefügten, entfernten und geänderten Werte auf."
+  ],
+  "json-path": [
+   "JSONPath-Tester",
+   "Teste JSONPath-Ausdrücke inklusive Filtern an deinem JSON."
+  ],
+  "diff-checker": [
+   "Unterschiede finden",
+   "Vergleiche zwei Texte nebeneinander und sieh geänderte Zeilen und Wörter."
+  ],
+  "mock-data-generator": [
+   "Testdaten-Generator",
+   "Erzeuge realistische Fake-Datensätze als JSON, CSV oder SQL."
+  ],
+  "mock-json": [
+   "JSON-Testdaten-Generator",
+   "Erzeuge Fake-JSON-Daten mit den Feldern deiner Wahl."
+  ],
+  "mock-csv": [
+   "CSV-Testdaten-Generator",
+   "Erzeuge Fake-CSV-Dateien mit den Spalten deiner Wahl."
+  ],
+  "sql-insert-generator": [
+   "SQL-INSERT-Generator",
+   "Mach aus Zeilen aus einer Tabelle, CSV oder JSON SQL-INSERT-Anweisungen."
+  ],
+  "hex-viewer": [
+   "Hex-Viewer",
+   "Sieh die Bytes jeder Datei als Hex und ASCII und erkenne ihren tatsächlichen Typ."
+  ],
+  "keyboard-tester": [
+   "Tastatur-Inspektor",
+   "Sieh key, code und keyCode jeder gedrückten Taste und teste deine Tastatur."
+  ],
+  "browser-info": [
+   "Browser-Infos",
+   "Sieh deinen Browser, Bildschirm, deine Einstellungen, Hardware und unterstützte Funktionen."
+  ],
+  "user-agent": [
+   "User-Agent-Inspektor",
+   "Lies Browser, System und Gerät aus jedem User-Agent-String aus."
+  ],
+  "chmod-calculator": [
+   "chmod-Rechner",
+   "Rechne Unix-Berechtigungen zwischen Checkboxen, Oktal (755) und rwx-Notation um."
+  ],
+  "number-base-converter": [
+   "Zahlensystem-Umrechner",
+   "Rechne Zahlen zwischen Dezimal, Hex, Oktal, Binär und Basis 36 um."
+  ],
+  "unicode-inspector": [
+   "Unicode-Zeichen-Inspektor",
+   "Sieh Codepoint, Kategorie und UTF-8-Bytes jedes Zeichens."
+  ],
+  "whitespace-visualizer": [
+   "Leerzeichen sichtbar machen",
+   "Mach Leerzeichen, Tabs, Zeilenenden und unsichtbare Zeichen in Text sichtbar."
+  ],
+  "git-branch-name": [
+   "Git-Branch-Namen-Generator",
+   "Mach aus einem Aufgabentitel einen sauberen Git-Branch-Namen."
+  ],
+  "conventional-commit": [
+   "Conventional-Commit-Builder",
+   "Schreibe Commit-Messages im Conventional-Commits-Format."
+  ],
+  "gitignore-generator": [
+   "Gitignore-Generator",
+   "Erstelle eine .gitignore aus Vorlagen für Sprachen, Frameworks und Editoren."
+  ],
+  "git-commands": [
+   "Git-Befehlsreferenz",
+   "Durchsuche alltägliche Git-Befehle mit verständlichen Erklärungen."
+  ],
+  "http-status": [
+   "HTTP-Statuscodes",
+   "Schlag nach, was jeder HTTP-Statuscode bedeutet."
+  ],
+  "http-headers-reference": [
+   "HTTP-Header-Referenz",
+   "Schlag gängige HTTP-Header mit Beispielen nach, inklusive CORS- und Sicherheits-Headern."
+  ],
+  "mime-lookup": [
+   "MIME-Type-Suche",
+   "Finde den MIME-Type zu einer Dateiendung oder die Endung zu einem Typ."
+  ],
+  "ascii-table": [
+   "ASCII-Tabelle",
+   "Alle 128 ASCII-Codes in Dezimal, Hex, Oktal und Binär."
+  ],
+  "base64": [
+   "Base64-Encoder",
+   "Wandle Unicode-Text in einen Base64-String um."
+  ],
+  "base64-decode": [
+   "Base64-Decoder",
+   "Dekodiere Base64 in lesbaren UTF-8-Text."
+  ],
+  "url-encoder": [
+   "URL-Encoder",
+   "Kodiere Text per Prozent-Kodierung für die Verwendung in einer URL."
+  ],
+  "url-decoder": [
+   "URL-Decoder",
+   "Wandle prozentkodierten Text zurück in lesbare Zeichen."
+  ],
+  "color-tools": [
+   "Farbwähler",
+   "Wähle eine Farbe und rechne sie zwischen HEX, RGB, HSL, HSV, HWB, CMYK, Lab und OKLCH um – mit Auf- und Abtönungen."
+  ],
+  "palette-generator": [
+   "Farbpaletten-Generator",
+   "Erstelle eine Farbpalette aus Farbharmonien oder einer 50–950-Skala, fixiere Lieblingsfarben und exportiere CSS oder Tailwind."
+  ],
+  "contrast-checker": [
+   "Kontrast prüfen",
+   "Prüfe Text- und Hintergrundfarben nach WCAG AA und AAA und erhalte die nächstgelegenen Farben, die bestehen."
+  ],
+  "gradient-generator": [
+   "Farbverlauf-Generator",
+   "Gestalte lineare, radiale und konische CSS-Verläufe mit beliebig vielen Farbstopps und speichere sie als Bilder."
+  ],
+  "css-shadow": [
+   "Schatten-Generator",
+   "Kombiniere Box-Shadows mit Versatz, Unschärfe, Ausdehnung und Farbe, ausgehend von Vorlagen, und kopiere das CSS."
+  ],
+  "border-radius": [
+   "Border Radius",
+   "Runde jede Ecke einzeln ab oder nutze acht Werte für organische Formen und kopiere das border-radius-CSS."
+  ],
+  "css-blob-generator": [
+   "CSS-Blob-Generator",
+   "Erstelle organische Blob-Formen mit reinem CSS-border-radius und animiere auf Wunsch zwischen den Formen."
+  ],
+  "css-button-generator": [
+   "CSS-Button-Generator",
+   "Gestalte einen Button mit Farben, Innenabstand, Ecken, Rahmen und Hover-Effekten und kopiere HTML und CSS."
+  ],
+  "css-noise-generator": [
+   "CSS-Rauschen-Generator",
+   "Füge einem Farb- oder Verlaufshintergrund Filmkorn hinzu – mit einem winzigen SVG-Filter, ganz ohne Bilddatei."
+  ],
+  "glassmorphism-generator": [
+   "Glassmorphism-Generator",
+   "Erstelle Milchglas-Karten mit Hintergrundunschärfe, Tönung und Rahmen, mit Vorschau vor einem bunten Hintergrund."
+  ],
+  "neumorphism-generator": [
+   "Neumorphism-Generator",
+   "Erstelle weiche, plastische UI-Formen mit hellen und dunklen Schattenpaaren: flach, konkav, konvex oder gedrückt."
+  ],
+  "neo-brutalism-generator": [
+   "Neo-Brutalism-Generator",
+   "Kräftige Rahmen, harte versetzte Schatten und flächige Farben für Karten und Buttons, mit fühlbarem Druckeffekt."
+  ],
+  "text-shadow-generator": [
+   "Textschatten-Generator",
+   "Kombiniere Textschatten für Neon-, 3D-, Kontur- und Retro-Effekte und kopiere das CSS."
+  ],
+  "type-scale": [
+   "Typografische Skala",
+   "Erzeuge eine modulare Schriftgrößen-Skala aus Basisgröße und Verhältnis, fest oder fließend, mit Live-Vorschau und CSS-Tokens."
+  ],
+  "clamp-generator": [
+   "CSS-clamp()-Generator",
+   "Erstelle einen fließenden CSS-clamp()-Wert, der zwischen zwei Bildschirmbreiten von einem Minimum zu einem Maximum wächst."
+  ],
+  "responsive-font-calculator": [
+   "Responsive Schriftgrößen",
+   "Berechne fließende Schriftgrößen vom Smartphone bis zum Desktop, sieh die Größe bei gängigen Bildschirmbreiten und kopiere das CSS."
+  ],
+  "spacing-calculator": [
+   "Abstands-Rechner",
+   "Erstelle eine einheitliche Abstandsskala (linear, T-Shirt-Größen, Fibonacci oder modular) und exportiere sie als CSS-Tokens."
+  ],
+  "px-to-rem": [
+   "px ⇄ rem / em umrechnen",
+   "Rechne Pixel in rem und em um und zurück, für jede Root-Schriftgröße, mit einer Tabelle gängiger Größen."
+  ],
+  "viewport-calculator": [
+   "Viewport-Einheiten-Rechner",
+   "Rechne für jede Bildschirmgröße zwischen vw, vh, vmin, vmax und Pixeln um."
+  ],
+  "grid-calculator": [
+   "8px-Raster-Rechner",
+   "Runde jede Größe auf das nächste Vielfache deiner Rastereinheit und sieh die Rasterstufen drumherum."
+  ],
+  "golden-ratio": [
+   "Goldener Schnitt",
+   "Teile eine Länge im Goldenen Schnitt oder ermittle den größeren und kleineren Teil, mit passender Größenskala."
+  ],
+  "aspect-ratio": [
+   "Seitenverhältnis-Rechner",
+   "Ermittle die fehlende Breite oder Höhe für ein Seitenverhältnis, kürze Verhältnisse und erhalte gängige Größen und CSS."
+  ],
+  "dpi-calculator": [
+   "DPI & Druckgröße",
+   "Sieh, wie groß ein Bild bei einer bestimmten DPI gedruckt wird, wie viele Pixel du für ein Druckformat brauchst oder die PPI eines Bildschirms."
+  ],
+  "svg-tools": [
+   "SVG-Viewer",
+   "Öffne oder füge ein SVG ein, sieh es auf beliebigem Hintergrund, zoome hinein und speichere es als PNG, Data-URI oder JSX."
+  ],
+  "svg-inspector": [
+   "SVG-Inspektor",
+   "Sieh Größe, viewBox, Elemente, Farben, Schriften und IDs eines SVGs, mit Warnungen zu Skripten und fehlenden Titeln."
+  ],
+  "svg-optimizer": [
+   "SVG-Optimierer",
+   "Verkleinere SVG-Dateien mit SVGO: Metadaten entfernen, Zahlen runden, Pfade zusammenführen – dann vorher und nachher vergleichen."
+  ],
+  "font-inspector": [
+   "Schriftvorschau",
+   "Öffne TTF-, OTF-, WOFF- oder WOFF2-Schriften, sieh dir jede Glyphe an und lies Namen, Achsen und Features."
+  ],
+  "font-pairing": [
+   "Schriftkombinationen",
+   "Teste Kombinationen aus Überschrift- und Fließtextschrift an einem Beispielartikel, auch mit eigenen Schriftdateien, und kopiere das CSS."
+  ],
+  "code-to-image": [
+   "Code als Bild",
+   "Mach aus Code ein Bild mit Syntax-Hervorhebung, Fensterrahmen und Hintergrund – bereit zum Teilen."
+  ],
+  "css-playground": [
+   "CSS-Playground",
+   "Schreibe CSS für dein eigenes HTML, mit Live-Vorschau in Smartphone-, Tablet- und Desktop-Breite."
+  ],
+  "invoice-generator": [
+   "Rechnungsgenerator",
+   "Erstelle eine professionelle Rechnung mit Logo, Positionen, Steuer und Rabatten und speichere sie als PDF."
+  ],
+  "proforma-invoice": [
+   "Proformarechnung",
+   "Sende vor der Lieferung eine vorläufige Rechnung mit Käufer, Verkäufer, Lieferadresse und Lieferbedingungen."
+  ],
+  "quote-generator": [
+   "Angebot / Kostenvoranschlag",
+   "Erstelle ein Angebot oder einen Kostenvoranschlag mit Gültigkeitsdatum, Positionen und Unterschriftszeile und speichere es als PDF."
+  ],
+  "receipt-generator": [
+   "Quittung erstellen",
+   "Erstelle eine Zahlungsquittung mit Zahlungsart, Positionen und „Bezahlt“-Stempel, bereit zum Drucken oder Speichern."
+  ],
+  "bill-generator": [
+   "Einfache Rechnung",
+   "Schreibe schnell eine Rechnung für Laden, Café oder Dienstleistung, mit Artikeln, Mengen und Gesamtsumme."
+  ],
+  "credit-note": [
+   "Gutschrift",
+   "Stelle eine Gutschrift zu einer früheren Rechnung aus, für Erstattungen, Rücksendungen oder Korrekturen."
+  ],
+  "purchase-order": [
+   "Bestellung erstellen",
+   "Erstelle eine Bestellung für einen Lieferanten mit Artikelnummern, Mengen, Preisen, Liefertermin und Lieferadresse."
+  ],
+  "packing-slip": [
+   "Lieferschein",
+   "Drucke einen Lieferschein mit dem Paketinhalt, bestellten und gelieferten Mengen sowie Sendungsdaten."
+  ],
+  "expense-report": [
+   "Spesenabrechnung",
+   "Liste Geschäftsausgaben nach Datum und Kategorie auf, ziehe Vorschüsse ab und erhalte den Erstattungsbetrag als PDF."
+  ],
+  "invoice-hours": [
+   "Stundenzettel zu Rechnung",
+   "Mach aus geleisteten Stunden eine Rechnung: Zeit als 1:30 oder 9:00–10:30 eingeben, auf Abrechnungstakte runden und nach Stundensatz abrechnen."
+  ],
+  "break-even-calculator": [
+   "Break-even-Rechner",
+   "Ermittle, wie viele Einheiten du verkaufen musst, um deine Fixkosten zu decken, und den Gewinn bei anderen Absatzmengen."
+  ],
+  "commission-calculator": [
+   "Provisionsrechner",
+   "Berechne Verkaufsprovisionen mit festem Satz oder Staffeln, plus Gesamtverdienst mit Grundgehalt."
+  ],
+  "conversion-rate": [
+   "Conversion-Rate-Rechner",
+   "Berechne die Conversion-Rate, den Umsatz pro Besucher und die Conversions bei einer Zielrate."
+  ],
+  "cpc-calculator": [
+   "CPC-Rechner",
+   "Ermittle die Kosten pro Klick einer Werbekampagne oder wie viele Klicks ein Budget bringt."
+  ],
+  "cpm-calculator": [
+   "CPM-Rechner",
+   "Berechne CPM, Kampagnenkosten oder Impressionen aus den jeweils anderen beiden Werten."
+  ],
+  "ctr-calculator": [
+   "CTR-Rechner",
+   "Berechne die Klickrate aus Klicks und Impressionen und die Klicks, die für eine Ziel-CTR nötig sind."
+  ],
+  "markup-calculator": [
+   "Aufschlagsrechner",
+   "Ermittle den Verkaufspreis aus Kosten und Aufschlag oder Aufschlag und Marge aus einem Preis."
+  ],
+  "profit-margin": [
+   "Gewinnmargen-Rechner",
+   "Berechne Brutto- und Nettomarge, Gewinn und Aufschlag oder den Preis für eine Zielmarge."
+  ],
+  "revenue-calculator": [
+   "Umsatzrechner",
+   "Berechne den Umsatz aus Preis und Stückzahl, pro Tag bis pro Jahr, optional mit monatlicher Wachstumsprognose."
+  ],
+  "roas-calculator": [
+   "ROAS-Rechner",
+   "Miss den Return on Ad Spend, den Break-even-ROAS für deine Marge und den Gewinn nach Werbekosten."
+  ],
+  "social-character-counter": [
+   "Social-Media-Zeichenzähler",
+   "Zähle Zeichen für X, Threads, Bluesky, Instagram, LinkedIn, YouTube, SMS und mehr – nach den Regeln der jeweiligen Plattform."
+  ],
+  "thread-splitter": [
+   "Thread-Splitter",
+   "Teile langen Text in einen nummerierten Thread für X, Threads, Bluesky oder Mastodon auf, getrennt an Satzenden."
+  ],
+  "caption-formatter": [
+   "Caption-Formatierer",
+   "Behalte Leerzeilen in Instagram-Captions und verschiebe Hashtags ans Ende oder in einen ersten Kommentar."
+  ],
+  "line-break-formatter": [
+   "Zeilenumbruch-Formatierer",
+   "Behalte Leerzeilen in Posts, füge umgebrochene Zeilen aus PDFs zu Absätzen zusammen oder entferne unsichtbare Abstände."
+  ],
+  "hashtag-formatter": [
+   "Hashtag-Formatierer",
+   "Mach aus Wörtern und Phrasen saubere Hashtags in CamelCase oder Kleinbuchstaben, ohne Duplikate."
+  ],
+  "social-image-maker": [
+   "Social-Media-Bild erstellen",
+   "Gestalte ein Post-Bild für jede Plattform mit Foto, Hintergrund, Überschrift und Hilfslinien für den sicheren Bereich."
+  ],
+  "profile-picture-maker": [
+   "Profilbild erstellen",
+   "Erstelle ein rundes oder quadratisches Profilbild aus einem Foto oder Initialen, mit farbigem Hintergrund."
+  ],
+  "instagram-post-image": [
+   "Instagram-Post (1080×1080)",
+   "Erstelle ein quadratisches Instagram-Post-Bild mit deinem Foto, deinen Farben und Text."
+  ],
+  "instagram-story-image": [
+   "Instagram-Story (1080×1920)",
+   "Erstelle ein vertikales Story- oder Reel-Cover, mit Hilfslinien für die Bereiche, die Instagram überdeckt."
+  ],
+  "linkedin-banner-image": [
+   "LinkedIn-Banner (1584×396)",
+   "Erstelle ein LinkedIn-Profilbanner, mit Hilfslinie dafür, wo dein Profilbild überlappt."
+  ],
+  "linkedin-post-image": [
+   "LinkedIn-Post (1200×627)",
+   "Erstelle ein LinkedIn-Post- oder Link-Bild mit Überschrift und deinem Foto."
+  ],
+  "x-header-image": [
+   "X-/Twitter-Header (1500×500)",
+   "Erstelle ein X-Headerbild mit Hilfslinien für Profilbild und Zuschnitt auf dem Smartphone."
+  ],
+  "x-post-image": [
+   "X-/Twitter-Post-Bild (1600×900)",
+   "Erstelle ein 16:9-Bild für X-Posts, das in der Timeline nicht beschnitten wird."
+  ],
+  "youtube-banner-image": [
+   "YouTube-Banner (2560×1440)",
+   "Erstelle ein YouTube-Kanalbanner mit dem sicheren Bereich, der auf Smartphones, Desktops und TVs sichtbar ist."
+  ],
+  "youtube-thumbnail-image": [
+   "YouTube-Thumbnail (1280×720)",
+   "Gestalte ein auffälliges YouTube-Thumbnail mit Foto, großem Text und kontrastreichen Farben."
+  ],
+  "og-image-maker": [
+   "Open-Graph-Bild (1200×630)",
+   "Erstelle das Vorschaubild, das erscheint, wenn deine Seite in sozialen Apps und Chats geteilt wird."
+  ],
+  "social-image-resizer": [
+   "Social-Media-Bildgrößen",
+   "Schneide ein Foto für alle Plattformen auf einmal um einen Fokuspunkt zu und lade alle als ZIP herunter."
+  ],
+  "file-inspector": [
+   "Datei-Inspektor",
+   "Sieh anhand des Inhalts, was eine Datei wirklich ist, ob ihr Name passt, ihre Hashes, Entropie und ersten Bytes."
+  ],
+  "file-type-detector": [
+   "Dateityp erkennen",
+   "Prüfe den echten Typ vieler Dateien auf einmal und markiere unpassende Namen, z. B. ein in .pdf umbenanntes Programm."
+  ],
+  "file-size-analyzer": [
+   "Dateigrößen analysieren",
+   "Sieh, welche Dateitypen und Dateien in einem Ordner am meisten Platz belegen, mit Diagramm und Liste der größten."
+  ],
+  "folder-inspector": [
+   "Ordnerübersicht",
+   "Durchsuche einen Ordner als Baum mit Größen und Dateianzahl und finde versteckte Dateien, leere Dateien und für Windows zu lange Pfade."
+  ],
+  "duplicate-files": [
+   "Doppelte Dateien finden",
+   "Finde Dateien mit identischem Inhalt, auch bei unterschiedlichen Namen, und sieh, wie viel Platz Duplikate verschwenden."
+  ],
+  "file-compare": [
+   "Dateien vergleichen",
+   "Prüfe, ob zwei Dateien Byte für Byte identisch sind, finde den ersten Unterschied oder sieh geänderte Zeilen in Textdateien."
+  ],
+  "batch-rename": [
+   "Dateien stapelweise umbenennen",
+   "Benenne viele Dateien mit Muster, Nummerierung, Datum und Suchen & Ersetzen um, prüfe jeden Namen in der Vorschau und lade sie als ZIP herunter."
+  ],
+  "encrypt-file": [
+   "Datei verschlüsseln",
+   "Sichere jede Datei mit einem Passwort und AES-256-GCM. Nur dein Passwort kann sie öffnen."
+  ],
+  "decrypt-file": [
+   "Datei entschlüsseln",
+   "Öffne eine mit „Datei verschlüsseln“ gesicherte Datei und prüfe, dass sie nicht verändert wurde."
+  ],
+  "zip-browser": [
+   "Archiv-Browser",
+   "Sieh in ZIP-, TAR- und GZ-Archive sowie ZIP-basierte Dateien wie DOCX und EPUB hinein, mit Vorschau und ohne alles zu entpacken."
+  ],
+  "zip-tool": [
+   "ZIP entpacken",
+   "Entpacke alle oder einzelne Dateien aus einem ZIP-, TAR- oder GZ-Archiv, direkt in einen Ordner, sofern dein Browser das erlaubt."
+  ],
+  "zip-create": [
+   "ZIP erstellen",
+   "Packe Dateien und Ordner in ein ZIP, mit erhaltener Ordnerstruktur und wählbarer Komprimierung."
+  ],
+  "exif-viewer": [
+   "EXIF-Viewer",
+   "Sieh, was ein Foto verrät: Standort, Kamera, Seriennummer, Datumsangaben und alle EXIF-, XMP- und IPTC-Felder."
+  ],
+  "exif-remover": [
+   "EXIF entfernen",
+   "Entferne Standort-, Kamera- und Datumsangaben aus Fotos, ohne sie neu zu komprimieren."
+  ],
+  "jwt-inspect": [
+   "Token-Inspektor",
+   "Dekodiere JWTs, prüfe Ablaufzeit und Signatur und erkenne geleakte API-Keys von GitHub, Stripe, AWS und mehr."
+  ],
+  "password-generator": [
+   "Passwort-Generator",
+   "Erstelle starke Zufallspasswörter mit Zeichen deiner Wahl, inklusive Stärke und geschätzter Knackzeit."
+  ],
+  "passphrase-generator": [
+   "Passphrasen-Generator",
+   "Erstelle einprägsame Passphrasen aus Zufallswörtern (EFF-Wortliste), stark genug für ein Master-Passwort."
+  ],
+  "pin-generator": [
+   "PIN-Generator",
+   "Erstelle zufällige PINs, die leicht zu erratende Kombinationen wie 1234, 1111 und Geburtsjahre vermeiden."
+  ],
+  "random-hex": [
+   "Zufalls-Hex-Generator",
+   "Erzeuge zufällige Hex-Strings für IDs, Nonces und Schlüssel aus der sicheren Zufallsquelle des Browsers."
+  ],
+  "random-base64": [
+   "Zufalls-Base64-/Schlüsselgenerator",
+   "Erzeuge zufällige geheime Schlüssel in Base64, Base64url oder Hex für HMAC, JWT, Sessions und API-Tokens."
+  ],
+  "audio-converter": [
+   "Audio-Konverter",
+   "Wandle MP3, M4A, FLAC, OGG, WAV oder den Ton eines Videos in WAV, MP3, M4A oder OGG um."
+  ],
+  "audio-trimmer": [
+   "Audio schneiden",
+   "Schneide einen Ausschnitt aus einem Song oder einer Aufnahme, indem du über die Wellenform ziehst, oder entferne einen Abschnitt."
+  ],
+  "audio-fade": [
+   "Audio ein-/ausblenden",
+   "Füge am Anfang und Ende eines Tracks sanfte Ein- und Ausblendungen hinzu."
+  ],
+  "audio-volume": [
+   "Lautstärke ändern",
+   "Mach Audio in Dezibel lauter oder leiser, mit begrenzten Spitzen statt Übersteuerung."
+  ],
+  "normalize-audio": [
+   "Audio normalisieren",
+   "Gleiche die Lautheit auf −14 LUFS für Streaming, −16 für Podcasts oder einen Spitzenpegel an."
+  ],
+  "audio-speed": [
+   "Audio-Geschwindigkeit ändern",
+   "Beschleunige oder verlangsame Audio wie ein Tonband, wobei sich die Tonhöhe mit ändert."
+  ],
+  "audio-tempo": [
+   "Tempo ändern (Tonhöhe beibehalten)",
+   "Mach Sprache oder Musik schneller oder langsamer, ohne die Tonhöhe zu verändern."
+  ],
+  "audio-pitch": [
+   "Tonhöhe ändern",
+   "Erhöhe oder senke die Tonhöhe in Halbtonschritten, ohne die Länge zu verändern."
+  ],
+  "remove-silence": [
+   "Stille entfernen",
+   "Schneide lange Pausen automatisch aus Aufnahmen, mit etwas Luft rund um das Gesprochene."
+  ],
+  "reverse-audio": [
+   "Audio rückwärts",
+   "Spiele beliebiges Audio rückwärts ab und speichere es."
+  ],
+  "stereo-to-mono": [
+   "Stereo ↔ Mono",
+   "Mische Stereo zu Mono, mach aus Mono Stereo, nutze eine Seite für beide oder tausche links und rechts."
+  ],
+  "audio-joiner": [
+   "Audio zusammenfügen",
+   "Füge mehrere Audiodateien in beliebiger Reihenfolge zu einer zusammen, optional mit Crossfade."
+  ],
+  "audio-inspector": [
+   "Audio-Inspektor",
+   "Sieh Format, Bitrate, Abtastrate, Lautheit, Spitzenpegel und Übersteuerung einer Audiodatei."
+  ],
+  "audio-waveform": [
+   "Wellenform-Anzeige",
+   "Sieh die Wellenform jeder Audiodatei, zoome hinein und speichere sie als PNG oder SVG."
+  ],
+  "audio-spectrogram": [
+   "Audio-Spektrogramm",
+   "Sieh, welche Frequenzen wann erklingen, auf logarithmischer oder linearer Skala, und speichere es als Bild."
+  ],
+  "video-trim": [
+   "Video schneiden",
+   "Schneide Anfang und Ende eines Videos ab, wenn möglich ohne Neukodierung."
+  ],
+  "video-crop": [
+   "Video zuschneiden",
+   "Schneide ein Video auf einen beliebigen Bereich oder ein Format zu, z. B. 1:1, 9:16 oder 4:5 für Social Media."
+  ],
+  "video-resize": [
+   "Videogröße ändern",
+   "Skaliere ein Video auf 1080p, 720p oder kleiner herunter."
+  ],
+  "video-rotate": [
+   "Video drehen / spiegeln",
+   "Richte ein seitlich aufgenommenes Video auf oder spiegle es."
+  ],
+  "video-speed": [
+   "Video-Geschwindigkeit ändern",
+   "Erstelle eine Zeitraffer- oder Zeitlupenversion eines Videos."
+  ],
+  "video-compress": [
+   "Video komprimieren",
+   "Mach eine Videodatei deutlich kleiner, mit Qualität und Größe deiner Wahl."
+  ],
+  "video-converter": [
+   "Video-Konverter",
+   "Wandle Videos zwischen MP4, WebM, MOV und MKV um."
+  ],
+  "mute-video": [
+   "Ton aus Video entfernen",
+   "Entferne den Ton aus einem Video, ohne das Bild neu zu kodieren."
+  ],
+  "extract-audio": [
+   "Audio aus Video extrahieren",
+   "Speichere die Tonspur eines Videos als M4A, MP3, WAV oder OGG, wenn möglich verlustfrei kopiert."
+  ],
+  "video-inspector": [
+   "Video-Metadaten",
+   "Sieh Codec, Auflösung, Bildrate, Bitrate, Audio und Tags eines Videos."
+  ],
+  "video-frames": [
+   "Video-Frames extrahieren",
+   "Speichere einen beliebigen Frame in voller Größe oder viele gleichmäßig verteilte Frames als Bilder."
+  ],
+  "video-thumbnails": [
+   "Video-Vorschaubilder",
+   "Erstelle einen Kontaktabzug mit Vorschaubildern über das ganze Video, mit Zeitstempeln."
+  ],
+  "video-to-gif": [
+   "Video in GIF",
+   "Mach aus einem kurzen Videoclip ein animiertes GIF, mit wählbarer Bildrate, Größe und Farben."
+  ],
+  "gif-maker-media": [
+   "Bilder in GIF",
+   "Erstelle ein animiertes GIF aus mehreren Bildern, mit Timing- und Wiederholungsoptionen."
+  ],
+  "screen-recorder": [
+   "Bildschirm aufnehmen",
+   "Nimm deinen Bildschirm, ein Fenster oder einen Tab auf, mit Ton und Mikrofon."
+  ],
+  "webcam-recorder": [
+   "Webcam-Recorder",
+   "Nimm Videos mit deiner Webcam samt Ton auf und speichere sie als WebM oder MP4."
+  ],
+  "voice-recorder": [
+   "Sprachrekorder",
+   "Nimm deine Stimme mit Pegelanzeige auf und speichere sie als WebM, MP3 oder WAV."
+  ],
+  "binaural-beats": [
+   "Binaurale Beats",
+   "Erzeuge binaurale Beats für Kopfhörer, mit Voreinstellungen von Delta bis Gamma."
+  ],
+  "dtmf-generator": [
+   "DTMF-Tongenerator",
+   "Spiele Telefontastentöne für beliebige Ziffern ab und speichere sie."
+  ],
+  "frequency-sweep": [
+   "Frequenz-Sweep",
+   "Erzeuge einen Sweep von tiefen bis zu hohen Frequenzen, um Lautsprecher und Gehör zu testen."
+  ]
+ }
+}

@@ -1,0 +1,2375 @@
+{
+ "ui": {
+  "skipToContent": "Langsung ke konten",
+  "home": "Beranda",
+  "recent": "Terbaru",
+  "recentTitle": "Baru digunakan",
+  "favorites": "Favorit",
+  "categories": "Kategori",
+  "settings": "Pengaturan",
+  "privacy": "Privasi",
+  "tools": "Alat",
+  "language": "Bahasa",
+  "menu": "Menu",
+  "openMenu": "Buka menu",
+  "closeMenu": "Tutup menu",
+  "mainNavigation": "Navigasi utama",
+  "breadcrumb": "Breadcrumb",
+  "collapseSidebar": "Ciutkan bilah samping",
+  "expandSidebar": "Luaskan bilah samping",
+  "searchTools": "Cari alat",
+  "findATool": "Temukan alat",
+  "closeSearch": "Tutup pencarian",
+  "searchPlaceholderHome": "Cari, mis. “gabung pdf”",
+  "searchPlaceholder": "Coba “perkecil foto”",
+  "matchingTools": "Alat yang cocok",
+  "matchingToolOne": "{count} alat yang cocok",
+  "matchingToolMany": "{count} alat yang cocok",
+  "noMatchingTools": "Tidak ada alat yang cocok. Coba jenis file atau tindakan lain.",
+  "colorTheme": "Tema warna",
+  "themeSystem": "Sistem",
+  "themeLight": "Terang",
+  "themeDark": "Gelap",
+  "themeTitle": "Tema {theme}",
+  "homeTitle": "Alat gratis yang berjalan di browser Anda",
+  "homeSubtitle": "{count} alat untuk gambar, PDF, data, dan kode. Tanpa daftar, tanpa unggah.",
+  "openAnyFile": "Buka file apa saja",
+  "dropToOpen": "Lepaskan untuk membuka",
+  "openFileHint": "PDF, gambar, CSV, JSON, atau teks. Kami akan menyarankan alat yang tepat.",
+  "chooseFiles": "Pilih file",
+  "orDropHere": "atau seret ke sini",
+  "nothingUploaded": "Tidak ada yang diunggah. File tetap di perangkat ini.",
+  "openWith": "Apa yang ingin Anda lakukan dengan {name}?",
+  "fileCount": "{count} file",
+  "chooseDifferentFiles": "Pilih file lain",
+  "cantOpenTogether": "File ini tidak bisa dibuka bersamaan. Pilih PDF saja atau gambar saja.",
+  "noToolForType": "Belum ada alat untuk jenis file ini. Coba file PDF, gambar, CSV, JSON, atau teks.",
+  "jumpBackIn": "Lanjutkan lagi",
+  "favorite": "Favorit",
+  "addToFavorites": "Tambahkan ke favorit",
+  "removeFromFavorites": "Hapus dari favorit",
+  "removeToolFromFavorites": "Hapus {name} dari favorit",
+  "removeToolFromHistory": "Hapus {name} dari riwayat",
+  "removedFromFavorites": "{name} dihapus dari favorit",
+  "removedFromHistory": "{name} dihapus dari riwayat",
+  "clearHistory": "Hapus riwayat",
+  "historyCleared": "Riwayat dihapus",
+  "undo": "Urungkan",
+  "dismiss": "Tutup",
+  "allCount": "Semua {count}",
+  "toolCountOne": "{count} alat",
+  "toolCountMany": "{count} alat",
+  "relatedTools": "Alat terkait",
+  "toolInEnglish": "Untuk saat ini, alatnya masih dalam bahasa Inggris.",
+  "favoritesEmpty": "Beri bintang pada alat di halamannya, dan alat itu akan muncul di sini.",
+  "recentEmpty": "Alat yang Anda buka akan muncul di sini.",
+  "browseTools": "Jelajahi alat",
+  "privacyIntro": "Svakit tidak punya akun, iklan, analitik, atau cookie. File Anda tidak pernah meninggalkan perangkat.",
+  "onThisPage": "Di halaman ini",
+  "privacyFilesTitle": "File Anda tetap di perangkat",
+  "privacyLocal": "Setiap alat berjalan di tab browser ini. File, teks, serta input kamera atau mikrofon diproses di perangkat Anda dan tidak pernah diunggah.",
+  "privacyStoredTitle": "Yang disimpan browser Anda",
+  "privacyStorage": "Beberapa hal disimpan di penyimpanan lokal browser ini agar situs mengingat pilihan Anda. Semuanya tidak pernah meninggalkan perangkat ini, dan bisa dihapus kapan saja dari Pengaturan.",
+  "privacyItemPrefs": "Tema serta pengaturan sidebar dan offline Anda",
+  "privacyItemTools": "Favorit dan alat yang baru digunakan",
+  "privacyItemDrafts": "Draf yang disimpan beberapa alat untuk Anda, seperti teks Markdown, faktur, tanda tangan, dan jam",
+  "privacyOfflineTitle": "Salinan offline",
+  "privacyOffline": "Penggunaan offline mati kecuali Anda menyalakannya di Pengaturan. Saat penggunaan offline aktif, halaman yang Anda buka disimpan di cache browser ini agar tetap berfungsi tanpa koneksi. Mematikannya di Pengaturan akan menghapus salinan itu.",
+  "privacyNetworkTitle": "Kapan Svakit terhubung ke internet",
+  "privacyNetwork": "Svakit hanya terhubung ke internet untuk memuat halamannya sendiri. Dua fitur menghubungi situs lain, dan hanya saat Anda menggunakannya:",
+  "privacyNetworkRequest": "{tool} mengirim permintaan yang Anda tulis ke alamat yang Anda masukkan.",
+  "privacyNetworkMap": "Tautan peta di alat metadata foto membuka OpenStreetMap di lokasi foto.",
+  "privacyHost": "Svakit di-hosting di Vercel. Seperti host web lainnya, Vercel dapat mencatat detail dasar permintaan, seperti alamat IP dan jenis browser, untuk menyajikan dan melindungi situs. Svakit tidak menambahkan pelacakan sendiri.",
+  "privacyWorkers": "Tidak perlu akun. Pekerjaan berat, seperti menampilkan dan memproses PDF, berjalan di worker latar belakang agar halaman tetap responsif.",
+  "privacyNetworkContent": "Konten yang Anda bawa juga bisa merujuk ke web: gambar di pratinjau Markdown atau HTML dan kode yang Anda jalankan di playground dimuat dari alamat yang disebutkan, seperti di browser mana pun.",
+  "privacyContentTitle": "Konten yang tidak tepercaya",
+  "privacyContent": "Pratinjau HTML, Markdown, dan dokumen ditampilkan dalam bingkai terisolasi yang tidak dapat menjalankan skrip. Playground menjalankan kode Anda dalam sandbox yang terpisah dari bagian lain situs. Alat SVG memperingatkan Anda tentang skrip dan event handler dalam file.",
+  "privacyEraseTitle": "Menghapus data Anda",
+  "privacyErase": "“Erase all local data” di Pengaturan menghapus semua yang tercantum di atas. Mematikan penggunaan offline menghapus salinan offline. Anda juga bisa menghapus data situs ini di pengaturan browser.",
+  "privacyTrackingTitle": "Tanpa pelacakan",
+  "privacyTracking": "Svakit tidak punya analitik, iklan, atau cookie, dan tidak pernah melihat file atau apa yang Anda ketik.",
+  "privacyLimitsTitle": "Batasan",
+  "privacyLimits": "Karena semuanya berjalan di perangkat Anda, beberapa hal bergantung padanya:",
+  "privacyLimitMemory": "File yang sangat besar dibatasi oleh memori perangkat Anda.",
+  "privacyLimitHeic": "Foto HEIC hanya bisa dibuka di browser yang mendukungnya, seperti Safari.",
+  "privacyLimitLocked": "PDF yang dilindungi kata sandi perlu dibuka dengan {tool} terlebih dahulu.",
+  "privacyLimitScanned": "PDF hasil pindaian tidak memiliki teks untuk diekstrak, karena Svakit tidak menyertakan pengenalan teks (OCR).",
+  "faq": "FAQ",
+  "faqTitle": "Pertanyaan umum",
+  "faqIntro": "Jawaban singkat tentang Svakit. Untuk detail lengkap tentang data Anda, lihat halaman Privasi.",
+  "commonQuestions": "Pertanyaan umum",
+  "allQuestions": "Semua pertanyaan",
+  "faqFreeQ": "Apakah Svakit gratis?",
+  "faqFreeA": "Ya. Semua alat gratis, tanpa daftar, tanpa batas pemakaian, dan tanpa tanda air Svakit pada hasil Anda.",
+  "faqUploadQ": "Apakah file saya diunggah?",
+  "faqUploadA": "Tidak. Setiap alat berjalan di browser Anda, jadi file dan teks Anda tetap di perangkat. Halaman Privasi mencantumkan beberapa fitur yang menghubungi situs lain, dan hanya saat Anda menggunakannya.",
+  "faqAccountQ": "Apakah saya perlu akun?",
+  "faqAccountA": "Tidak. Tidak ada akun. Favorit, alat terbaru, dan pengaturan Anda hanya disimpan di browser ini.",
+  "faqOfflineQ": "Apakah Svakit bisa dipakai offline?",
+  "faqOfflineA": "Ya, jika Anda menyalakan penggunaan offline di Pengaturan. Halaman yang Anda buka lalu disimpan di perangkat, jadi lain kali tetap berfungsi tanpa koneksi. Agar semua alat siap lebih dulu, gunakan “Save all” di sana.",
+  "faqBrowsersQ": "Browser dan perangkat apa yang didukung?",
+  "faqBrowsersA": "Versi terbaru Chrome, Edge, Firefox, dan Safari di komputer, ponsel, dan tablet. Beberapa alat membutuhkan fitur yang tidak dimiliki sebagian browser, seperti perekaman layar di ponsel; alat tersebut akan memberi tahu.",
+  "faqSizeQ": "Apakah ada batas ukuran file?",
+  "faqSizeA": "Svakit tidak menetapkan batas. File yang sangat besar dibatasi oleh memori perangkat, jadi ponsel mungkin kesulitan dengan file yang mudah ditangani komputer.",
+  "faqEnglishQ": "Mengapa tampilan alat berbahasa Inggris?",
+  "faqEnglishA": "Menu, nama alat, dan halaman sudah diterjemahkan ke 21 bahasa. Alatnya sendiri untuk saat ini masih berbahasa Inggris.",
+  "faqClearQ": "Bagaimana cara menghapus data saya?",
+  "faqClearA": "Hapus riwayat di halaman Terbaru, hapus favorit di halaman Favorit, atau hapus semuanya sekaligus di Pengaturan. Anda juga bisa menghapus data situs ini di browser.",
+  "faqInstallQ": "Bisakah saya memasang Svakit sebagai aplikasi?",
+  "faqInstallA": "Bisa. Di Chrome atau Edge, pilih Instal di bilah alamat atau menu. Di iPhone dan iPad, ketuk Bagikan, lalu Tambahkan ke Layar Utama. Svakit akan terbuka di jendelanya sendiri.",
+  "faqContactQ": "Bagaimana cara melaporkan bug atau meminta alat?",
+  "faqContactA": "Buka issue di GitHub atau kirim pesan kepada kami di X. Kedua tautan ada di bagian bawah setiap halaman.",
+  "privacyContactTitle": "Pertanyaan",
+  "privacyContact": "Ada pertanyaan atau kekhawatiran soal privasi? Hubungi kami di GitHub atau X.",
+  "settingsInEnglish": "Untuk saat ini, pengaturan masih dalam bahasa Inggris.",
+  "siteTitle": "Alat browser gratis, tanpa unggah | Svakit",
+  "siteDescription": "Alat gambar, PDF, data, dan developer yang berjalan di browser Anda. File Anda tidak pernah meninggalkan perangkat.",
+  "toolMetaSuffix": "Gratis, berjalan di browser, tanpa unggah.",
+  "categoryTitle": "Alat {category}",
+  "showAllTools": "Tampilkan semua ({count})",
+  "filterTools": "Saring alat",
+  "searchInCategory": "Cari di {category}",
+  "noCategoryMatches": "Tidak ada alat di {category} yang cocok dengan “{query}”.",
+  "searchAllTools": "Cari semua alat"
+ },
+ "categories": {
+  "Images": {
+   "name": "Gambar",
+   "description": "Alat gambar gratis yang berjalan di browser Anda: konversi, kompres, ubah ukuran, potong, dan edit foto. Tanpa unggah."
+  },
+  "PDF": {
+   "name": "PDF",
+   "description": "Alat PDF gratis yang berjalan di browser Anda: gabung, pisah, kompres, tanda tangani, dan konversi PDF. Tanpa unggah."
+  },
+  "Data": {
+   "name": "Data",
+   "description": "Alat data gratis yang berjalan di browser Anda: bersihkan, konversi, buat grafik, dan analisis CSV dan JSON. Tanpa unggah."
+  },
+  "Developer": {
+   "name": "Developer",
+   "description": "Alat developer gratis yang berjalan di browser Anda: formatter, encoder, generator, dan penguji. Tanpa unggah."
+  },
+  "Text": {
+   "name": "Teks",
+   "description": "Alat teks gratis yang berjalan di browser Anda: hitung, bersihkan, konversi, dan bandingkan teks. Tanpa unggah."
+  },
+  "Design": {
+   "name": "Desain",
+   "description": "Alat desain gratis yang berjalan di browser Anda: warna, gradien, bayangan, font, dan SVG. Tanpa unggah."
+  },
+  "Files": {
+   "name": "File",
+   "description": "Alat file gratis yang berjalan di browser Anda: periksa, bandingkan, ganti nama, enkripsi, dan zip file. Tanpa unggah."
+  },
+  "Utilities": {
+   "name": "Utilitas",
+   "description": "Kalkulator, konverter, timer, dan generator sehari-hari gratis yang berjalan di browser Anda."
+  },
+  "Business": {
+   "name": "Bisnis",
+   "description": "Pembuat invoice, penawaran harga, dan kuitansi serta kalkulator bisnis gratis yang berjalan di browser Anda."
+  },
+  "Social": {
+   "name": "Media Sosial",
+   "description": "Alat media sosial gratis yang berjalan di browser Anda: penghitung karakter, pemecah thread, dan template gambar."
+  },
+  "Security": {
+   "name": "Keamanan",
+   "description": "Alat keamanan gratis yang berjalan di browser Anda: generator kata sandi, frasa sandi, dan kunci, serta pemeriksa token."
+  },
+  "Media": {
+   "name": "Media",
+   "description": "Alat audio dan video gratis yang berjalan di browser Anda: potong, konversi, kompres, dan rekam. Tanpa unggah."
+  }
+ },
+ "tools": {
+  "image-compress": [
+   "Kompres Gambar",
+   "Perkecil ukuran foto dan bandingkan ukuran file hasilnya."
+  ],
+  "json-formatter": [
+   "Formatter JSON",
+   "Format, minify, dan validasi JSON dengan pesan kesalahan yang mudah dipahami."
+  ],
+  "csv-validator": [
+   "Validator CSV",
+   "Temukan baris yang rusak, tanda kutip tidak valid, serta header yang hilang atau duplikat."
+  ],
+  "csv-to-json": [
+   "CSV ke JSON",
+   "Ubah tabel CSV menjadi record JSON dan pratinjau hasilnya."
+  ],
+  "json-to-csv": [
+   "JSON ke CSV",
+   "Ubah record JSON menjadi file CSV yang siap dibuka di spreadsheet."
+  ],
+  "word-counter": [
+   "Penghitung Kata",
+   "Hitung kata, karakter, kalimat, dan paragraf, lengkap dengan waktu baca dan kata yang paling sering muncul."
+  ],
+  "image-convert": [
+   "Konverter Gambar",
+   "Simpan ulang gambar sebagai PNG, JPEG, atau WebP."
+  ],
+  "image-resize": [
+   "Ubah Ukuran Gambar",
+   "Ubah dimensi gambar dengan rasio aspek tetap terjaga."
+  ],
+  "image-crop": [
+   "Potong Gambar",
+   "Potong foto dengan menyeret bingkai crop atau memasukkan dimensi yang tepat."
+  ],
+  "image-rotate": [
+   "Putar Gambar",
+   "Putar foto 90° atau luruskan beberapa derajat."
+  ],
+  "image-flip": [
+   "Balik Gambar",
+   "Cerminkan satu gambar atau sekumpulan gambar secara horizontal, vertikal, atau keduanya."
+  ],
+  "pdf-merge": [
+   "Gabungkan PDF",
+   "Gabungkan file PDF sesuai urutan dan pilih halaman yang ingin disertakan."
+  ],
+  "pdf-split": [
+   "Pisahkan PDF",
+   "Ambil atau hapus halaman, atau pecah PDF menjadi beberapa file yang lebih kecil."
+  ],
+  "pdf-reorder": [
+   "Urutkan Ulang Halaman",
+   "Pratinjau, pindahkan, dan hapus halaman sebelum menyimpan PDF baru."
+  ],
+  "pdf-rotate": [
+   "Putar Halaman",
+   "Putar halaman PDF yang dipilih dan periksa orientasinya sebelum menyimpan."
+  ],
+  "pdf-to-images": [
+   "PDF ke Gambar",
+   "Ekspor halaman PDF sebagai gambar PNG, JPG, atau WebP."
+  ],
+  "pdf-to-jpg": [
+   "PDF ke JPG",
+   "Simpan halaman PDF sebagai gambar JPEG dengan resolusi dan kualitas yang bisa diatur."
+  ],
+  "pdf-to-png": [
+   "PDF ke PNG",
+   "Simpan halaman PDF yang dipilih sebagai gambar PNG lossless."
+  ],
+  "images-to-pdf": [
+   "Gambar ke PDF",
+   "Susun gambar, atur tata letak halaman, dan simpan sebagai satu PDF."
+  ],
+  "pdf-compress": [
+   "Kompres PDF",
+   "Perkecil PDF untuk email atau unggahan dengan teks yang tetap bisa dipilih."
+  ],
+  "pdf-watermark": [
+   "Tambah Watermark",
+   "Bubuhkan teks atau logo di halaman PDF dan pratinjau langsung di dokumen Anda."
+  ],
+  "pdf-page-numbers": [
+   "Tambah Nomor Halaman",
+   "Beri nomor halaman PDF di sudut mana pun, dengan format dan nomor awal pilihan Anda."
+  ],
+  "pdf-organizer": [
+   "Atur Halaman",
+   "Lihat semua halaman sebagai thumbnail, lalu putar, duplikat, hapus, urutkan ulang, atau tambahkan halaman kosong."
+  ],
+  "pdf-extract": [
+   "Ambil Halaman",
+   "Pilih halaman dari thumbnail dan simpan sebagai PDF baru."
+  ],
+  "pdf-delete-pages": [
+   "Hapus Halaman",
+   "Pilih halaman yang tidak Anda perlukan dan simpan PDF tanpa halaman tersebut."
+  ],
+  "pdf-delete-blank": [
+   "Hapus Halaman per Rentang",
+   "Hapus halaman berdasarkan nomor atau rentang, dan temukan halaman kosong secara otomatis."
+  ],
+  "pdf-extract-odd-even": [
+   "Ambil Halaman Ganjil atau Genap",
+   "Simpan hanya halaman ganjil atau genap, misalnya untuk memperbaiki hasil scan bolak-balik."
+  ],
+  "pdf-reverse": [
+   "Balik Urutan Halaman",
+   "Balik urutan halaman PDF sehingga halaman terakhir menjadi yang pertama."
+  ],
+  "pdf-duplicate": [
+   "Duplikat Halaman",
+   "Salin halaman yang dipilih dan letakkan setiap salinan tepat setelah aslinya."
+  ],
+  "pdf-to-webp": [
+   "PDF ke WebP",
+   "Simpan halaman PDF sebagai gambar WebP yang kecil dan tajam."
+  ],
+  "pdf-header-footer": [
+   "Header & Footer PDF",
+   "Tambahkan teks di bagian atas atau bawah halaman, dengan nomor halaman, tanggal, dan nama file."
+  ],
+  "pdf-bates": [
+   "Penomoran Bates",
+   "Bubuhkan nomor Bates berurutan dengan prefiks Anda sendiri untuk dokumen hukum."
+  ],
+  "pdf-add-date": [
+   "Tambah Tanggal ke PDF",
+   "Bubuhkan tanggal, dan jika perlu waktu, di halaman PDF."
+  ],
+  "pdf-inspector": [
+   "Metadata PDF",
+   "Lihat dan edit judul, penulis, subjek, dan kata kunci PDF."
+  ],
+  "pdf-remove-metadata": [
+   "Hapus Metadata PDF",
+   "Hapus penulis, software, tanggal, dan properti tersembunyi lainnya sebelum dibagikan."
+  ],
+  "pdf-page-counter": [
+   "Penghitung Halaman PDF",
+   "Hitung halaman satu atau banyak PDF sekaligus, lengkap dengan totalnya."
+  ],
+  "pdf-page-dimensions": [
+   "Ukuran & Orientasi Halaman PDF",
+   "Lihat ukuran setiap halaman dalam poin, milimeter, dan inci, beserta nama ukuran kertasnya."
+  ],
+  "pdf-version": [
+   "Cek Versi PDF",
+   "Periksa versi, enkripsi, tag aksesibilitas, font, dan lampiran PDF."
+  ],
+  "pdf-crop": [
+   "Crop PDF",
+   "Pangkas tepi halaman PDF, atau temukan dan hapus margin putih secara otomatis."
+  ],
+  "pdf-margins": [
+   "Tambah Margin ke PDF",
+   "Tambahkan ruang kosong di sekitar isi halaman untuk penjilidan, catatan, atau pencetakan."
+  ],
+  "pdf-resize": [
+   "Ubah Ukuran Halaman PDF",
+   "Samakan ukuran kertas semua halaman, seperti A4 atau Letter, dengan isi yang disesuaikan agar pas."
+  ],
+  "pdf-n-up": [
+   "PDF N-up (Halaman per Lembar)",
+   "Cetak 2, 4, atau lebih halaman di setiap lembar untuk menghemat kertas."
+  ],
+  "pdf-booklet": [
+   "Pembuat Booklet PDF",
+   "Susun halaman agar hasil cetak bolak-balik bisa dilipat menjadi booklet."
+  ],
+  "pdf-interleave": [
+   "Gabungkan Scan Depan & Belakang",
+   "Gabungkan halaman depan dan belakang yang di-scan terpisah ke dalam urutan yang benar."
+  ],
+  "pdf-to-text": [
+   "PDF ke Teks",
+   "Ambil teks dari PDF sebagai teks biasa yang rapi dan mudah disalin."
+  ],
+  "pdf-word-counter": [
+   "Penghitung Kata PDF",
+   "Hitung kata, karakter, dan waktu baca dalam PDF, per halaman."
+  ],
+  "pdf-attachments": [
+   "Ekstrak Lampiran PDF",
+   "Temukan file yang disematkan di PDF dan simpan satu per satu atau sekaligus."
+  ],
+  "pdf-fonts": [
+   "Pemeriksa Font PDF",
+   "Daftar semua font dalam PDF, beserta jenisnya, halaman tempat font muncul, dan apakah font disematkan."
+  ],
+  "pdf-color-space": [
+   "Pemeriksa Ruang Warna PDF",
+   "Periksa apakah halaman dan gambar memakai RGB, CMYK, grayscale, atau spot color sebelum dicetak."
+  ],
+  "pdf-structure": [
+   "Pemeriksa Struktur PDF",
+   "Jelajahi pohon objek PDF dan lihat isi dictionary dan stream."
+  ],
+  "pdf-size-analyzer": [
+   "Penganalisis Ukuran PDF",
+   "Lihat apa yang membuat PDF berukuran besar: gambar, font, isi halaman, atau lampiran."
+  ],
+  "pdf-viewer": [
+   "Penampil PDF",
+   "Baca PDF dengan zoom, pencarian, dan teks yang bisa dipilih, tanpa perlu mengunggahnya."
+  ],
+  "pdf-presentation": [
+   "Mode Presentasi PDF",
+   "Tampilkan PDF sebagai slide layar penuh dengan kontrol keyboard, klik, dan geser."
+  ],
+  "pdf-screenshot": [
+   "Screenshot PDF",
+   "Ambil area mana pun dari halaman sebagai gambar PNG yang tajam."
+  ],
+  "text-to-pdf": [
+   "Teks ke PDF",
+   "Ubah teks biasa menjadi PDF rapi dengan pilihan kertas, margin, dan font."
+  ],
+  "markdown-to-pdf": [
+   "Markdown ke PDF",
+   "Cetak Markdown sebagai PDF bergaya dengan judul, daftar, tabel, dan kode."
+  ],
+  "html-to-pdf": [
+   "HTML ke PDF",
+   "Ubah HTML beserta gayanya menjadi PDF dengan aman, dengan skrip dinonaktifkan."
+  ],
+  "pdf-protect": [
+   "Lindungi PDF",
+   "Tambahkan kata sandi ke PDF dengan enkripsi AES-256, dan tentukan apa yang boleh dilakukan pembaca."
+  ],
+  "pdf-unlock": [
+   "Buka Kunci PDF",
+   "Hapus kata sandi dan batasan dari PDF yang kata sandinya Anda miliki."
+  ],
+  "pdf-change-password": [
+   "Ganti Kata Sandi PDF",
+   "Ganti kata sandi atau izin PDF yang dilindungi."
+  ],
+  "pdf-restrict": [
+   "Batasi Izin PDF",
+   "Cegah pembaca mencetak, menyalin, atau mengedit PDF."
+  ],
+  "pdf-images": [
+   "Ekstrak Gambar PDF",
+   "Simpan semua gambar dalam PDF dengan resolusi penuh dan transparansi tetap terjaga."
+  ],
+  "pdf-flatten": [
+   "Ratakan Formulir PDF",
+   "Jadikan isian formulir bagian dari halaman agar tercetak dengan benar dan tidak bisa diedit."
+  ],
+  "pdf-redact": [
+   "Redaksi PDF (aman)",
+   "Hitamkan teks dan area secara permanen. Halaman yang diredaksi dibangun ulang sehingga tidak ada yang tersisa tersembunyi."
+  ],
+  "pdf-compare": [
+   "Bandingkan PDF",
+   "Temukan perbedaan antara dua versi PDF, secara visual dan kata per kata."
+  ],
+  "pdf-studio": [
+   "PDF Studio",
+   "Atur halaman, gabungkan PDF dan gambar, serta beri anotasi atau tanda tangan, semuanya di satu tempat."
+  ],
+  "pdf-editor": [
+   "Editor PDF",
+   "Tambahkan teks, penutup putih, gambar tangan, gambar, dan tanda tangan ke halaman mana pun."
+  ],
+  "pdf-annotate": [
+   "Anotasi PDF",
+   "Sorot, garis bawahi, coret, gambar bentuk dan panah, serta tambahkan catatan."
+  ],
+  "pdf-sign": [
+   "Tanda Tangani PDF",
+   "Gambar, ketik, atau unggah tanda tangan Anda dan letakkan di mana saja dalam PDF."
+  ],
+  "docx-to-pdf": [
+   "Word ke PDF",
+   "Ubah file .docx menjadi PDF dengan teks, tabel, gambar, dan tata letak halaman tetap utuh."
+  ],
+  "pptx-to-pdf": [
+   "PowerPoint ke PDF",
+   "Ubah presentasi .pptx menjadi PDF dengan satu slide per halaman."
+  ],
+  "pdf-to-html": [
+   "PDF ke HTML",
+   "Ubah PDF menjadi HTML rapi dengan judul, paragraf, dan daftar, atau pertahankan tampilan aslinya."
+  ],
+  "avif-to-jpg": [
+   "AVIF ke JPG",
+   "Ubah gambar AVIF menjadi file JPG yang didukung luas, satu atau banyak sekaligus."
+  ],
+  "avif-to-png": [
+   "AVIF ke PNG",
+   "Ubah gambar AVIF menjadi file PNG lossless dengan transparansi tetap terjaga."
+  ],
+  "bmp-to-png": [
+   "BMP ke PNG",
+   "Ubah bitmap BMP yang besar menjadi file PNG lossless yang ringkas."
+  ],
+  "gif-to-png": [
+   "GIF ke PNG",
+   "Simpan gambar GIF sebagai PNG dengan transparansi tetap terjaga."
+  ],
+  "jpg-to-png": [
+   "JPG ke PNG",
+   "Ubah foto JPG menjadi file PNG lossless."
+  ],
+  "jpg-to-webp": [
+   "JPG ke WebP",
+   "Ubah foto JPG menjadi file WebP yang lebih kecil untuk web."
+  ],
+  "png-to-jpg": [
+   "PNG ke JPG",
+   "Ubah gambar PNG menjadi JPG, dengan warna latar untuk area transparan."
+  ],
+  "png-to-webp": [
+   "PNG ke WebP",
+   "Ubah gambar PNG menjadi WebP dengan transparansi tetap terjaga dan ukuran jauh lebih kecil."
+  ],
+  "webp-to-jpg": [
+   "WebP ke JPG",
+   "Ubah gambar WebP menjadi JPG agar bisa dibuka di mana saja."
+  ],
+  "webp-to-png": [
+   "WebP ke PNG",
+   "Ubah gambar WebP menjadi file PNG lossless."
+  ],
+  "svg-to-png": [
+   "SVG ke PNG",
+   "Render grafik SVG sebagai gambar PNG yang tajam dengan ukuran pilihan Anda."
+  ],
+  "batch-convert": [
+   "Konversi Massal",
+   "Ubah banyak gambar ke PNG, JPEG, atau WebP sekaligus, dengan opsi ubah ukuran."
+  ],
+  "batch-compress": [
+   "Kompres Massal",
+   "Kompres banyak foto sekaligus dan lihat penghematan ukuran masing-masing."
+  ],
+  "image-optimizer": [
+   "Optimasi Gambar",
+   "Temukan versi gambar terkecil yang tetap bagus, dengan slider sebelum dan sesudah."
+  ],
+  "batch-resize": [
+   "Ubah Ukuran Massal",
+   "Ubah ukuran banyak gambar ke ukuran maksimum, persentase, atau dimensi yang tepat."
+  ],
+  "batch-rotate": [
+   "Putar Massal",
+   "Putar atau cerminkan banyak gambar sekaligus."
+  ],
+  "batch-crop": [
+   "Crop Massal sesuai Rasio",
+   "Potong banyak gambar ke bentuk yang sama, seperti persegi atau 16:9."
+  ],
+  "image-transform": [
+   "Putar, Balik & Crop (Massal)",
+   "Terapkan rotasi, pencerminan, dan crop yang sama ke banyak gambar."
+  ],
+  "batch-images": [
+   "Pemroses Gambar Massal",
+   "Putar, potong, ubah ukuran, dan konversi banyak gambar sekaligus."
+  ],
+  "grayscale-image": [
+   "Gambar Grayscale",
+   "Ubah foto berwarna menjadi gradasi abu-abu, sepenuhnya atau sebagian."
+  ],
+  "sepia-filter": [
+   "Filter Sepia",
+   "Beri foto nuansa cokelat hangat ala tempo dulu."
+  ],
+  "invert-image": [
+   "Balik Warna",
+   "Ubah setiap warna menjadi kebalikannya, seperti negatif film."
+  ],
+  "blur-image": [
+   "Blur Gambar",
+   "Haluskan foto dengan efek blur yang bisa diatur."
+  ],
+  "sharpen-image": [
+   "Pertajam Gambar",
+   "Buat foto yang lembut atau sedikit buram menjadi lebih tajam."
+  ],
+  "hue-shift": [
+   "Geser Hue",
+   "Putar setiap warna dalam gambar di sepanjang roda warna."
+  ],
+  "gamma-correction": [
+   "Koreksi Gamma",
+   "Cerahkan atau gelapkan midtone tanpa memotong area terang."
+  ],
+  "posterize-image": [
+   "Posterisasi Gambar",
+   "Kurangi warna menjadi blok datar untuk tampilan ala poster."
+  ],
+  "threshold-image": [
+   "Threshold Hitam Putih",
+   "Jadikan setiap piksel hitam atau putih murni, untuk hasil scan dan stensil."
+  ],
+  "solarize-image": [
+   "Solarisasi",
+   "Balik nada paling terang untuk efek kamar gelap yang surealis."
+  ],
+  "emboss-image": [
+   "Efek Emboss",
+   "Buat tepi tampak timbul, seperti logam yang dicetak."
+  ],
+  "edge-detection": [
+   "Deteksi Tepi",
+   "Gambar garis luar bentuk-bentuk dalam gambar."
+  ],
+  "vignette-effect": [
+   "Vignette",
+   "Gelapkan sudut-sudut untuk menarik perhatian ke bagian tengah."
+  ],
+  "film-grain": [
+   "Film Grain",
+   "Tambahkan tekstur film analog ke foto digital."
+  ],
+  "duotone-generator": [
+   "Efek Duotone",
+   "Petakan gambar ke dua warna, dari bayangan hingga area terang."
+  ],
+  "colorize-image": [
+   "Warnai Gambar",
+   "Beri gambar rona satu warna."
+  ],
+  "image-pixelate": [
+   "Pikselasi",
+   "Ubah gambar menjadi blok-blok persegi besar."
+  ],
+  "pixel-art-maker": [
+   "Pikselasi Gambar",
+   "Ubah foto menjadi pixel art retro dengan palet terbatas."
+  ],
+  "photo-to-sketch": [
+   "Foto ke Sketsa Pensil",
+   "Ubah foto menjadi gambar pensil yang lembut."
+  ],
+  "halftone-generator": [
+   "Generator Halftone",
+   "Tiru pola titik cetak khas koran dan komik."
+  ],
+  "image-effects": [
+   "Efek Gambar",
+   "Terapkan salah satu dari 21 efek, dari duotone hingga sketsa pensil, dengan intensitas yang bisa diatur."
+  ],
+  "image-filters": [
+   "Filter Gambar",
+   "Tampilan foto sekali klik seperti Cinematic, Vintage, Noir, dan Film."
+  ],
+  "color-blindness-simulator": [
+   "Simulator Buta Warna",
+   "Lihat tampilan gambar dengan protanopia, deuteranopia, tritanopia, atau tanpa penglihatan warna."
+  ],
+  "image-color-blindness": [
+   "Cek Buta Warna (Gambar)",
+   "Bandingkan gambar melalui empat jenis penglihatan warna secara berdampingan."
+  ],
+  "screenshot-studio": [
+   "Screenshot Studio",
+   "Percantik screenshot dengan bingkai, latar gradien, padding, dan bayangan."
+  ],
+  "macos-window-frame": [
+   "Bingkai Jendela macOS",
+   "Bungkus screenshot dalam jendela macOS dengan tombol lampu lalu lintas."
+  ],
+  "windows-window-frame": [
+   "Bingkai Jendela Windows",
+   "Bungkus screenshot dalam bingkai jendela bergaya Windows."
+  ],
+  "browser-mockup": [
+   "Mockup Browser",
+   "Tempatkan screenshot di jendela browser dengan alamat pilihan Anda."
+  ],
+  "phone-mockup": [
+   "Mockup Ponsel",
+   "Tempatkan screenshot di bingkai ponsel modern."
+  ],
+  "laptop-mockup": [
+   "Mockup Laptop",
+   "Tempatkan screenshot di layar laptop."
+  ],
+  "image-border": [
+   "Tambah Border & Bingkai",
+   "Tambahkan border polos atau passepartout bingkai foto di sekeliling gambar."
+  ],
+  "rounded-corners": [
+   "Sudut Membulat",
+   "Bulatkan sudut gambar dengan tepi transparan."
+  ],
+  "circle-crop": [
+   "Crop Lingkaran",
+   "Potong gambar menjadi lingkaran, cocok untuk foto profil."
+  ],
+  "meme-generator": [
+   "Pembuat Meme",
+   "Tambahkan teks meme klasik di atas dan bawah, bilah keterangan, atau teks bebas."
+  ],
+  "add-caption": [
+   "Tambah Keterangan ke Gambar",
+   "Tambahkan bilah keterangan di atas atau di bawah gambar."
+  ],
+  "add-text-to-image": [
+   "Tambah Teks ke Gambar",
+   "Letakkan teks di mana saja pada gambar dengan font dan gaya pilihan Anda."
+  ],
+  "image-watermark": [
+   "Watermark Gambar",
+   "Tambahkan watermark teks atau logo ke satu atau banyak gambar."
+  ],
+  "image-combine": [
+   "Gabungkan Gambar",
+   "Gabungkan gambar berdampingan, bertumpuk, atau dalam grid, dengan jarak dan latar belakang."
+  ],
+  "screenshot-stitch-horizontal": [
+   "Sambung Gambar (Berdampingan)",
+   "Sambung gambar dari kiri ke kanan dengan tinggi yang sama, tanpa celah."
+  ],
+  "screenshot-stitch-vertical": [
+   "Sambung Screenshot (Vertikal)",
+   "Tumpuk screenshot dari atas ke bawah menjadi satu gambar panjang."
+  ],
+  "contact-sheet": [
+   "Contact Sheet",
+   "Susun banyak foto sebagai thumbnail berlabel dalam satu lembar."
+  ],
+  "sprite-sheet-generator": [
+   "Generator Sprite Sheet",
+   "Kemas ikon atau frame animasi ke dalam satu PNG, lengkap dengan CSS dan atlas JSON."
+  ],
+  "image-split": [
+   "Pemotong Gambar",
+   "Potong gambar menjadi grid ubin, seperti grid Instagram 3 × 3."
+  ],
+  "gif-maker": [
+   "Pembuat GIF",
+   "Ubah serangkaian gambar menjadi GIF animasi dengan pengaturan waktu sendiri."
+  ],
+  "gif-frames": [
+   "Ekstrak Frame GIF",
+   "Lihat setiap frame GIF animasi dan simpan yang Anda inginkan sebagai gambar."
+  ],
+  "image-compare": [
+   "Bandingkan Gambar",
+   "Bandingkan dua gambar dengan slider, overlay, atau peta perubahan."
+  ],
+  "image-metadata": [
+   "Metadata Gambar",
+   "Lihat kamera, pengaturan, tanggal, lokasi GPS, dan setiap kolom EXIF, XMP, dan IPTC foto."
+  ],
+  "remove-metadata": [
+   "Hapus Metadata",
+   "Hapus lokasi GPS, info kamera, dan tanggal dari foto tanpa mengurangi kualitas."
+  ],
+  "image-dimensions": [
+   "Dimensi Gambar",
+   "Periksa lebar, tinggi, rasio aspek, dan megapiksel satu atau banyak gambar."
+  ],
+  "image-viewer": [
+   "Penampil Gambar",
+   "Lihat foto dengan zoom, geser, putar, dan ukuran piksel asli, secara privat."
+  ],
+  "image-to-base64": [
+   "Gambar ke Base64",
+   "Ubah gambar menjadi data URL atau cuplikan HTML, CSS, atau Markdown yang siap ditempel."
+  ],
+  "image-to-ico": [
+   "Gambar ke ICO",
+   "Buat ikon .ico untuk Windows dan browser dengan beberapa ukuran di dalamnya."
+  ],
+  "favicon-generator": [
+   "Generator Favicon",
+   "Buat semua favicon yang dibutuhkan situs web dari satu logo, lengkap dengan tag HTML untuk ditempel."
+  ],
+  "app-icon-generator": [
+   "Generator Ikon Aplikasi",
+   "Buat ikon aplikasi iOS, Android, dan web dalam semua ukuran yang diperlukan dari satu gambar."
+  ],
+  "text-favicon": [
+   "Favicon Huruf / Emoji",
+   "Buat favicon dari huruf atau emoji di atas bentuk berwarna."
+  ],
+  "color-extractor": [
+   "Pengambil Warna",
+   "Klik piksel mana pun untuk mendapatkan warnanya dalam HEX, RGB, atau HSL, dengan kaca pembesar."
+  ],
+  "image-palette": [
+   "Palet dari Gambar",
+   "Dapatkan warna utama gambar sebagai palet untuk CSS, Tailwind, atau alat desain."
+  ],
+  "image-to-ascii": [
+   "Gambar ke ASCII Art",
+   "Ubah gambar menjadi seni teks, dengan karakter biasa atau berwarna."
+  ],
+  "remove-background": [
+   "Hapus Latar Polos",
+   "Jadikan warna latar polos transparan dengan tepi yang bersih."
+  ],
+  "remove-white-background": [
+   "Hapus Latar Putih",
+   "Jadikan latar putih logo atau foto produk transparan."
+  ],
+  "green-screen-remover": [
+   "Hapus Green Screen",
+   "Hapus layar hijau atau biru dan bersihkan sisa warna di tepian."
+  ],
+  "signature-extractor": [
+   "Ekstrak Tanda Tangan",
+   "Ambil tanda tangan dari kertas sebagai PNG transparan untuk dokumen."
+  ],
+  "image-redact": [
+   "Blur & Sensor",
+   "Pikselasi, blur, atau hitamkan wajah, pelat nomor, dan data pribadi."
+  ],
+  "webcam-photo": [
+   "Foto Webcam",
+   "Ambil foto dengan webcam Anda, dengan timer dan opsi cermin."
+  ],
+  "background-generator": [
+   "Generator Latar Belakang",
+   "Buat wallpaper dan latar gradien dalam ukuran apa pun, lengkap dengan CSS-nya."
+  ],
+  "css-pattern-generator": [
+   "Generator Pola CSS",
+   "Buat garis, titik, grid, dan kotak-kotak dengan CSS murni, atau sebagai gambar."
+  ],
+  "mesh-gradient-generator": [
+   "Generator Mesh Gradient",
+   "Buat mesh gradient yang lembut dan menyatu, lengkap dengan CSS-nya."
+  ],
+  "noise-texture-generator": [
+   "Generator Tekstur Noise",
+   "Buat tekstur grain, awan, dan marmer yang mulus dengan warna pilihan Anda."
+  ],
+  "pattern-generator": [
+   "Generator Pola",
+   "Buat pola SVG mulus seperti segi enam, gelombang, dan segitiga."
+  ],
+  "placeholder-image": [
+   "Generator Gambar Placeholder",
+   "Buat gambar placeholder ukuran apa pun, sebagai PNG, JPEG, WebP, atau SVG."
+  ],
+  "photo-editor": [
+   "Editor Foto",
+   "Atur eksposur, warna, dan white balance, tambahkan filter, serta potong atau putar foto."
+  ],
+  "character-counter": [
+   "Penghitung Karakter",
+   "Hitung karakter dengan dan tanpa spasi, serta periksa batas untuk postingan, SMS, dan SEO."
+  ],
+  "line-counter": [
+   "Penghitung Baris",
+   "Hitung baris, baris kosong, dan baris terpanjang dalam teks apa pun."
+  ],
+  "paragraph-counter": [
+   "Penghitung Paragraf",
+   "Hitung paragraf, kalimat, dan kata per paragraf."
+  ],
+  "sentence-counter": [
+   "Penghitung Kalimat",
+   "Hitung kalimat, lihat panjang rata-ratanya, dan temukan kalimat yang terlalu panjang."
+  ],
+  "reading-time": [
+   "Kalkulator Waktu Baca",
+   "Perkirakan berapa lama teks dibaca dan diucapkan dengan suara keras."
+  ],
+  "text-analyzer": [
+   "Penganalisis Teks",
+   "Semua hitungan di satu tempat, dengan skor keterbacaan dan kata yang paling sering dipakai."
+  ],
+  "duplicate-word-finder": [
+   "Pencari Kata Ganda",
+   "Temukan kata ganda seperti “yang yang” dan kata yang paling sering Anda ulang."
+  ],
+  "repeated-phrase-finder": [
+   "Pencari Frasa Berulang",
+   "Temukan frasa yang Anda pakai lebih dari sekali, dari dua kata hingga kalimat utuh."
+  ],
+  "case-converter": [
+   "Pengubah Huruf Besar Kecil",
+   "Ubah teks ke huruf kalimat, huruf kecil, HURUF BESAR, Title Case, dan lainnya."
+  ],
+  "fancy-text-generator": [
+   "Generator Teks Keren",
+   "Ubah teks menjadi gaya Unicode tebal, script, gotik, gelembung, dan lainnya yang bisa ditempel di mana saja."
+  ],
+  "bold-text-generator": [
+   "Generator Teks Tebal",
+   "Buat teks tebal yang tetap tebal saat ditempel di postingan dan bio."
+  ],
+  "italic-text-generator": [
+   "Generator Teks Miring",
+   "Buat teks miring yang bisa ditempel di mana saja, bahkan di tempat yang tidak mendukung format."
+  ],
+  "cursive-text-generator": [
+   "Generator Teks Sambung",
+   "Tulis dengan huruf sambung dan huruf gotik yang bisa disalin dan ditempel."
+  ],
+  "bubble-text": [
+   "Teks Gelembung",
+   "Masukkan huruf ke dalam lingkaran dan kotak: teks ⓑⓤⓑⓑⓛⓔ untuk disalin dan ditempel."
+  ],
+  "small-caps-text": [
+   "Teks Small Caps",
+   "Tulis dengan ꜱᴍᴀʟʟ ᴄᴀᴘꜱ atau huruf superskrip mungil."
+  ],
+  "strikethrough-text": [
+   "Teks Coret",
+   "Coret atau garis bawahi teks di tempat yang tidak mendukung format."
+  ],
+  "upside-down-text": [
+   "Teks Terbalik",
+   "Balik teks menjadi terbalik, atau tulis dari belakang."
+  ],
+  "fancy-to-plain-text": [
+   "Teks Keren ke Teks Biasa",
+   "Ubah huruf Unicode tebal, sambung, gelembung, dan gaya keren lainnya kembali menjadi teks normal."
+  ],
+  "encrypt-text": [
+   "Enkripsi Teks",
+   "Kunci pesan dengan kata sandi menggunakan enkripsi AES-256."
+  ],
+  "decrypt-text": [
+   "Dekripsi Teks",
+   "Buka pesan yang dienkripsi dengan kata sandi di sini."
+  ],
+  "text-redactor": [
+   "Sensor Teks",
+   "Sembunyikan email, nomor telepon, nomor kartu, dan nama sebelum membagikan teks."
+  ],
+  "extract-emails": [
+   "Ekstrak Email",
+   "Ambil semua alamat email dari teks apa pun, tanpa duplikat."
+  ],
+  "extract-urls": [
+   "Ekstrak URL",
+   "Ambil semua tautan dari teks apa pun, atau domainnya saja."
+  ],
+  "extract-phone-numbers": [
+   "Ekstrak Nomor Telepon",
+   "Temukan nomor telepon dalam teks apa pun dan daftarkan dalam satu format."
+  ],
+  "extract-numbers": [
+   "Ekstrak Angka",
+   "Ambil angka dari teks, dengan total dan rata-rata jika diperlukan."
+  ],
+  "extract-hashtags": [
+   "Ekstrak Hashtag",
+   "Daftar semua hashtag dalam postingan atau teks, dan seberapa sering masing-masing dipakai."
+  ],
+  "extract-mentions": [
+   "Ekstrak Mention",
+   "Daftar semua @mention dalam postingan atau teks."
+  ],
+  "find-replace": [
+   "Cari & Ganti",
+   "Ganti kata atau pola dalam teks, dengan pencocokan huruf besar kecil dan kata utuh."
+  ],
+  "remove-duplicate-lines": [
+   "Hapus Baris Duplikat",
+   "Hapus baris yang berulang dan simpan salinan pertama atau terakhir."
+  ],
+  "remove-empty-lines": [
+   "Hapus Baris Kosong",
+   "Hapus baris kosong, atau sisakan satu di antara paragraf."
+  ],
+  "remove-extra-spaces": [
+   "Hapus Spasi Berlebih",
+   "Ringkas spasi ganda dan tab menjadi satu spasi."
+  ],
+  "trim-whitespace": [
+   "Pangkas Spasi",
+   "Hapus spasi dan tab di awal dan akhir setiap baris."
+  ],
+  "text-cleaner": [
+   "Pembersih Teks",
+   "Bersihkan teks yang ditempel dari PDF, Word, atau web: karakter tak terlihat, spasi aneh, dan baris kosong berlebih."
+  ],
+  "smart-quotes": [
+   "Kutip Lengkung ke Lurus",
+   "Ubah tanda kutip lengkung dan tanda pisah menjadi versi biasa, atau sebaliknya."
+  ],
+  "sort-lines": [
+   "Urutkan Baris",
+   "Urutkan baris secara alfabetis, berdasarkan angka, atau panjang."
+  ],
+  "reverse-lines": [
+   "Balik Baris",
+   "Balik urutan baris, kata dalam setiap baris, atau hurufnya."
+  ],
+  "shuffle-lines": [
+   "Acak Baris",
+   "Susun baris dalam urutan acak, untuk undian, kuis, dan daftar."
+  ],
+  "line-numbers": [
+   "Nomor Baris",
+   "Tambahkan nomor di awal setiap baris, atau hapus nomornya."
+  ],
+  "strip-html-tags": [
+   "Hapus Tag HTML",
+   "Hapus tag HTML dan pertahankan teks biasa yang mudah dibaca."
+  ],
+  "html-to-markdown": [
+   "HTML ke Markdown",
+   "Ubah HTML, termasuk tabel dan kode, menjadi Markdown yang rapi."
+  ],
+  "markdown-to-html": [
+   "Markdown ke HTML",
+   "Ubah Markdown menjadi HTML, sebagai cuplikan atau halaman lengkap."
+  ],
+  "markdown-editor": [
+   "Editor Markdown",
+   "Tulis Markdown dengan toolbar dan pratinjau langsung. Draf Anda tetap di perangkat ini."
+  ],
+  "markdown-preview": [
+   "Pratinjau Markdown",
+   "Tempel Markdown dan lihat hasil render-nya, dengan tabel dan daftar tugas."
+  ],
+  "markdown-formatter": [
+   "Formatter Markdown",
+   "Rapikan Markdown: daftar yang konsisten, tabel sejajar, dan spasi yang bersih."
+  ],
+  "markdown-toc": [
+   "Generator Daftar Isi Markdown",
+   "Buat daftar isi bertautan dari judul-judul dokumen Markdown."
+  ],
+  "markdown-link-extractor": [
+   "Ekstrak Tautan Markdown",
+   "Daftar semua tautan dan gambar dalam dokumen Markdown."
+  ],
+  "markdown-diff": [
+   "Diff Markdown",
+   "Bandingkan dua dokumen Markdown, dengan opsi mengabaikan perubahan format."
+  ],
+  "text-diff": [
+   "Diff Teks",
+   "Bandingkan dua teks dan lihat perubahannya, baris per baris dan kata per kata."
+  ],
+  "lorem-ipsum": [
+   "Generator Lorem Ipsum",
+   "Buat teks placeholder per paragraf, kalimat, kata, atau item daftar."
+  ],
+  "unit-converter": [
+   "Konverter Satuan",
+   "Konversi panjang, berat, volume, suhu, energi, tekanan, dan lainnya sekaligus."
+  ],
+  "length-converter": [
+   "Konverter Panjang",
+   "Konversi antara meter, kaki, inci, mil, dan semua satuan panjang lainnya."
+  ],
+  "area-converter": [
+   "Konverter Luas",
+   "Konversi meter persegi, kaki persegi, acre, hektare, dan lainnya."
+  ],
+  "volume-converter": [
+   "Konverter Volume",
+   "Konversi liter, galon, cangkir, ons cairan, dan satuan kubik."
+  ],
+  "weight-converter": [
+   "Konverter Berat",
+   "Konversi kilogram, pon, ons, stone, dan ton."
+  ],
+  "speed-converter": [
+   "Konverter Kecepatan",
+   "Konversi km/jam, mph, knot, meter per detik, dan Mach."
+  ],
+  "temperature-converter": [
+   "Konverter Suhu",
+   "Konversi Celsius, Fahrenheit, Kelvin, dan Rankine."
+  ],
+  "bytes-converter": [
+   "Konverter Byte",
+   "Konversi byte, KB, MB, GB, TB, dan versi berbasis 1024: KiB, MiB, GiB."
+  ],
+  "add-days": [
+   "Tambah / Kurangi Hari",
+   "Temukan tanggal sekian hari, hari kerja, minggu, bulan, atau tahun dari sekarang."
+  ],
+  "age-calculator": [
+   "Kalkulator Umur",
+   "Hitung umur tepat dalam tahun, bulan, dan hari, serta sisa hari hingga ulang tahun berikutnya."
+  ],
+  "date-difference": [
+   "Selisih Tanggal",
+   "Hitung hari, minggu, bulan, dan tahun di antara dua tanggal."
+  ],
+  "working-days": [
+   "Kalkulator Hari Kerja",
+   "Hitung hari kerja di antara dua tanggal, tanpa akhir pekan dan hari libur Anda."
+  ],
+  "duration-calculator": [
+   "Kalkulator Durasi",
+   "Temukan selisih waktu antara dua tanggal dan jam dalam hari, jam, dan menit."
+  ],
+  "time-calculator": [
+   "Kalkulator Waktu",
+   "Tambah dan kurangi jam, menit, dan detik, seperti 1:45 + 2h 30m."
+  ],
+  "week-number": [
+   "Nomor Minggu",
+   "Temukan nomor minggu ISO untuk tanggal apa pun, beserta rentang tanggal minggu tersebut."
+  ],
+  "iso-8601-formatter": [
+   "Formatter ISO 8601",
+   "Tulis tanggal dan waktu dalam format ISO 8601, RFC 2822, minggu, ordinal, dan Unix."
+  ],
+  "relative-time": [
+   "Waktu Relatif",
+   "Ubah tanggal menjadi “3 hari lalu” atau “2 jam lagi”, dalam beberapa bahasa."
+  ],
+  "average-calculator": [
+   "Kalkulator Rata-rata",
+   "Temukan mean, median, modus, jangkauan, dan simpangan baku dari daftar angka."
+  ],
+  "weighted-average": [
+   "Rata-rata Tertimbang",
+   "Hitung rata-rata nilai dengan bobot berbeda, seperti nilai rapor berbobot."
+  ],
+  "exponent-calculator": [
+   "Kalkulator Pangkat & Akar",
+   "Pangkatkan angka berapa pun atau hitung akar apa pun, dengan hasil besar yang presisi."
+  ],
+  "factorial-calculator": [
+   "Kalkulator Faktorial",
+   "Hitung n! secara presisi, bahkan untuk angka ribuan."
+  ],
+  "fraction-calculator": [
+   "Kalkulator Pecahan",
+   "Tambah, kurangi, kali, dan bagi pecahan biasa dan pecahan campuran."
+  ],
+  "gcd-lcm": [
+   "Kalkulator FPB & KPK",
+   "Temukan faktor persekutuan terbesar dan kelipatan persekutuan terkecil, beserta faktor primanya."
+  ],
+  "logarithm-calculator": [
+   "Kalkulator Logaritma",
+   "Hitung logaritma basis 10, e, 2, atau basis apa pun."
+  ],
+  "modulo-calculator": [
+   "Kalkulator Modulo",
+   "Hitung a mod n, termasuk perbedaan hasil angka negatif di berbagai bahasa pemrograman."
+  ],
+  "percentage-calculator": [
+   "Kalkulator Persentase",
+   "Jawab semua soal persentase: X% dari Y, X sebagai persen dari Y, dan lainnya."
+  ],
+  "percentage-change": [
+   "Perubahan Persentase",
+   "Temukan persentase kenaikan atau penurunan di antara dua nilai."
+  ],
+  "prime-checker": [
+   "Cek Bilangan Prima",
+   "Periksa apakah suatu angka prima dan lihat faktor primanya, hingga 40 digit."
+  ],
+  "proportion-calculator": [
+   "Kalkulator Proporsi",
+   "Selesaikan A : B = C : x untuk mencari nilai yang hilang."
+  ],
+  "quadratic-solver": [
+   "Penyelesai Persamaan Kuadrat",
+   "Selesaikan ax² + bx + c = 0, dengan akar real atau kompleks serta titik puncaknya."
+  ],
+  "ratio-calculator": [
+   "Kalkulator Rasio",
+   "Sederhanakan rasio dan skalakan ke nilai baru."
+  ],
+  "roman-numerals": [
+   "Konverter Angka Romawi",
+   "Ubah angka ke angka Romawi dan sebaliknya, dengan setiap langkah ditampilkan."
+  ],
+  "number-to-words": [
+   "Angka ke Kata",
+   "Tulis angka apa pun dalam kata bahasa Inggris, sebagai bilangan pokok atau bertingkat, gaya million atau lakh."
+  ],
+  "amount-in-words": [
+   "Terbilang (Penulisan Cek)",
+   "Tulis jumlah uang dalam kata untuk cek, dalam berbagai mata uang."
+  ],
+  "emi-calculator": [
+   "Kalkulator Cicilan (EMI)",
+   "Hitung cicilan bulanan, total bunga, dan sisa pinjaman per tahun."
+  ],
+  "loan-calculator": [
+   "Kalkulator Pinjaman",
+   "Lihat cicilan bulanan dan total bunga pinjaman, serta penghematan dari pembayaran tambahan."
+  ],
+  "mortgage-calculator": [
+   "Kalkulator KPR",
+   "Perkirakan biaya bulanan penuh kredit rumah, termasuk pajak, asuransi, dan PMI."
+  ],
+  "compound-interest": [
+   "Bunga Majemuk",
+   "Lihat pertumbuhan tabungan dengan bunga majemuk dan setoran bulanan."
+  ],
+  "simple-interest": [
+   "Bunga Sederhana",
+   "Hitung bunga sederhana dan jumlah totalnya."
+  ],
+  "sip-calculator": [
+   "Kalkulator SIP",
+   "Perkirakan hasil investasi bulanan rutin (SIP), dengan opsi kenaikan setoran tahunan."
+  ],
+  "cagr-calculator": [
+   "Kalkulator CAGR",
+   "Temukan tingkat pertumbuhan tahunan majemuk di antara dua nilai."
+  ],
+  "inflation-calculator": [
+   "Kalkulator Inflasi",
+   "Lihat berapa harga di masa depan, atau berapa nilai jumlah uang di masa depan saat ini."
+  ],
+  "roi-calculator": [
+   "Kalkulator ROI",
+   "Hitung imbal hasil investasi, secara total dan per tahun."
+  ],
+  "rule-of-72": [
+   "Aturan 72",
+   "Perkirakan berapa lama uang berlipat ganda pada imbal hasil tertentu, atau imbal hasil yang Anda butuhkan."
+  ],
+  "savings-goal": [
+   "Kalkulator Target Tabungan",
+   "Temukan berapa yang perlu ditabung setiap bulan untuk mencapai target pada tanggal tertentu."
+  ],
+  "salary-calculator": [
+   "Gaji per Jam ↔ Tahunan",
+   "Konversi gaji antara per jam, harian, mingguan, bulanan, dan tahunan."
+  ],
+  "discount-calculator": [
+   "Kalkulator Diskon",
+   "Temukan harga setelah diskon dan berapa yang Anda hemat, dengan diskon bertingkat dan pajak."
+  ],
+  "tip-calculator": [
+   "Kalkulator Tip",
+   "Hitung tip dan bagi tagihan di antara beberapa orang."
+  ],
+  "split-bill": [
+   "Kalkulator Patungan",
+   "Bagi tagihan sesuai pesanan masing-masing, dengan pajak, tip, dan hidangan bersama dibagi secara adil."
+  ],
+  "unit-price": [
+   "Perbandingan Harga Satuan",
+   "Bandingkan harga per gram, liter, atau item untuk menemukan penawaran terbaik."
+  ],
+  "vat-calculator": [
+   "PPN / GST / Pajak Penjualan",
+   "Tambahkan pajak ke harga atau keluarkan dari total."
+  ],
+  "freelance-rate-calculator": [
+   "Kalkulator Tarif Freelance",
+   "Temukan tarif per jam dan per hari yang Anda butuhkan untuk penghasilan yang diinginkan."
+  ],
+  "electricity-cost-calculator": [
+   "Kalkulator Biaya Listrik",
+   "Hitung biaya listrik perangkat per hari, bulan, dan tahun."
+  ],
+  "fuel-cost-calculator": [
+   "Kalkulator Biaya BBM",
+   "Perkirakan biaya bahan bakar perjalanan dalam km atau mil."
+  ],
+  "bmi-calculator": [
+   "Kalkulator BMI",
+   "Hitung indeks massa tubuh dalam satuan metrik atau AS, dengan rentang berat badan sehat."
+  ],
+  "calorie-calculator": [
+   "Kalkulator Kalori (TDEE)",
+   "Perkirakan kalori yang Anda bakar setiap hari dan target untuk menurunkan atau menaikkan berat badan."
+  ],
+  "pace-calculator": [
+   "Kalkulator Pace Lari",
+   "Temukan pace Anda per km dan mil, serta prediksi waktu dari 5K hingga maraton."
+  ],
+  "resolution-calculator": [
+   "Kalkulator Resolusi",
+   "Temukan rasio aspek, megapiksel, ukuran cetak, dan kerapatan piksel dari suatu resolusi."
+  ],
+  "qr-generator": [
+   "Generator Kode QR",
+   "Buat kode QR untuk tautan, teks, email, telepon, SMS, dan lokasi, dengan warna dan logo Anda."
+  ],
+  "vcard-qr": [
+   "Kode QR Kontak (vCard)",
+   "Ubah detail kontak menjadi kode QR yang langsung tersimpan ke kontak ponsel."
+  ],
+  "wifi-qr": [
+   "Kode QR Wi-Fi",
+   "Buat kode QR yang bisa dipindai tamu untuk terhubung ke Wi-Fi Anda, dan cetak kartunya."
+  ],
+  "qr-scanner": [
+   "Pemindai Kode QR",
+   "Pindai kode QR dengan kamera atau dari foto maupun screenshot."
+  ],
+  "barcode-generator": [
+   "Generator Barcode",
+   "Buat barcode Code 128, EAN, UPC, Code 39, ITF-14, dan ISBN sebagai PNG atau SVG."
+  ],
+  "ean-barcode": [
+   "Barcode EAN-13",
+   "Buat barcode produk EAN-13, dengan check digit yang dihitung otomatis."
+  ],
+  "upc-barcode": [
+   "Barcode UPC-A",
+   "Buat barcode produk UPC-A untuk AS dan Kanada, dengan check digit yang ditambahkan otomatis."
+  ],
+  "timer": [
+   "Timer Hitung Mundur",
+   "Timer dengan preset, alarm, dan notifikasi saat waktu habis."
+  ],
+  "countdown-timer": [
+   "Hitung Mundur",
+   "Hitung mundur hari, jam, dan menit menuju tanggal atau acara apa pun."
+  ],
+  "stopwatch": [
+   "Stopwatch",
+   "Stopwatch presisi dengan lap, split tercepat dan terlama, serta pintasan keyboard."
+  ],
+  "pomodoro-timer": [
+   "Timer Pomodoro",
+   "Fokus dalam sesi berwaktu dengan istirahat pendek dan panjang, serta alarm di antaranya."
+  ],
+  "world-clock": [
+   "Jam Dunia",
+   "Lihat waktu di berbagai kota di dunia, beserta siang atau malamnya sekilas."
+  ],
+  "timezone-converter": [
+   "Konverter Zona Waktu",
+   "Konversi waktu antar zona waktu dan temukan jam rapat yang cocok untuk semua."
+  ],
+  "metronome": [
+   "Metronom",
+   "Metronom stabil dengan tap tempo, aksen, dan subdivisi."
+  ],
+  "noise-generator": [
+   "White / Pink / Brown Noise",
+   "Putar white, pink, atau brown noise untuk fokus atau tidur, dengan timer tidur."
+  ],
+  "tone-generator": [
+   "Generator Nada",
+   "Putar nada pada frekuensi apa pun, dengan not musik dan bentuk gelombang."
+  ],
+  "dice-roller": [
+   "Lempar Dadu & Koin",
+   "Lempar dadu apa pun dengan notasi seperti 2d6+3, atau lempar koin."
+  ],
+  "random-number": [
+   "Generator Angka Acak",
+   "Ambil angka acak dalam rentang apa pun, dengan atau tanpa pengulangan."
+  ],
+  "random-picker": [
+   "Pemilih Acak",
+   "Pilih pemenang dari daftar, bagi orang ke dalam tim, atau acak daftar."
+  ],
+  "random-name": [
+   "Generator Nama Acak",
+   "Buat nama depan dan belakang acak dari berbagai budaya."
+  ],
+  "random-color": [
+   "Generator Warna Acak",
+   "Buat warna dan palet acak, lalu kunci yang Anda suka."
+  ],
+  "scientific-calculator": [
+   "Kalkulator Ilmiah",
+   "Kalkulator ilmiah dengan trigonometri, logaritma, pangkat, dan riwayat."
+  ],
+  "scientific-calculator-pro": [
+   "Kalkulator Ilmiah Pro",
+   "Kalkulator ilmiah lengkap: trigonometri invers dan hiperbolik, memori, konstanta, format angka, dan riwayat."
+  ],
+  "csv-analyzer": [
+   "Penganalisis CSV",
+   "Profil setiap kolom: tipe, nilai kosong, jumlah nilai unik, rentang, dan outlier."
+  ],
+  "csv-chart": [
+   "Grafik CSV",
+   "Ubah data CSV menjadi grafik kolom, batang, garis, atau sebar, dan simpan sebagai PNG atau SVG."
+  ],
+  "csv-studio": [
+   "CSV Studio",
+   "Edit CSV dalam grid ala spreadsheet: ubah sel, ganti nama dan urutkan kolom, tambah atau hapus baris."
+  ],
+  "csv-cleaner": [
+   "Pembersih CSV",
+   "Pangkas spasi, hapus baris dan kolom kosong, perbaiki angka, dan rapikan nama kolom."
+  ],
+  "csv-duplicates": [
+   "Pencari Baris Duplikat",
+   "Temukan dan hapus baris duplikat, dengan membandingkan seluruh baris atau kolom pilihan Anda."
+  ],
+  "csv-missing": [
+   "Penganalisis Nilai Kosong",
+   "Lihat berapa banyak nilai yang kosong di setiap kolom, lalu isi atau hapus."
+  ],
+  "csv-sort-filter": [
+   "Urutkan & Filter Data",
+   "Urutkan berdasarkan beberapa kolom dan simpan hanya baris yang cocok dengan filter Anda."
+  ],
+  "csv-split-column": [
+   "Pemisah Kolom",
+   "Pecah satu kolom menjadi beberapa, seperti nama lengkap menjadi nama depan dan belakang."
+  ],
+  "csv-merge-columns": [
+   "Penggabung Kolom",
+   "Gabungkan beberapa kolom menjadi satu dengan pemisah atau template."
+  ],
+  "csv-formatter": [
+   "Formatter CSV",
+   "Tulis ulang CSV dengan tanda kutip dan akhir baris yang konsisten, atau sebagai tabel rata atau Markdown."
+  ],
+  "csv-delimiter-converter": [
+   "Konverter Pemisah CSV",
+   "Ganti pemisah antara koma, titik koma, tab, dan pipe."
+  ],
+  "csv-to-tsv": [
+   "CSV ke TSV",
+   "Ubah nilai yang dipisahkan koma menjadi nilai yang dipisahkan tab."
+  ],
+  "tsv-to-csv": [
+   "TSV ke CSV",
+   "Ubah nilai yang dipisahkan tab, atau sel yang disalin dari spreadsheet, menjadi CSV."
+  ],
+  "statistics-calculator": [
+   "Kalkulator Statistik",
+   "Mean, median, modus, kuartil, simpangan baku, kemencengan, interval kepercayaan, dan outlier."
+  ],
+  "standard-deviation": [
+   "Kalkulator Simpangan Baku",
+   "Hitung simpangan baku dan varians sampel atau populasi, langkah demi langkah."
+  ],
+  "percentile-calculator": [
+   "Kalkulator Persentil",
+   "Temukan persentil apa pun dari daftar angka, atau peringkat persentil suatu nilai."
+  ],
+  "camel-case": [
+   "camelCase",
+   "Ubah nama dan frasa ke camelCase, satu per baris."
+  ],
+  "pascal-case": [
+   "PascalCase",
+   "Ubah nama dan frasa ke PascalCase untuk class dan type."
+  ],
+  "snake-case": [
+   "snake_case",
+   "Ubah nama dan frasa ke snake_case."
+  ],
+  "constant-case": [
+   "CONSTANT_CASE",
+   "Ubah nama ke CONSTANT_CASE untuk konstanta dan environment variable."
+  ],
+  "kebab-case": [
+   "kebab-case",
+   "Ubah nama dan frasa ke kebab-case untuk URL dan CSS."
+  ],
+  "dot-case": [
+   "dot.case",
+   "Ubah nama ke dot.case untuk key konfigurasi."
+  ],
+  "path-case": [
+   "path/case",
+   "Ubah nama ke path/case untuk path file dan route."
+  ],
+  "title-case": [
+   "Title Case",
+   "Kapitalisasi judul dengan benar, dengan kata pendek dan akronim tetap tepat."
+  ],
+  "sentence-case": [
+   "Huruf kalimat",
+   "Perbaiki teks yang ditulis dengan huruf kapital: huruf kecil dengan kapital di awal setiap kalimat."
+  ],
+  "uppercase": [
+   "HURUF BESAR",
+   "Ubah teks menjadi huruf kapital semua."
+  ],
+  "lowercase": [
+   "huruf kecil",
+   "Ubah teks menjadi huruf kecil semua."
+  ],
+  "slug-generator": [
+   "Generator Slug",
+   "Ubah judul menjadi slug URL yang bersih, tanpa aksen dan simbol."
+  ],
+  "ascii-converter": [
+   "Teks ⇄ Kode ASCII",
+   "Ubah teks ke kode karakter dalam desimal atau hex, dan sebaliknya."
+  ],
+  "binary-converter": [
+   "Teks ⇄ Biner",
+   "Ubah teks ke byte biner dan sebaliknya, dengan dukungan Unicode penuh."
+  ],
+  "octal-converter": [
+   "Teks ⇄ Oktal",
+   "Ubah teks ke byte oktal dan sebaliknya."
+  ],
+  "hex-encoder": [
+   "Hex Encoder",
+   "Ubah teks ke byte heksadesimal, dengan pemisah pilihan Anda."
+  ],
+  "hex-decoder": [
+   "Hex Decoder",
+   "Ubah byte heksadesimal kembali menjadi teks yang bisa dibaca."
+  ],
+  "base32-encoder": [
+   "Encode / Decode Base32",
+   "Encode teks sebagai Base32 (RFC 4648) atau decode kembali."
+  ],
+  "code-point-converter": [
+   "Teks ⇄ Code Point Unicode",
+   "Tampilkan code point U+ setiap karakter, atau ubah code point menjadi teks."
+  ],
+  "unicode-converter": [
+   "Konverter Escape Unicode",
+   "Escape dan unescape Unicode untuk JavaScript, JSON, Python, CSS, atau HTML."
+  ],
+  "html-entities": [
+   "HTML Encoder",
+   "Escape teks agar aman dipakai di HTML, dengan entitas bernama atau numerik."
+  ],
+  "html-decode": [
+   "HTML Decoder",
+   "Ubah entitas HTML seperti &amp; dan &eacute; kembali menjadi karakter."
+  ],
+  "rot13": [
+   "ROT13",
+   "Encode atau decode teks ROT13 dan ROT47."
+  ],
+  "morse-code": [
+   "Penerjemah Kode Morse",
+   "Terjemahkan teks ke kode Morse dan sebaliknya, dengan arah terjemahan yang terdeteksi otomatis."
+  ],
+  "regex-escape": [
+   "Escape Regex",
+   "Escape karakter khusus agar teks cocok secara harfiah dalam regular expression."
+  ],
+  "json-escape": [
+   "Escape JSON",
+   "Escape teks untuk dipakai di dalam string JSON."
+  ],
+  "json-unescape": [
+   "Unescape JSON",
+   "Ubah string JSON yang di-escape kembali menjadi teks biasa."
+  ],
+  "json-minifier": [
+   "Minifier JSON",
+   "Hapus semua spasi dari JSON agar ukurannya sekecil mungkin."
+  ],
+  "json-sort-keys": [
+   "Urutkan Key JSON",
+   "Urutkan key setiap objek JSON secara alfabetis."
+  ],
+  "json-flatten": [
+   "Ratakan JSON",
+   "Ratakan JSON bertingkat menjadi key satu level seperti user.address.city."
+  ],
+  "json-unflatten": [
+   "Unflatten JSON",
+   "Bangun ulang JSON bertingkat dari key bertitik seperti user.address.city."
+  ],
+  "json-validator": [
+   "Validator JSON",
+   "Periksa apakah JSON valid dan lihat lokasi persis setiap kesalahan."
+  ],
+  "json-to-typescript": [
+   "JSON ke TypeScript",
+   "Buat interface atau type TypeScript dari contoh JSON."
+  ],
+  "json-schema": [
+   "Generator JSON Schema",
+   "Buat JSON Schema dari contoh JSON, lengkap dengan key wajib dan format."
+  ],
+  "yaml-json": [
+   "YAML ⇄ JSON",
+   "Ubah YAML ke JSON atau JSON ke YAML."
+  ],
+  "json-to-sql": [
+   "JSON ke SQL INSERT",
+   "Ubah record JSON menjadi pernyataan SQL INSERT, dengan opsi CREATE TABLE."
+  ],
+  "csv-to-sql": [
+   "CSV ke SQL INSERT",
+   "Ubah file CSV menjadi pernyataan SQL INSERT, dengan tipe kolom yang terdeteksi otomatis."
+  ],
+  "sql-in-clause": [
+   "Generator Klausa SQL IN",
+   "Ubah daftar nilai menjadi klausa SQL IN (...)."
+  ],
+  "css-formatter": [
+   "Formatter CSS",
+   "Format CSS yang di-minify atau berantakan menjadi aturan yang rapi dan mudah dibaca."
+  ],
+  "css-minifier": [
+   "Minifier CSS",
+   "Perkecil CSS dengan menghapus komentar dan spasi secara aman."
+  ],
+  "html-formatter": [
+   "Formatter HTML",
+   "Beri indentasi dan rapikan HTML agar strukturnya mudah dibaca."
+  ],
+  "html-minifier": [
+   "Minifier HTML",
+   "Perkecil HTML dengan menghapus komentar dan spasi berlebih."
+  ],
+  "xml-formatter": [
+   "Formatter XML",
+   "Beri indentasi XML agar mudah dibaca, setelah memeriksa bahwa XML-nya well-formed."
+  ],
+  "xml-validator": [
+   "Validator XML",
+   "Periksa apakah XML well-formed dan temukan baris tempat kesalahan terjadi."
+  ],
+  "yaml-formatter": [
+   "Formatter YAML",
+   "Atur ulang indentasi dan rapikan YAML dengan komentar tetap utuh."
+  ],
+  "sql-formatter": [
+   "Formatter SQL",
+   "Format query SQL untuk PostgreSQL, MySQL, SQL Server, dan lainnya."
+  ],
+  "sql-minifier": [
+   "Minifier SQL",
+   "Ringkas SQL ke baris sesedikit mungkin, tanpa mengubah string."
+  ],
+  "uuid-generator": [
+   "Generator UUID",
+   "Buat UUID (v4 acak atau v7 berurutan waktu) dalam jumlah banyak."
+  ],
+  "nanoid-generator": [
+   "Generator Nano ID",
+   "Buat ID unik yang pendek dan aman untuk URL, dengan panjang dan alfabet pilihan Anda."
+  ],
+  "random-string": [
+   "Generator String Acak",
+   "Buat string acak dengan karakter dan panjang pilihan Anda."
+  ],
+  "secret-generator": [
+   "Generator Secret Key",
+   "Buat secret key yang kuat untuk JWT, sesi, dan token API."
+  ],
+  "rsa-key-generator": [
+   "Generator Kunci RSA",
+   "Buat pasangan kunci RSA (2048–4096 bit) sebagai PEM atau JWK."
+  ],
+  "ssh-key-generator": [
+   "Generator Kunci SSH",
+   "Buat kunci SSH Ed25519 atau RSA dalam format OpenSSH."
+  ],
+  "key-pair-generator": [
+   "Generator Pasangan Kunci",
+   "Buat pasangan kunci ECDSA, Ed25519, atau RSA sebagai PEM atau JWK."
+  ],
+  "jwt-generator": [
+   "Generator / Penanda Tangan JWT",
+   "Buat dan tanda tangani JWT dengan HS256, RS256, atau ES256, serta verifikasi tanda tangan."
+  ],
+  "totp-generator": [
+   "Generator Kode 2FA (TOTP)",
+   "Tampilkan kode 2FA langsung dari secret, serta buat secret uji dan tautan penyiapan."
+  ],
+  "file-hash": [
+   "Hash / Checksum File",
+   "Dapatkan checksum MD5, SHA-1, SHA-256, dan SHA-512 dari file dan bandingkan."
+  ],
+  "hash-generator": [
+   "Generator Hash",
+   "Hash teks dengan MD5, SHA-1, SHA-256, SHA-512, CRC32, atau HMAC."
+  ],
+  "jwt-decoder": [
+   "JWT Decoder",
+   "Decode JWT untuk membaca header, klaim, dan masa berlakunya."
+  ],
+  "regex-tester": [
+   "Penguji Regex",
+   "Uji regular expression dengan sorotan langsung, grup, dan fitur ganti."
+  ],
+  "regex-library": [
+   "Pola Regex",
+   "Regular expression siap pakai dan teruji untuk email, URL, tanggal, IP, dan lainnya."
+  ],
+  "regex-match-extractor": [
+   "Ekstrak Kecocokan Regex",
+   "Ambil semua kecocokan regular expression dari teks."
+  ],
+  "regex-splitter": [
+   "Pemisah Regex",
+   "Pecah teks menjadi baris-baris dengan regular expression sebagai pemisah."
+  ],
+  "url-parser": [
+   "Parser URL",
+   "Uraikan URL menjadi protokol, host, path, parameter query, dan fragmen."
+  ],
+  "query-string-parser": [
+   "Parser Query String",
+   "Ubah query string URL menjadi JSON yang mudah dibaca."
+  ],
+  "query-string-builder": [
+   "Pembuat Query String",
+   "Buat URL dengan parameter query yang di-encode dengan benar."
+  ],
+  "url-cleaner": [
+   "Pembersih URL",
+   "Hapus parameter pelacakan seperti utm_, fbclid, dan gclid dari tautan."
+  ],
+  "utm-cleaner": [
+   "Pembersih UTM",
+   "Hapus hanya parameter utm_ dari tautan."
+  ],
+  "utm-builder": [
+   "Pembuat Tautan UTM",
+   "Buat tautan pelacakan kampanye dengan utm_source, utm_medium, dan utm_campaign."
+  ],
+  "github-url-parser": [
+   "Parser URL GitHub",
+   "Dapatkan owner, repo, branch, dan path dari URL GitHub mana pun, plus tautan clone dan raw."
+  ],
+  "ip-converter": [
+   "Konverter Alamat IP",
+   "Ubah alamat IPv4 ke bentuk integer, hex, biner, dan IPv6."
+  ],
+  "subnet-calculator": [
+   "Kalkulator Subnet / CIDR",
+   "Dapatkan network, mask, broadcast, dan rentang host suatu subnet."
+  ],
+  "cidr-splitter": [
+   "Pemecah Subnet",
+   "Pecah jaringan menjadi subnet-subnet lebih kecil yang sama besar."
+  ],
+  "ip-range-to-cidr": [
+   "Rentang IP ke CIDR",
+   "Ubah rentang IP awal–akhir menjadi daftar blok CIDR sesedikit mungkin."
+  ],
+  "ipv6-calculator": [
+   "Kalkulator IPv6",
+   "Perluas, ringkas, dan analisis alamat dan prefiks IPv6."
+  ],
+  "timestamp-converter": [
+   "Konverter Timestamp",
+   "Konversi antara timestamp Unix, ISO 8601, dan tanggal di zona waktu apa pun."
+  ],
+  "unix-timestamp": [
+   "Timestamp Unix",
+   "Lihat timestamp Unix saat ini secara langsung dan ubah timestamp apa pun menjadi tanggal."
+  ],
+  "cron-helper": [
+   "Bantuan Ekspresi Cron",
+   "Jelaskan ekspresi cron dalam bahasa Inggris sederhana dan tampilkan jadwal eksekusi berikutnya."
+  ],
+  "semver-parser": [
+   "Parser SemVer",
+   "Pecah nomor versi menjadi major, minor, patch, pre-release, dan build."
+  ],
+  "semver-calculator": [
+   "Kalkulator SemVer",
+   "Urutkan versi, cocokkan dengan rentang seperti ^1.2, dan lihat versi berikutnya."
+  ],
+  "curl-generator": [
+   "Generator cURL",
+   "Buat perintah cURL dari formulir: method, URL, header, auth, dan body."
+  ],
+  "fetch-generator": [
+   "Generator Kode fetch()",
+   "Buat kode JavaScript fetch() untuk request HTTP."
+  ],
+  "axios-generator": [
+   "Generator Kode Axios",
+   "Buat kode Axios untuk request HTTP."
+  ],
+  "httpie-generator": [
+   "Generator Perintah HTTPie",
+   "Buat perintah HTTPie untuk request HTTP."
+  ],
+  "curl-converter": [
+   "Konverter cURL",
+   "Ubah perintah cURL menjadi kode fetch, Axios, Python requests, atau HTTPie."
+  ],
+  "http-client": [
+   "HTTP Client",
+   "Kirim request HTTP dari browser Anda dan periksa respons-nya."
+  ],
+  "html-playground": [
+   "Playground HTML / CSS / JS",
+   "Tulis HTML, CSS, dan JavaScript dengan pratinjau langsung dalam sandbox dan konsol."
+  ],
+  "javascript-playground": [
+   "Playground JavaScript",
+   "Jalankan JavaScript di sandbox yang aman dan lihat output konsol."
+  ],
+  "json-viewer": [
+   "Penampil JSON",
+   "Jelajahi JSON sebagai pohon yang bisa diciutkan, dengan pencarian dan path yang bisa disalin."
+  ],
+  "json-studio": [
+   "JSON Studio",
+   "Edit, format, minify, urutkan, jelajahi, dan query JSON di satu tempat."
+  ],
+  "json-diff": [
+   "Diff JSON",
+   "Bandingkan dua dokumen JSON dan lihat setiap nilai yang ditambahkan, dihapus, dan diubah."
+  ],
+  "json-path": [
+   "Penguji JSONPath",
+   "Uji ekspresi JSONPath, termasuk filter, pada JSON Anda."
+  ],
+  "diff-checker": [
+   "Pemeriksa Perbedaan",
+   "Bandingkan dua teks berdampingan dan lihat baris serta kata yang berubah."
+  ],
+  "mock-data-generator": [
+   "Generator Data Dummy",
+   "Buat record palsu yang realistis sebagai JSON, CSV, atau SQL."
+  ],
+  "mock-json": [
+   "Generator JSON Dummy",
+   "Buat data JSON palsu dengan kolom pilihan Anda."
+  ],
+  "mock-csv": [
+   "Generator CSV Dummy",
+   "Buat file CSV palsu dengan kolom pilihan Anda."
+  ],
+  "sql-insert-generator": [
+   "Generator SQL INSERT",
+   "Ubah baris yang ditempel dari spreadsheet, CSV, atau JSON menjadi pernyataan SQL INSERT."
+  ],
+  "hex-viewer": [
+   "Hex Viewer",
+   "Lihat byte file apa pun sebagai hex dan ASCII, dan deteksi jenis aslinya."
+  ],
+  "keyboard-tester": [
+   "Pemeriksa Keyboard",
+   "Lihat key, code, dan keyCode setiap tombol yang Anda tekan, dan uji keyboard Anda."
+  ],
+  "browser-info": [
+   "Info Browser",
+   "Lihat browser, layar, preferensi, perangkat keras, dan fitur yang didukung."
+  ],
+  "user-agent": [
+   "Pemeriksa User-Agent",
+   "Baca browser, sistem, dan perangkat dari string user-agent apa pun."
+  ],
+  "chmod-calculator": [
+   "Kalkulator chmod",
+   "Konversi izin Unix antara kotak centang, oktal (755), dan notasi rwx."
+  ],
+  "number-base-converter": [
+   "Konverter Basis Bilangan",
+   "Konversi angka antara desimal, hex, oktal, biner, dan basis 36."
+  ],
+  "unicode-inspector": [
+   "Pemeriksa Karakter Unicode",
+   "Lihat code point, kategori, dan byte UTF-8 setiap karakter."
+  ],
+  "whitespace-visualizer": [
+   "Visualisasi Whitespace",
+   "Tampilkan spasi, tab, akhir baris, dan karakter tak terlihat dalam teks."
+  ],
+  "git-branch-name": [
+   "Generator Nama Branch Git",
+   "Ubah judul tugas menjadi nama branch git yang bersih."
+  ],
+  "conventional-commit": [
+   "Pembuat Conventional Commit",
+   "Tulis pesan commit dalam format Conventional Commits."
+  ],
+  "gitignore-generator": [
+   "Generator Gitignore",
+   "Buat .gitignore dari template untuk bahasa, framework, dan editor."
+  ],
+  "git-commands": [
+   "Referensi Perintah Git",
+   "Cari perintah git sehari-hari dengan penjelasan sederhana."
+  ],
+  "http-status": [
+   "Kode Status HTTP",
+   "Cari arti setiap kode status HTTP."
+  ],
+  "http-headers-reference": [
+   "Referensi Header HTTP",
+   "Cari header HTTP umum beserta contohnya, termasuk header CORS dan keamanan."
+  ],
+  "mime-lookup": [
+   "Pencarian Tipe MIME",
+   "Temukan tipe MIME untuk ekstensi file, atau ekstensi untuk suatu tipe."
+  ],
+  "ascii-table": [
+   "Tabel ASCII",
+   "Seluruh 128 kode ASCII dalam desimal, hex, oktal, dan biner."
+  ],
+  "base64": [
+   "Base64 Encoder",
+   "Ubah teks Unicode menjadi string Base64."
+  ],
+  "base64-decode": [
+   "Base64 Decoder",
+   "Decode Base64 menjadi teks UTF-8 yang bisa dibaca."
+  ],
+  "url-encoder": [
+   "URL Encoder",
+   "Percent-encode teks untuk dipakai dalam komponen URL."
+  ],
+  "url-decoder": [
+   "URL Decoder",
+   "Ubah teks percent-encoded kembali menjadi karakter yang bisa dibaca."
+  ],
+  "color-tools": [
+   "Pemilih Warna",
+   "Pilih warna dan konversi antara HEX, RGB, HSL, HSV, HWB, CMYK, Lab, dan OKLCH, dengan tint dan shade."
+  ],
+  "palette-generator": [
+   "Generator Palet",
+   "Buat palet warna dari harmoni warna atau skala 50–950, kunci warna yang Anda suka, dan ekspor ke CSS atau Tailwind."
+  ],
+  "contrast-checker": [
+   "Pemeriksa Kontras",
+   "Periksa warna teks dan latar terhadap WCAG AA dan AAA, dan dapatkan warna terdekat yang lolos."
+  ],
+  "gradient-generator": [
+   "Generator Gradien",
+   "Desain gradien CSS linear, radial, dan conic dengan titik warna sebanyak apa pun, dan simpan sebagai gambar."
+  ],
+  "css-shadow": [
+   "Generator Bayangan",
+   "Susun box shadow dengan offset, blur, spread, dan warna, mulai dari preset, lalu salin CSS-nya."
+  ],
+  "border-radius": [
+   "Border Radius",
+   "Bulatkan setiap sudut secara terpisah, atau gunakan delapan nilai untuk bentuk organik, lalu salin CSS border-radius."
+  ],
+  "css-blob-generator": [
+   "Generator Blob CSS",
+   "Buat bentuk blob organik dengan border-radius CSS murni, dan animasikan antarbentuk jika mau."
+  ],
+  "css-button-generator": [
+   "Generator Tombol CSS",
+   "Atur gaya tombol dengan warna, padding, sudut, border, dan efek hover, lalu salin HTML dan CSS-nya."
+  ],
+  "css-noise-generator": [
+   "Generator Noise CSS",
+   "Tambahkan noise film grain ke latar warna atau gradien dengan filter SVG mungil, tanpa file gambar."
+  ],
+  "glassmorphism-generator": [
+   "Generator Glassmorphism",
+   "Buat kartu kaca buram dengan backdrop blur, rona, dan border, dengan pratinjau di atas latar penuh warna."
+  ],
+  "neumorphism-generator": [
+   "Generator Neumorphism",
+   "Buat bentuk UI lembut yang timbul dengan pasangan bayangan terang dan gelap: datar, cekung, cembung, atau tertekan."
+  ],
+  "neo-brutalism-generator": [
+   "Generator Neo-Brutalism",
+   "Border tebal, bayangan offset tegas, dan warna datar untuk kartu dan tombol, dengan efek tekan yang terasa nyata."
+  ],
+  "text-shadow-generator": [
+   "Generator Bayangan Teks",
+   "Susun bayangan teks untuk efek neon, 3D, outline, dan retro, lalu salin CSS-nya."
+  ],
+  "type-scale": [
+   "Skala Tipografi",
+   "Buat skala tipografi modular dari ukuran dasar dan rasio, tetap atau fluid, dengan pratinjau langsung dan token CSS."
+  ],
+  "clamp-generator": [
+   "Generator CSS clamp()",
+   "Buat nilai CSS clamp() fluid yang membesar dari minimum ke maksimum di antara dua lebar layar."
+  ],
+  "responsive-font-calculator": [
+   "Kalkulator Font Responsif",
+   "Hitung ukuran font fluid dari ponsel hingga desktop, lihat ukurannya di lebar layar umum, dan salin CSS-nya."
+  ],
+  "spacing-calculator": [
+   "Kalkulator Spacing",
+   "Buat skala spacing yang konsisten (linear, ukuran kaos, Fibonacci, atau modular) dan ekspor sebagai token CSS."
+  ],
+  "px-to-rem": [
+   "Konverter px ⇄ rem / em",
+   "Konversi piksel ke rem dan em dan sebaliknya, untuk ukuran font root apa pun, dengan tabel ukuran umum."
+  ],
+  "viewport-calculator": [
+   "Kalkulator Satuan Viewport",
+   "Konversi antara vw, vh, vmin, vmax, dan piksel untuk ukuran layar apa pun."
+  ],
+  "grid-calculator": [
+   "Kalkulator Grid 8px",
+   "Bulatkan ukuran apa pun ke kelipatan terdekat dari satuan grid Anda dan lihat langkah grid di sekitarnya."
+  ],
+  "golden-ratio": [
+   "Kalkulator Rasio Emas",
+   "Bagi panjang dengan rasio emas, atau temukan bagian yang lebih besar dan lebih kecil, dengan skala ukuran yang serasi."
+  ],
+  "aspect-ratio": [
+   "Kalkulator Rasio Aspek",
+   "Temukan lebar atau tinggi yang hilang untuk suatu rasio aspek, sederhanakan rasio, dan dapatkan ukuran umum serta CSS."
+  ],
+  "dpi-calculator": [
+   "DPI & Ukuran Cetak",
+   "Lihat seberapa besar gambar tercetak pada DPI tertentu, piksel yang dibutuhkan untuk ukuran cetak, atau PPI layar."
+  ],
+  "svg-tools": [
+   "Penampil SVG",
+   "Buka atau tempel SVG untuk melihatnya di latar apa pun, perbesar, dan simpan sebagai PNG, data URI, atau JSX."
+  ],
+  "svg-inspector": [
+   "Pemeriksa SVG",
+   "Lihat ukuran, viewBox, elemen, warna, font, dan ID SVG, dengan peringatan soal skrip dan judul yang hilang."
+  ],
+  "svg-optimizer": [
+   "Optimasi SVG",
+   "Perkecil file SVG dengan SVGO: hapus metadata, bulatkan angka, dan gabungkan path, lalu bandingkan sebelum dan sesudah."
+  ],
+  "font-inspector": [
+   "Pratinjau Font",
+   "Buka font TTF, OTF, WOFF, atau WOFF2 untuk melihat pratinjaunya, setiap glyph, serta nama, axis, dan fiturnya."
+  ],
+  "font-pairing": [
+   "Pasangan Font",
+   "Coba pasangan font judul dan isi pada contoh artikel, termasuk file font Anda sendiri, lalu salin CSS-nya."
+  ],
+  "code-to-image": [
+   "Kode ke Gambar",
+   "Ubah kode menjadi gambar dengan sorotan sintaks, bingkai jendela, dan latar belakang, siap dibagikan."
+  ],
+  "css-playground": [
+   "Playground CSS",
+   "Tulis CSS untuk HTML Anda sendiri dengan pratinjau langsung di lebar ponsel, tablet, dan desktop."
+  ],
+  "invoice-generator": [
+   "Pembuat Invoice",
+   "Buat invoice profesional dengan logo, rincian item, pajak, dan diskon, lalu simpan sebagai PDF."
+  ],
+  "proforma-invoice": [
+   "Invoice Proforma",
+   "Kirim invoice pendahuluan sebelum pengiriman, dengan pembeli, penjual, alamat pengiriman, dan syarat penjualan."
+  ],
+  "quote-generator": [
+   "Pembuat Penawaran Harga",
+   "Siapkan penawaran harga atau estimasi dengan tanggal berlaku, rincian item, dan kolom tanda tangan, lalu simpan sebagai PDF."
+  ],
+  "receipt-generator": [
+   "Pembuat Kuitansi",
+   "Buat kuitansi pembayaran dengan metode pembayaran, item, dan cap lunas, siap dicetak atau disimpan."
+  ],
+  "bill-generator": [
+   "Pembuat Nota Sederhana",
+   "Tulis nota cepat untuk toko, kafe, atau jasa dengan item, jumlah, dan total."
+  ],
+  "credit-note": [
+   "Nota Kredit",
+   "Terbitkan nota kredit atas invoice sebelumnya untuk pengembalian dana, retur, atau koreksi."
+  ],
+  "purchase-order": [
+   "Pembuat Purchase Order",
+   "Buat purchase order untuk vendor dengan SKU, jumlah, harga, tanggal pengiriman, dan alamat tujuan."
+  ],
+  "packing-slip": [
+   "Packing Slip",
+   "Cetak packing slip berisi daftar isi paket, dengan jumlah dipesan dan dikirim serta detail pelacakan."
+  ],
+  "expense-report": [
+   "Laporan Pengeluaran",
+   "Catat pengeluaran bisnis per tanggal dan kategori, kurangi uang muka, dan dapatkan jumlah penggantian sebagai PDF."
+  ],
+  "invoice-hours": [
+   "Timesheet ke Invoice",
+   "Ubah jam kerja menjadi invoice: masukkan waktu sebagai 1:30 atau 9:00–10:30, bulatkan ke kelipatan penagihan, dan tagih sesuai tarif."
+  ],
+  "break-even-calculator": [
+   "Kalkulator Titik Impas",
+   "Temukan berapa unit yang harus dijual untuk menutup biaya tetap, dan laba pada volume penjualan lain."
+  ],
+  "commission-calculator": [
+   "Kalkulator Komisi",
+   "Hitung komisi penjualan dengan tarif tetap atau bertingkat, plus total penghasilan dengan gaji pokok."
+  ],
+  "conversion-rate": [
+   "Kalkulator Tingkat Konversi",
+   "Hitung tingkat konversi, pendapatan per pengunjung, dan konversi yang didapat pada tingkat target."
+  ],
+  "cpc-calculator": [
+   "Kalkulator CPC",
+   "Temukan biaya per klik kampanye iklan, atau berapa klik yang bisa dibeli dengan suatu anggaran."
+  ],
+  "cpm-calculator": [
+   "Kalkulator CPM",
+   "Temukan CPM, biaya kampanye, atau impresi dari dua nilai lainnya."
+  ],
+  "ctr-calculator": [
+   "Kalkulator CTR",
+   "Hitung click-through rate dari klik dan impresi, serta klik yang dibutuhkan untuk CTR target."
+  ],
+  "markup-calculator": [
+   "Kalkulator Markup",
+   "Temukan harga jual dari biaya dan markup, atau markup dan margin dari suatu harga."
+  ],
+  "profit-margin": [
+   "Kalkulator Margin Laba",
+   "Hitung margin kotor dan bersih, laba, dan markup, atau harga untuk margin target."
+  ],
+  "revenue-calculator": [
+   "Kalkulator Pendapatan",
+   "Hitung pendapatan dari harga dan unit, per hari hingga per tahun, dengan opsi proyeksi pertumbuhan bulanan."
+  ],
+  "roas-calculator": [
+   "Kalkulator ROAS",
+   "Ukur imbal hasil belanja iklan, ROAS titik impas untuk margin Anda, dan laba setelah iklan."
+  ],
+  "social-character-counter": [
+   "Penghitung Karakter Media Sosial",
+   "Hitung karakter untuk X, Threads, Bluesky, Instagram, LinkedIn, YouTube, SMS, dan lainnya, sesuai aturan masing-masing platform."
+  ],
+  "thread-splitter": [
+   "Pemecah Thread",
+   "Pecah teks panjang menjadi thread bernomor untuk X, Threads, Bluesky, atau Mastodon, dengan jeda di akhir kalimat."
+  ],
+  "caption-formatter": [
+   "Formatter Caption",
+   "Pertahankan baris kosong di caption Instagram dan pindahkan hashtag ke akhir atau ke komentar pertama."
+  ],
+  "line-break-formatter": [
+   "Formatter Jeda Baris",
+   "Pertahankan baris kosong di postingan, gabungkan baris terputus dari PDF menjadi paragraf, atau hapus spasi tak terlihat."
+  ],
+  "hashtag-formatter": [
+   "Formatter Hashtag",
+   "Ubah kata dan frasa menjadi hashtag yang rapi dalam CamelCase atau huruf kecil, tanpa duplikat."
+  ],
+  "social-image-maker": [
+   "Pembuat Gambar Media Sosial",
+   "Desain gambar postingan untuk platform apa pun dengan foto, latar, judul, dan panduan area aman."
+  ],
+  "profile-picture-maker": [
+   "Pembuat Foto Profil",
+   "Buat foto profil bulat atau persegi dari foto atau inisial, dengan latar penuh warna."
+  ],
+  "instagram-post-image": [
+   "Postingan Instagram (1080×1080)",
+   "Buat gambar postingan Instagram persegi dengan foto, warna, dan teks Anda."
+  ],
+  "instagram-story-image": [
+   "Story Instagram (1080×1920)",
+   "Buat story vertikal atau cover Reel, dengan panduan area yang tertutup elemen Instagram."
+  ],
+  "linkedin-banner-image": [
+   "Banner LinkedIn (1584×396)",
+   "Buat banner profil LinkedIn, dengan panduan area yang tertutup foto profil Anda."
+  ],
+  "linkedin-post-image": [
+   "Postingan LinkedIn (1200×627)",
+   "Buat gambar postingan atau tautan LinkedIn dengan judul dan foto Anda."
+  ],
+  "x-header-image": [
+   "Header X / Twitter (1500×500)",
+   "Buat gambar header X dengan panduan untuk foto profil dan pemotongan di ponsel."
+  ],
+  "x-post-image": [
+   "Gambar Postingan X / Twitter (1600×900)",
+   "Buat gambar 16:9 untuk postingan X yang tidak terpotong di timeline."
+  ],
+  "youtube-banner-image": [
+   "Banner YouTube (2560×1440)",
+   "Buat banner channel YouTube dengan area aman yang tampil di ponsel, desktop, dan TV."
+  ],
+  "youtube-thumbnail-image": [
+   "Thumbnail YouTube (1280×720)",
+   "Desain thumbnail YouTube yang mencolok dengan foto, teks besar, dan warna kontras."
+  ],
+  "og-image-maker": [
+   "Gambar Open Graph (1200×630)",
+   "Buat gambar pratinjau tautan yang tampil saat halaman Anda dibagikan di aplikasi sosial dan chat."
+  ],
+  "social-image-resizer": [
+   "Ubah Ukuran Gambar Media Sosial",
+   "Potong satu foto untuk semua platform sekaligus di sekitar titik fokus, lalu unduh semuanya sebagai ZIP."
+  ],
+  "file-inspector": [
+   "Pemeriksa File",
+   "Lihat jenis asli file dari isinya, apakah namanya sesuai, hash, entropi, dan byte pertamanya."
+  ],
+  "file-type-detector": [
+   "Deteksi Jenis File",
+   "Periksa jenis asli banyak file sekaligus dan tandai nama yang tidak sesuai, seperti program yang diganti namanya menjadi .pdf."
+  ],
+  "file-size-analyzer": [
+   "Penganalisis Ukuran File",
+   "Lihat jenis file dan file mana yang paling banyak memakan ruang di folder, dengan grafik dan daftar file terbesar."
+  ],
+  "folder-inspector": [
+   "Ringkasan Folder",
+   "Jelajahi folder sebagai pohon dengan ukuran dan jumlah file, serta temukan file tersembunyi, file kosong, dan path yang terlalu panjang untuk Windows."
+  ],
+  "duplicate-files": [
+   "Pencari File Duplikat",
+   "Temukan file dengan isi identik, meski namanya berbeda, dan lihat berapa banyak ruang yang terbuang oleh duplikat."
+  ],
+  "file-compare": [
+   "Bandingkan File",
+   "Periksa apakah dua file identik byte per byte, temukan perbedaan pertama, atau lihat baris yang berubah pada file teks."
+  ],
+  "batch-rename": [
+   "Ganti Nama Massal",
+   "Ganti nama banyak file dengan pola, penomoran, tanggal, serta cari & ganti, pratinjau setiap nama, lalu unduh sebagai ZIP."
+  ],
+  "encrypt-file": [
+   "Enkripsi File",
+   "Kunci file apa pun dengan kata sandi menggunakan AES-256-GCM. Hanya kata sandi Anda yang bisa membukanya."
+  ],
+  "decrypt-file": [
+   "Dekripsi File",
+   "Buka file yang dienkripsi dengan Enkripsi File, sambil memastikan file tidak diubah."
+  ],
+  "zip-browser": [
+   "Penjelajah Arsip",
+   "Lihat isi arsip ZIP, TAR, dan GZ, serta file berbasis ZIP seperti DOCX dan EPUB, dengan pratinjau, tanpa mengekstrak semuanya."
+  ],
+  "zip-tool": [
+   "Ekstrak ZIP",
+   "Ekstrak semua atau sebagian file dari arsip ZIP, TAR, atau GZ, langsung ke folder jika browser Anda mengizinkan."
+  ],
+  "zip-create": [
+   "Buat ZIP",
+   "Kemas file dan folder ke dalam ZIP dengan struktur folder tetap utuh, dan pilih tingkat kompresi."
+  ],
+  "exif-viewer": [
+   "Penampil EXIF",
+   "Lihat apa yang diungkap foto: lokasi, kamera, nomor seri, tanggal, dan setiap kolom EXIF, XMP, dan IPTC."
+  ],
+  "exif-remover": [
+   "Hapus EXIF",
+   "Hapus lokasi, info kamera, dan tanggal dari foto tanpa mengompres ulang."
+  ],
+  "jwt-inspect": [
+   "Pemeriksa Token",
+   "Decode JWT dan periksa masa berlaku serta tanda tangannya, dan kenali API key yang bocor dari GitHub, Stripe, AWS, dan lainnya."
+  ],
+  "password-generator": [
+   "Generator Kata Sandi",
+   "Buat kata sandi acak yang kuat dengan karakter pilihan Anda, dengan perkiraan kekuatan dan waktu peretasan."
+  ],
+  "passphrase-generator": [
+   "Generator Frasa Sandi",
+   "Buat frasa sandi yang mudah diingat dari kata acak (daftar kata EFF), cukup kuat untuk kata sandi utama."
+  ],
+  "pin-generator": [
+   "Generator PIN",
+   "Buat PIN acak yang menghindari tebakan mudah seperti 1234, 1111, dan tahun lahir."
+  ],
+  "random-hex": [
+   "Generator Hex Acak",
+   "Buat string heksadesimal acak untuk ID, nonce, dan kunci dari sumber acak aman browser."
+  ],
+  "random-base64": [
+   "Generator Base64 / Kunci Acak",
+   "Buat secret key acak dalam Base64, Base64url, atau hex untuk HMAC, JWT, sesi, dan token API."
+  ],
+  "audio-converter": [
+   "Konverter Audio",
+   "Ubah MP3, M4A, FLAC, OGG, WAV, atau suara video menjadi WAV, MP3, M4A, atau OGG."
+  ],
+  "audio-trimmer": [
+   "Potong Audio",
+   "Potong klip dari lagu atau rekaman dengan menyeret di atas gelombang suara, atau hapus satu bagian."
+  ],
+  "audio-fade": [
+   "Fade In / Out Audio",
+   "Tambahkan fade-in dan fade-out halus di awal dan akhir trek."
+  ],
+  "audio-volume": [
+   "Ubah Volume Audio",
+   "Buat audio lebih keras atau pelan dalam desibel, dengan puncak dibatasi agar tidak clipping."
+  ],
+  "normalize-audio": [
+   "Normalisasi Audio",
+   "Ratakan kenyaringan ke −14 LUFS untuk streaming, −16 untuk podcast, atau level puncak tertentu."
+  ],
+  "audio-speed": [
+   "Ubah Kecepatan Audio",
+   "Percepat atau perlambat audio seperti kaset, dengan pitch ikut berubah."
+  ],
+  "audio-tempo": [
+   "Ubah Tempo (Pitch Tetap)",
+   "Buat suara atau musik lebih cepat atau lambat tanpa mengubah pitch-nya."
+  ],
+  "audio-pitch": [
+   "Pengubah Pitch",
+   "Naikkan atau turunkan pitch per semitone tanpa mengubah durasi."
+  ],
+  "remove-silence": [
+   "Hapus Keheningan",
+   "Potong jeda panjang dari rekaman secara otomatis, dengan sedikit ruang tetap tersisa di sekitar ucapan."
+  ],
+  "reverse-audio": [
+   "Balik Audio",
+   "Putar audio apa pun secara terbalik dan simpan."
+  ],
+  "stereo-to-mono": [
+   "Stereo ↔ Mono",
+   "Mix stereo ke mono, ubah mono menjadi stereo, pakai satu sisi untuk keduanya, atau tukar kiri dan kanan."
+  ],
+  "audio-joiner": [
+   "Gabungkan Audio",
+   "Gabungkan beberapa file audio menjadi satu, dalam urutan apa pun, dengan opsi crossfade."
+  ],
+  "audio-inspector": [
+   "Pemeriksa Audio",
+   "Lihat format, bitrate, sample rate, kenyaringan, puncak, dan clipping file audio."
+  ],
+  "audio-waveform": [
+   "Penampil Waveform",
+   "Lihat waveform file audio apa pun, perbesar, dan simpan sebagai PNG atau SVG."
+  ],
+  "audio-spectrogram": [
+   "Spektrogram Audio",
+   "Lihat frekuensi apa yang berbunyi dan kapan, dalam skala log atau linear, lalu simpan sebagai gambar."
+  ],
+  "video-trim": [
+   "Potong Video",
+   "Potong awal dan akhir video, tanpa encode ulang jika memungkinkan."
+  ],
+  "video-crop": [
+   "Crop Video",
+   "Crop video ke area atau bentuk apa pun, seperti 1:1, 9:16, atau 4:5 untuk media sosial."
+  ],
+  "video-resize": [
+   "Ubah Ukuran Video",
+   "Perkecil video ke 1080p, 720p, atau lebih kecil."
+  ],
+  "video-rotate": [
+   "Putar / Balik Video",
+   "Tegakkan video yang miring atau cerminkan."
+  ],
+  "video-speed": [
+   "Ubah Kecepatan Video",
+   "Buat versi timelapse atau slow-motion dari video."
+  ],
+  "video-compress": [
+   "Kompres Video",
+   "Perkecil file video secara signifikan dengan kualitas dan ukuran pilihan Anda."
+  ],
+  "video-converter": [
+   "Konverter Video",
+   "Ubah video antara MP4, WebM, MOV, dan MKV."
+  ],
+  "mute-video": [
+   "Hapus Audio dari Video",
+   "Hapus suara dari video tanpa encode ulang gambarnya."
+  ],
+  "extract-audio": [
+   "Ekstrak Audio dari Video",
+   "Simpan soundtrack video sebagai M4A, MP3, WAV, atau OGG, disalin tanpa penurunan kualitas jika memungkinkan."
+  ],
+  "video-inspector": [
+   "Metadata Video",
+   "Lihat codec, resolusi, frame rate, bitrate, audio, dan tag video."
+  ],
+  "video-frames": [
+   "Ekstrak Frame Video",
+   "Simpan frame mana pun dalam ukuran penuh, atau banyak frame berjarak rata sebagai gambar."
+  ],
+  "video-thumbnails": [
+   "Thumbnail Video",
+   "Buat contact sheet berisi thumbnail dari sepanjang video, lengkap dengan timestamp."
+  ],
+  "video-to-gif": [
+   "Video ke GIF",
+   "Ubah klip video pendek menjadi GIF animasi, dengan pilihan frame rate, ukuran, dan warna."
+  ],
+  "gif-maker-media": [
+   "Gambar ke GIF",
+   "Buat GIF animasi dari sekumpulan gambar, dengan opsi waktu dan pengulangan."
+  ],
+  "screen-recorder": [
+   "Perekam Layar",
+   "Rekam layar, jendela, atau tab, dengan suara dan mikrofon Anda."
+  ],
+  "webcam-recorder": [
+   "Perekam Webcam",
+   "Rekam video dari webcam dengan suara, lalu simpan sebagai WebM atau MP4."
+  ],
+  "voice-recorder": [
+   "Perekam Suara",
+   "Rekam suara Anda dengan indikator level, lalu simpan sebagai WebM, MP3, atau WAV."
+  ],
+  "binaural-beats": [
+   "Binaural Beats",
+   "Buat binaural beats untuk headphone, dengan preset dari delta hingga gamma."
+  ],
+  "dtmf-generator": [
+   "Generator Nada DTMF",
+   "Putar dan simpan nada keypad telepon untuk digit apa pun."
+  ],
+  "frequency-sweep": [
+   "Sapuan Frekuensi",
+   "Buat sapuan dari frekuensi rendah ke tinggi untuk menguji speaker dan pendengaran."
+  ]
+ }
+}

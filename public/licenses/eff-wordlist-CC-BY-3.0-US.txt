@@ -1,0 +1,6 @@
+EFF Short Wordlist 1
+Copyright Electronic Frontier Foundation (https://www.eff.org/dice)
+Licensed under the Creative Commons Attribution 3.0 United States License
+https://creativecommons.org/licenses/by/3.0/us/
+
+Used by the Passphrase Generator (lib/security/wordlist.ts), unmodified.

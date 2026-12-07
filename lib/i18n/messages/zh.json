@@ -1,0 +1,2375 @@
+{
+ "ui": {
+  "skipToContent": "跳到主要内容",
+  "home": "首页",
+  "recent": "最近",
+  "recentTitle": "最近使用",
+  "favorites": "收藏",
+  "categories": "分类",
+  "settings": "设置",
+  "privacy": "隐私",
+  "tools": "工具",
+  "language": "语言",
+  "menu": "菜单",
+  "openMenu": "打开菜单",
+  "closeMenu": "关闭菜单",
+  "mainNavigation": "主导航",
+  "breadcrumb": "面包屑导航",
+  "collapseSidebar": "收起侧边栏",
+  "expandSidebar": "展开侧边栏",
+  "searchTools": "搜索工具",
+  "findATool": "查找工具",
+  "closeSearch": "关闭搜索",
+  "searchPlaceholderHome": "搜索，例如“合并 PDF”",
+  "searchPlaceholder": "试试“压缩照片”",
+  "matchingTools": "匹配的工具",
+  "matchingToolOne": "{count} 个匹配的工具",
+  "matchingToolMany": "{count} 个匹配的工具",
+  "noMatchingTools": "没有匹配的工具。试试搜索文件类型或换个操作。",
+  "colorTheme": "颜色主题",
+  "themeSystem": "跟随系统",
+  "themeLight": "浅色",
+  "themeDark": "深色",
+  "themeTitle": "{theme}主题",
+  "homeTitle": "在浏览器中运行的免费工具",
+  "homeSubtitle": "{count} 款图片、PDF、数据和代码工具。无需注册，无需上传。",
+  "openAnyFile": "打开任意文件",
+  "dropToOpen": "松开即可打开",
+  "openFileHint": "支持 PDF、图片、CSV、JSON 或文本，我们会为你推荐合适的工具。",
+  "chooseFiles": "选择文件",
+  "orDropHere": "或拖放到这里",
+  "nothingUploaded": "不会上传任何内容，文件始终保存在本设备上。",
+  "openWith": "你想用 {name} 做什么？",
+  "fileCount": "{count} 个文件",
+  "chooseDifferentFiles": "选择其他文件",
+  "cantOpenTogether": "这些文件无法一起打开。请只选择 PDF 或只选择图片。",
+  "noToolForType": "暂无工具支持此文件类型。请试试 PDF、图片、CSV、JSON 或文本文件。",
+  "jumpBackIn": "继续使用",
+  "favorite": "收藏",
+  "addToFavorites": "加入收藏",
+  "removeFromFavorites": "取消收藏",
+  "removeToolFromFavorites": "从收藏中移除{name}",
+  "removeToolFromHistory": "从历史记录中移除{name}",
+  "removedFromFavorites": "已从收藏中移除{name}",
+  "removedFromHistory": "已从历史记录中移除{name}",
+  "clearHistory": "清除历史记录",
+  "historyCleared": "历史记录已清除",
+  "undo": "撤销",
+  "dismiss": "关闭",
+  "allCount": "全部 {count}",
+  "toolCountOne": "{count} 款工具",
+  "toolCountMany": "{count} 款工具",
+  "relatedTools": "相关工具",
+  "toolInEnglish": "工具界面目前仅提供英文版。",
+  "favoritesEmpty": "在工具页面点击星标，即可在这里看到它。",
+  "recentEmpty": "你打开过的工具会显示在这里。",
+  "browseTools": "浏览工具",
+  "privacyIntro": "Svakit 没有账户、广告、统计分析或 Cookie。你的文件永远不会离开你的设备。",
+  "onThisPage": "本页内容",
+  "privacyFilesTitle": "文件留在你的设备上",
+  "privacyLocal": "每个工具都在此浏览器标签页中运行。文件、文本以及摄像头或麦克风的输入都在你的设备上处理，绝不会上传。",
+  "privacyStoredTitle": "浏览器会保存什么",
+  "privacyStorage": "为了记住你的选择，少量信息会保存在此浏览器的本地存储中。这些信息不会离开此设备，你可以随时在“设置”中清除。",
+  "privacyItemPrefs": "主题、侧边栏和离线设置",
+  "privacyItemTools": "收藏和最近使用的工具",
+  "privacyItemDrafts": "部分工具为你保留的草稿，例如 Markdown 文本、发票、签名和时钟",
+  "privacyOfflineTitle": "离线副本",
+  "privacyOffline": "离线使用默认关闭，需在“设置”中开启。开启离线使用后，你打开的页面会保存在此浏览器的缓存中，没有网络也能使用。在“设置”中关闭后，该副本会被删除。",
+  "privacyNetworkTitle": "Svakit 何时联网",
+  "privacyNetwork": "Svakit 只在加载自己的页面时联网。有两个功能会访问其他网站，而且只在你使用时访问：",
+  "privacyNetworkRequest": "{tool}会将你编写的请求发送到你输入的地址。",
+  "privacyNetworkMap": "照片元数据工具中的地图链接会在照片拍摄位置打开 OpenStreetMap。",
+  "privacyHost": "Svakit 托管在 Vercel 上。与任何网站托管服务一样，Vercel 可能会记录基本的请求信息（例如 IP 地址和浏览器类型），用于提供和保护网站。Svakit 不会添加任何自己的跟踪。",
+  "privacyWorkers": "无需账户。渲染和处理 PDF 等繁重工作在后台 Worker 中运行，页面始终保持流畅。",
+  "privacyNetworkContent": "你带来的内容也可能指向网络：Markdown 或 HTML 预览中的图片，以及你在代码演练场中运行的代码，会像在任何浏览器中一样从其指定的地址加载。",
+  "privacyContentTitle": "不可信内容",
+  "privacyContent": "HTML、Markdown 和文档的预览显示在无法运行脚本的沙盒框架中。代码演练场在与网站其他部分隔离的沙盒中运行你的代码。SVG 工具会提醒你文件中的脚本和事件处理程序。",
+  "privacyEraseTitle": "清除你的数据",
+  "privacyErase": "在“设置”中点击“Erase all local data”即可删除以上所有内容。关闭离线使用会删除离线副本。你也可以在浏览器设置中清除本网站的数据。",
+  "privacyTrackingTitle": "没有跟踪",
+  "privacyTracking": "Svakit 没有统计分析、广告或 Cookie，也从不查看你的文件或输入的内容。",
+  "privacyLimitsTitle": "限制",
+  "privacyLimits": "由于一切都在你的设备上运行，有些方面取决于设备本身：",
+  "privacyLimitMemory": "超大文件受设备内存限制。",
+  "privacyLimitHeic": "HEIC 照片只能在支持该格式的浏览器（例如 Safari）中打开。",
+  "privacyLimitLocked": "受密码保护的 PDF 需要先用{tool}解锁。",
+  "privacyLimitScanned": "Svakit 不包含文字识别（OCR），因此扫描版 PDF 没有可提取的文本。",
+  "faq": "常见问题",
+  "faqTitle": "常见问题",
+  "faqIntro": "关于 Svakit 的简短解答。有关数据的完整说明，请查看“隐私”页面。",
+  "commonQuestions": "常见问题",
+  "allQuestions": "全部问题",
+  "faqFreeQ": "Svakit 免费吗？",
+  "faqFreeA": "是的。所有工具都免费，无需注册，没有使用次数限制，结果上也不会有 Svakit 水印。",
+  "faqUploadQ": "我的文件会被上传吗？",
+  "faqUploadA": "不会。每个工具都在浏览器中运行，你的文件和文本始终留在你的设备上。“隐私”页面列出了少数会访问其他网站的功能，而且只在你使用时才会访问。",
+  "faqAccountQ": "需要注册账户吗？",
+  "faqAccountA": "不需要。没有账户。你的收藏、最近使用的工具和设置只保存在此浏览器中。",
+  "faqOfflineQ": "Svakit 可以离线使用吗？",
+  "faqOfflineA": "可以，只需在“设置”中开启离线使用。之后你打开过的页面会保存在设备上，下次没有网络也能使用。如需提前准备好所有工具，请在那里使用“Save all”。",
+  "faqBrowsersQ": "支持哪些浏览器和设备？",
+  "faqBrowsersA": "电脑、手机和平板上的最新版 Chrome、Edge、Firefox 和 Safari。少数工具需要某些浏览器不具备的功能，例如手机录屏，这些工具会给出提示。",
+  "faqSizeQ": "文件大小有限制吗？",
+  "faqSizeA": "Svakit 本身没有限制。超大文件受设备内存限制，因此电脑能轻松处理的文件，手机可能难以应付。",
+  "faqEnglishQ": "为什么工具界面是英文的？",
+  "faqEnglishA": "菜单、工具名称和页面已翻译成 21 种语言。工具本身目前仍为英文。",
+  "faqClearQ": "如何清除我的数据？",
+  "faqClearA": "可以在“最近使用”页面清除历史记录，在“收藏”页面移除收藏，或在“设置”中一次性全部清除。你也可以在浏览器中清除本网站的数据。",
+  "faqInstallQ": "可以把 Svakit 安装成应用吗？",
+  "faqInstallA": "可以。在 Chrome 或 Edge 中，从地址栏或菜单中选择“安装”。在 iPhone 和 iPad 上，轻点“共享”，然后选择“添加到主屏幕”。之后 Svakit 会在独立窗口中打开。",
+  "faqContactQ": "如何报告问题或申请新工具？",
+  "faqContactA": "在 GitHub 上提交 issue，或在 X 上给我们留言。两个链接都在每个页面底部。",
+  "privacyContactTitle": "问题",
+  "privacyContact": "有疑问或隐私方面的顾虑？请通过 GitHub 或 X 联系我们。",
+  "settingsInEnglish": "设置页面目前仅提供英文版。",
+  "siteTitle": "免费在线浏览器工具，无需上传 | Svakit",
+  "siteDescription": "在浏览器中运行的图片、PDF、数据和开发者工具。你的文件永远不会离开你的设备。",
+  "toolMetaSuffix": "免费使用，在浏览器中运行，无需上传。",
+  "categoryTitle": "{category}工具",
+  "showAllTools": "显示全部 {count} 个",
+  "filterTools": "筛选工具",
+  "searchInCategory": "在{category}中搜索",
+  "noCategoryMatches": "{category}中没有与“{query}”匹配的工具。",
+  "searchAllTools": "搜索所有工具"
+ },
+ "categories": {
+  "Images": {
+   "name": "图片",
+   "description": "在浏览器中运行的免费图片工具：转换、压缩、调整大小、裁剪和编辑照片。无需上传。"
+  },
+  "PDF": {
+   "name": "PDF",
+   "description": "在浏览器中运行的免费 PDF 工具：合并、拆分、压缩、签名和转换 PDF。无需上传。"
+  },
+  "Data": {
+   "name": "数据",
+   "description": "在浏览器中运行的免费数据工具：清洗、转换、绘制图表并分析 CSV 和 JSON。无需上传。"
+  },
+  "Developer": {
+   "name": "开发者",
+   "description": "在浏览器中运行的免费开发者工具：格式化、编码、生成和测试工具。无需上传。"
+  },
+  "Text": {
+   "name": "文本",
+   "description": "在浏览器中运行的免费文本工具：统计、清理、转换和对比文本。无需上传。"
+  },
+  "Design": {
+   "name": "设计",
+   "description": "在浏览器中运行的免费设计工具：颜色、渐变、阴影、字体和 SVG。无需上传。"
+  },
+  "Files": {
+   "name": "文件",
+   "description": "在浏览器中运行的免费文件工具：检查、比较、重命名、加密和压缩文件。无需上传。"
+  },
+  "Utilities": {
+   "name": "实用",
+   "description": "在浏览器中运行的免费日常计算器、换算器、计时器和生成器。"
+  },
+  "Business": {
+   "name": "商务",
+   "description": "在浏览器中运行的免费发票、报价单、收据生成器和商务计算器。"
+  },
+  "Social": {
+   "name": "社交媒体",
+   "description": "在浏览器中运行的免费社交媒体工具：字数统计、长帖拆分和图片模板。"
+  },
+  "Security": {
+   "name": "安全",
+   "description": "在浏览器中运行的免费安全工具：密码、口令短语和密钥生成器，以及令牌检查器。"
+  },
+  "Media": {
+   "name": "音视频",
+   "description": "在浏览器中运行的免费音频和视频工具：剪辑、转换、压缩和录制。无需上传。"
+  }
+ },
+ "tools": {
+  "image-compress": [
+   "图片压缩",
+   "缩小照片体积，并对比压缩后的文件大小。"
+  ],
+  "json-formatter": [
+   "JSON 格式化",
+   "格式化、压缩和校验 JSON，错误提示清晰易懂。"
+  ],
+  "csv-validator": [
+   "CSV 校验",
+   "查找格式错误的行、无效引号，以及缺失或重复的表头。"
+  ],
+  "csv-to-json": [
+   "CSV 转 JSON",
+   "将 CSV 表格转换为 JSON 记录并预览结果。"
+  ],
+  "json-to-csv": [
+   "JSON 转 CSV",
+   "将 JSON 记录转换为可直接用于电子表格的 CSV 文件。"
+  ],
+  "word-counter": [
+   "字数统计",
+   "统计单词、字符、句子和段落数，并显示阅读时长和高频词。"
+  ],
+  "image-convert": [
+   "图片格式转换",
+   "将图片重新编码为 PNG、JPEG 或 WebP。"
+  ],
+  "image-resize": [
+   "图片尺寸调整",
+   "修改图片尺寸，并保持宽高比。"
+  ],
+  "image-crop": [
+   "图片裁剪",
+   "拖动裁剪框或输入精确尺寸来裁剪照片。"
+  ],
+  "image-rotate": [
+   "图片旋转",
+   "将照片旋转 90°，或微调几度使其变正。"
+  ],
+  "image-flip": [
+   "图片翻转",
+   "将单张或多张图片水平、垂直或同时双向镜像翻转。"
+  ],
+  "pdf-merge": [
+   "PDF 合并",
+   "按顺序合并 PDF 文件，并选择要包含的页面。"
+  ],
+  "pdf-split": [
+   "PDF 拆分",
+   "提取或删除页面，或将 PDF 拆分为多个小文件。"
+  ],
+  "pdf-reorder": [
+   "PDF 页面排序",
+   "保存新 PDF 前，预览、移动和删除页面。"
+  ],
+  "pdf-rotate": [
+   "PDF 页面旋转",
+   "旋转选定的 PDF 页面，保存前检查页面方向。"
+  ],
+  "pdf-to-images": [
+   "PDF 转图片",
+   "将 PDF 页面导出为 PNG、JPG 或 WebP 图片。"
+  ],
+  "pdf-to-jpg": [
+   "PDF 转 JPG",
+   "将 PDF 页面保存为 JPEG 图片，可调整分辨率和质量。"
+  ],
+  "pdf-to-png": [
+   "PDF 转 PNG",
+   "将选定的 PDF 页面保存为无损 PNG 图片。"
+  ],
+  "images-to-pdf": [
+   "图片转 PDF",
+   "排列图片、设置页面布局，并合并保存为一个 PDF。"
+  ],
+  "pdf-compress": [
+   "PDF 压缩",
+   "缩小 PDF 体积，方便发邮件或上传，同时保留可选中的文字。"
+  ],
+  "pdf-watermark": [
+   "PDF 加水印",
+   "在 PDF 页面上添加文字或 Logo 水印，并在文档上实时预览。"
+  ],
+  "pdf-page-numbers": [
+   "PDF 添加页码",
+   "在任意角落为 PDF 页面添加页码，可自定义格式和起始页码。"
+  ],
+  "pdf-organizer": [
+   "PDF 页面管理",
+   "以缩略图查看所有页面，然后旋转、复制、删除、排序或插入空白页。"
+  ],
+  "pdf-extract": [
+   "PDF 页面提取",
+   "从缩略图中选择页面，另存为新的 PDF。"
+  ],
+  "pdf-delete-pages": [
+   "PDF 删除页面",
+   "选中不需要的页面，保存不含这些页面的 PDF。"
+  ],
+  "pdf-delete-blank": [
+   "按范围删除 PDF 页面",
+   "按页码或范围删除页面，并自动查找空白页。"
+  ],
+  "pdf-extract-odd-even": [
+   "提取奇数页或偶数页",
+   "只保存奇数页或偶数页，例如用于修正双面扫描。"
+  ],
+  "pdf-reverse": [
+   "PDF 页面倒序",
+   "反转 PDF 的页面顺序，让最后一页排在最前。"
+  ],
+  "pdf-duplicate": [
+   "PDF 复制页面",
+   "复制选定页面，并将每份副本放在原页面之后。"
+  ],
+  "pdf-to-webp": [
+   "PDF 转 WebP",
+   "将 PDF 页面保存为体积小、画质清晰的 WebP 图片。"
+  ],
+  "pdf-header-footer": [
+   "PDF 页眉页脚",
+   "在页面顶部或底部添加文字，支持页码、日期和文件名。"
+  ],
+  "pdf-bates": [
+   "Bates 编号",
+   "为法律文件加盖带自定义前缀的连续 Bates 编号。"
+  ],
+  "pdf-add-date": [
+   "PDF 添加日期",
+   "在 PDF 页面上加盖日期，也可同时加上时间。"
+  ],
+  "pdf-inspector": [
+   "PDF 元数据",
+   "查看和编辑 PDF 的标题、作者、主题和关键词。"
+  ],
+  "pdf-remove-metadata": [
+   "PDF 元数据清除",
+   "分享前清除作者、软件、日期等隐藏属性。"
+  ],
+  "pdf-page-counter": [
+   "PDF 页数统计",
+   "统计单个或多个 PDF 的页数，并显示总计。"
+  ],
+  "pdf-page-dimensions": [
+   "PDF 页面尺寸与方向",
+   "查看每一页以点、毫米和英寸表示的尺寸，以及对应的纸张规格。"
+  ],
+  "pdf-version": [
+   "PDF 版本检测",
+   "检查 PDF 的版本、加密、无障碍标签、字体和附件。"
+  ],
+  "pdf-crop": [
+   "PDF 裁剪",
+   "裁剪 PDF 页面边缘，或自动查找并去除白边。"
+  ],
+  "pdf-margins": [
+   "PDF 添加页边距",
+   "在页面内容周围增加空白，便于装订、批注或打印。"
+  ],
+  "pdf-resize": [
+   "PDF 页面尺寸调整",
+   "将所有页面统一为同一纸张尺寸（如 A4 或 Letter），内容自动缩放适配。"
+  ],
+  "pdf-n-up": [
+   "PDF 多页合一（N-up）",
+   "每张纸打印 2 页、4 页或更多，节省纸张。"
+  ],
+  "pdf-booklet": [
+   "PDF 小册子制作",
+   "重新排列页面，双面打印后对折即可成册。"
+  ],
+  "pdf-interleave": [
+   "合并正反面扫描",
+   "将分别扫描的正面和背面页面按正确顺序合并。"
+  ],
+  "pdf-to-text": [
+   "PDF 转文本",
+   "将 PDF 中的文字提取为干净、可复制的纯文本。"
+  ],
+  "pdf-word-counter": [
+   "PDF 字数统计",
+   "逐页统计 PDF 的字数、字符数和阅读时长。"
+  ],
+  "pdf-attachments": [
+   "PDF 附件提取",
+   "查找 PDF 中嵌入的文件，可逐个或一次性全部保存。"
+  ],
+  "pdf-fonts": [
+   "PDF 字体检查",
+   "列出 PDF 中的所有字体，显示类型、所在页面以及是否已嵌入。"
+  ],
+  "pdf-color-space": [
+   "PDF 色彩空间检查",
+   "打印前检查页面和图片使用的是 RGB、CMYK、灰度还是专色。"
+  ],
+  "pdf-structure": [
+   "PDF 结构查看",
+   "浏览 PDF 的对象树，查看字典和数据流的内部内容。"
+  ],
+  "pdf-size-analyzer": [
+   "PDF 体积分析",
+   "查看 PDF 体积大的原因：图片、字体、页面内容还是附件。"
+  ],
+  "pdf-viewer": [
+   "PDF 阅读器",
+   "无需上传即可阅读 PDF，支持缩放、搜索和文字选择。"
+  ],
+  "pdf-presentation": [
+   "PDF 演示模式",
+   "将 PDF 以全屏幻灯片展示，支持键盘、点击和滑动翻页。"
+  ],
+  "pdf-screenshot": [
+   "PDF 截图",
+   "将页面的任意区域截取为清晰的 PNG 图片。"
+  ],
+  "text-to-pdf": [
+   "文本转 PDF",
+   "将纯文本转为整洁的 PDF，可自选纸张、页边距和字体。"
+  ],
+  "markdown-to-pdf": [
+   "Markdown 转 PDF",
+   "将 Markdown 输出为带样式的 PDF，支持标题、列表、表格和代码。"
+  ],
+  "html-to-pdf": [
+   "HTML 转 PDF",
+   "将 HTML 及其样式安全地转换为 PDF，脚本会被禁用。"
+  ],
+  "pdf-protect": [
+   "PDF 加密",
+   "使用 AES-256 加密为 PDF 设置密码，并设定读者可执行的操作。"
+  ],
+  "pdf-unlock": [
+   "PDF 解密",
+   "移除 PDF 的密码和限制（需知道密码）。"
+  ],
+  "pdf-change-password": [
+   "修改 PDF 密码",
+   "更换受保护 PDF 的密码或权限。"
+  ],
+  "pdf-restrict": [
+   "PDF 权限限制",
+   "禁止读者打印、复制或编辑 PDF。"
+  ],
+  "pdf-images": [
+   "PDF 图片提取",
+   "以原始分辨率保存 PDF 中的所有图片，并保留透明度。"
+  ],
+  "pdf-flatten": [
+   "PDF 表单扁平化",
+   "将已填写的表单内容合并到页面中，确保正确打印且无法再编辑。"
+  ],
+  "pdf-redact": [
+   "PDF 安全涂黑",
+   "永久涂黑文字和区域。涂黑的页面会被重建，不留任何隐藏内容。"
+  ],
+  "pdf-compare": [
+   "PDF 对比",
+   "以可视化和逐词方式找出两个 PDF 版本之间的差异。"
+  ],
+  "pdf-studio": [
+   "PDF 工作台",
+   "整理页面、合并 PDF 和图片、添加批注或签名，一站搞定。"
+  ],
+  "pdf-editor": [
+   "PDF 编辑器",
+   "在任意页面添加文字、涂白、绘图、图片和签名。"
+  ],
+  "pdf-annotate": [
+   "PDF 批注",
+   "高亮、下划线、删除线，绘制形状和箭头，并添加注释。"
+  ],
+  "pdf-sign": [
+   "PDF 签名",
+   "手写、输入或上传签名，并放置在 PDF 的任意位置。"
+  ],
+  "docx-to-pdf": [
+   "Word 转 PDF",
+   "将 .docx 文件转为 PDF，保留文字、表格、图片和页面版式。"
+  ],
+  "pptx-to-pdf": [
+   "PPT 转 PDF",
+   "将 .pptx 演示文稿转为 PDF，每页一张幻灯片。"
+  ],
+  "pdf-to-html": [
+   "PDF 转 HTML",
+   "将 PDF 转为带标题、段落和列表的整洁 HTML，或保留原始版式。"
+  ],
+  "avif-to-jpg": [
+   "AVIF 转 JPG",
+   "将 AVIF 图片转为兼容性更好的 JPG 文件，支持批量转换。"
+  ],
+  "avif-to-png": [
+   "AVIF 转 PNG",
+   "将 AVIF 图片转为无损 PNG 文件，保留透明度。"
+  ],
+  "bmp-to-png": [
+   "BMP 转 PNG",
+   "将体积庞大的 BMP 位图转为小巧的无损 PNG 文件。"
+  ],
+  "gif-to-png": [
+   "GIF 转 PNG",
+   "将 GIF 图片保存为 PNG，保留透明度。"
+  ],
+  "jpg-to-png": [
+   "JPG 转 PNG",
+   "将 JPG 照片转为无损 PNG 文件。"
+  ],
+  "jpg-to-webp": [
+   "JPG 转 WebP",
+   "将 JPG 照片转为体积更小、适合网页的 WebP 文件。"
+  ],
+  "png-to-jpg": [
+   "PNG 转 JPG",
+   "将 PNG 图片转为 JPG，可为透明区域设置背景色。"
+  ],
+  "png-to-webp": [
+   "PNG 转 WebP",
+   "将 PNG 图片转为 WebP，保留透明度，体积大幅缩小。"
+  ],
+  "webp-to-jpg": [
+   "WebP 转 JPG",
+   "将 WebP 图片转为 JPG，随处都能打开。"
+  ],
+  "webp-to-png": [
+   "WebP 转 PNG",
+   "将 WebP 图片转为无损 PNG 文件。"
+  ],
+  "svg-to-png": [
+   "SVG 转 PNG",
+   "将 SVG 图形按指定尺寸渲染为清晰的 PNG 图片。"
+  ],
+  "batch-convert": [
+   "批量格式转换",
+   "一次将多张图片转为 PNG、JPEG 或 WebP，可同时调整尺寸。"
+  ],
+  "batch-compress": [
+   "批量压缩",
+   "一次压缩多张照片，并查看每张节省的空间。"
+  ],
+  "image-optimizer": [
+   "图片优化",
+   "在保证观感的前提下找到最小的图片版本，可用滑块对比前后效果。"
+  ],
+  "batch-resize": [
+   "批量调整尺寸",
+   "按最大尺寸、百分比或精确尺寸批量调整图片大小。"
+  ],
+  "batch-rotate": [
+   "批量旋转",
+   "一次旋转或镜像翻转多张图片。"
+  ],
+  "batch-crop": [
+   "按比例批量裁剪",
+   "将多张图片裁剪成相同形状，如正方形或 16:9。"
+  ],
+  "image-transform": [
+   "批量旋转、翻转与裁剪",
+   "对多张图片应用相同的旋转、镜像和裁剪。"
+  ],
+  "batch-images": [
+   "批量图片处理",
+   "一次性完成多张图片的旋转、裁剪、调整尺寸和格式转换。"
+  ],
+  "grayscale-image": [
+   "图片转黑白",
+   "将彩色照片全部或部分转为灰度。"
+  ],
+  "sepia-filter": [
+   "复古棕褐滤镜",
+   "为照片添加温暖怀旧的棕褐色调。"
+  ],
+  "invert-image": [
+   "图片反色",
+   "将每种颜色反转为互补色，呈现负片效果。"
+  ],
+  "blur-image": [
+   "图片模糊",
+   "用可调节的模糊效果柔化照片。"
+  ],
+  "sharpen-image": [
+   "图片锐化",
+   "让偏软或略微模糊的照片更清晰。"
+  ],
+  "hue-shift": [
+   "色相调整",
+   "沿色轮旋转图片中的所有颜色。"
+  ],
+  "gamma-correction": [
+   "伽马校正",
+   "提亮或压暗中间调，不会让高光过曝。"
+  ],
+  "posterize-image": [
+   "色调分离",
+   "将颜色减少为平涂色块，呈现海报效果。"
+  ],
+  "threshold-image": [
+   "黑白阈值",
+   "将每个像素变为纯黑或纯白，适用于扫描件和镂空模板。"
+  ],
+  "solarize-image": [
+   "曝光过度效果",
+   "反转最亮的色调，营造超现实的暗房效果。"
+  ],
+  "emboss-image": [
+   "浮雕效果",
+   "让边缘呈现凸起感，就像压印的金属。"
+  ],
+  "edge-detection": [
+   "边缘检测",
+   "用线条勾勒出图片中的形状轮廓。"
+  ],
+  "vignette-effect": [
+   "暗角效果",
+   "压暗四角，将视线引向画面中心。"
+  ],
+  "film-grain": [
+   "胶片颗粒",
+   "为数码照片添加模拟胶片的颗粒质感。"
+  ],
+  "duotone-generator": [
+   "双色调效果",
+   "将图片从阴影到高光映射为两种颜色。"
+  ],
+  "colorize-image": [
+   "图片着色",
+   "用单一颜色为图片染色。"
+  ],
+  "image-pixelate": [
+   "像素化",
+   "将图片变成大块的方形像素。"
+  ],
+  "pixel-art-maker": [
+   "像素画生成",
+   "将照片转为限定调色板的复古像素画。"
+  ],
+  "photo-to-sketch": [
+   "照片转铅笔素描",
+   "将照片转为柔和的铅笔画。"
+  ],
+  "halftone-generator": [
+   "半色调生成",
+   "重现报纸和漫画的印刷网点效果。"
+  ],
+  "image-effects": [
+   "图片特效",
+   "从双色调到铅笔素描，21 种特效任选，强度可调。"
+  ],
+  "image-filters": [
+   "图片滤镜",
+   "一键应用电影感、复古、黑色电影、胶片等照片风格。"
+  ],
+  "color-blindness-simulator": [
+   "色盲模拟",
+   "查看图片在红色盲、绿色盲、蓝色盲或全色盲眼中的样子。"
+  ],
+  "image-color-blindness": [
+   "色盲检测（图片）",
+   "并排对比图片在四种色觉类型下的效果。"
+  ],
+  "screenshot-studio": [
+   "截图美化",
+   "为截图添加边框、渐变背景、内边距和阴影，让它更美观。"
+  ],
+  "macos-window-frame": [
+   "macOS 窗口边框",
+   "为截图套上带红绿灯按钮的 macOS 窗口。"
+  ],
+  "windows-window-frame": [
+   "Windows 窗口边框",
+   "为截图套上 Windows 风格的窗口边框。"
+  ],
+  "browser-mockup": [
+   "浏览器样机",
+   "将截图放入浏览器窗口，可自定义地址栏。"
+  ],
+  "phone-mockup": [
+   "手机样机",
+   "将截图放入现代手机边框中。"
+  ],
+  "laptop-mockup": [
+   "笔记本样机",
+   "将截图放到笔记本电脑屏幕上。"
+  ],
+  "image-border": [
+   "添加边框和相框",
+   "为图片添加纯色边框或相框卡纸。"
+  ],
+  "rounded-corners": [
+   "图片圆角",
+   "为图片添加圆角，边角透明。"
+  ],
+  "circle-crop": [
+   "圆形裁剪",
+   "将图片裁剪为圆形，非常适合做头像。"
+  ],
+  "meme-generator": [
+   "表情包制作",
+   "添加经典的上下表情包文字、字幕条或自由文字。"
+  ],
+  "add-caption": [
+   "图片加标题",
+   "在图片上方或下方添加标题栏。"
+  ],
+  "add-text-to-image": [
+   "图片加文字",
+   "在图片任意位置添加文字，字体和样式可自选。"
+  ],
+  "image-watermark": [
+   "图片加水印",
+   "为单张或多张图片添加文字或 Logo 水印。"
+  ],
+  "image-combine": [
+   "图片拼接",
+   "将图片横向、纵向或按网格拼接，可设置间距和背景。"
+  ],
+  "screenshot-stitch-horizontal": [
+   "图片横向拼接",
+   "将图片按相同高度从左到右无缝拼接。"
+  ],
+  "screenshot-stitch-vertical": [
+   "截图纵向拼接",
+   "将截图从上到下拼成一张长图。"
+  ],
+  "contact-sheet": [
+   "照片索引图",
+   "将多张照片以带标注的缩略图排布在一张图上。"
+  ],
+  "sprite-sheet-generator": [
+   "雪碧图生成",
+   "将图标或动画帧打包为一张 PNG，并生成 CSS 和 JSON 图集。"
+  ],
+  "image-split": [
+   "图片分割",
+   "将图片切成网格小图，例如 Instagram 九宫格（3 × 3）。"
+  ],
+  "gif-maker": [
+   "GIF 制作",
+   "将一组图片制作成动态 GIF，可自定义播放时间。"
+  ],
+  "gif-frames": [
+   "GIF 帧提取",
+   "查看动态 GIF 的每一帧，并将需要的帧保存为图片。"
+  ],
+  "image-compare": [
+   "图片对比",
+   "用滑块、叠加或差异图对比两张图片。"
+  ],
+  "image-metadata": [
+   "图片元数据",
+   "查看照片的相机、拍摄参数、日期、GPS 位置，以及所有 EXIF、XMP 和 IPTC 字段。"
+  ],
+  "remove-metadata": [
+   "清除图片元数据",
+   "无损清除照片中的 GPS 位置、相机和日期信息。"
+  ],
+  "image-dimensions": [
+   "图片尺寸查看",
+   "查看单张或多张图片的宽度、高度、宽高比和像素数。"
+  ],
+  "image-viewer": [
+   "图片查看器",
+   "私密查看照片，支持缩放、平移、旋转和原始像素尺寸。"
+  ],
+  "image-to-base64": [
+   "图片转 Base64",
+   "将图片转为 Data URL，或可直接粘贴的 HTML、CSS、Markdown 代码。"
+  ],
+  "image-to-ico": [
+   "图片转 ICO",
+   "制作包含多种尺寸的 Windows 和浏览器 .ico 图标。"
+  ],
+  "favicon-generator": [
+   "Favicon 生成",
+   "用一个 Logo 生成网站所需的全部 Favicon，并附上可直接粘贴的 HTML 标签。"
+  ],
+  "app-icon-generator": [
+   "App 图标生成",
+   "用一张图片生成 iOS、Android 和 Web 应用所需的全部尺寸图标。"
+  ],
+  "text-favicon": [
+   "文字 / Emoji Favicon",
+   "用字母或 Emoji 搭配彩色背景形状制作 Favicon。"
+  ],
+  "color-extractor": [
+   "图片取色",
+   "点击任意像素获取 HEX、RGB 或 HSL 颜色值，带放大镜。"
+  ],
+  "image-palette": [
+   "图片提取配色",
+   "提取图片的主色调，生成可用于 CSS、Tailwind 或设计工具的调色板。"
+  ],
+  "image-to-ascii": [
+   "图片转 ASCII 字符画",
+   "将图片转为纯字符或彩色的文字画。"
+  ],
+  "remove-background": [
+   "纯色背景去除",
+   "将纯色背景变为透明，边缘干净利落。"
+  ],
+  "remove-white-background": [
+   "白底去除",
+   "将 Logo 或商品图的白色背景变为透明。"
+  ],
+  "green-screen-remover": [
+   "绿幕抠图",
+   "抠除绿幕或蓝幕，并去除边缘溢色。"
+  ],
+  "signature-extractor": [
+   "签名提取",
+   "将纸上的签名提取为透明 PNG，便于用在文档中。"
+  ],
+  "image-redact": [
+   "模糊与打码",
+   "对人脸、车牌和个人信息进行像素化、模糊或涂黑处理。"
+  ],
+  "webcam-photo": [
+   "摄像头拍照",
+   "用摄像头拍照，支持定时和镜像。"
+  ],
+  "background-generator": [
+   "背景图生成",
+   "生成任意尺寸的渐变壁纸和背景，并附带对应的 CSS。"
+  ],
+  "css-pattern-generator": [
+   "CSS 图案生成",
+   "用纯 CSS 或图片生成条纹、圆点、网格和格子图案。"
+  ],
+  "mesh-gradient-generator": [
+   "网格渐变生成",
+   "生成柔和融合的网格渐变，并附带对应的 CSS。"
+  ],
+  "noise-texture-generator": [
+   "噪点纹理生成",
+   "按你的配色生成无缝的颗粒、云朵和大理石纹理。"
+  ],
+  "pattern-generator": [
+   "图案生成",
+   "生成六边形、波浪、三角形等无缝 SVG 图案。"
+  ],
+  "placeholder-image": [
+   "占位图生成",
+   "生成任意尺寸的占位图，支持 PNG、JPEG、WebP 或 SVG。"
+  ],
+  "photo-editor": [
+   "照片编辑",
+   "调整曝光、颜色和白平衡，添加滤镜，裁剪或旋转照片。"
+  ],
+  "character-counter": [
+   "字符统计",
+   "统计含空格和不含空格的字符数，并检查帖子、短信和 SEO 的字数限制。"
+  ],
+  "line-counter": [
+   "行数统计",
+   "统计任意文本的行数、空行数和最长的一行。"
+  ],
+  "paragraph-counter": [
+   "段落统计",
+   "统计段落数、句子数和每段的字数。"
+  ],
+  "sentence-counter": [
+   "句子统计",
+   "统计句子数，查看平均句长，找出过长的句子。"
+  ],
+  "reading-time": [
+   "阅读时长计算",
+   "估算一段文字的阅读时长和朗读时长。"
+  ],
+  "text-analyzer": [
+   "文本分析",
+   "所有统计数据一目了然，附带可读性评分和高频词。"
+  ],
+  "duplicate-word-finder": [
+   "重复词查找",
+   "查找“the the”这类连续重复的词，以及你最常重复使用的词。"
+  ],
+  "repeated-phrase-finder": [
+   "重复短语查找",
+   "查找多次出现的短语，从两个词到整句都能识别。"
+  ],
+  "case-converter": [
+   "大小写转换",
+   "将文本转为句首大写、全小写、全大写、标题大写等格式。"
+  ],
+  "fancy-text-generator": [
+   "花式字体生成",
+   "将文字转为粗体、花体、哥特体、圆圈字等 Unicode 样式，随处可粘贴。"
+  ],
+  "bold-text-generator": [
+   "粗体字生成",
+   "生成粘贴到帖子和个人简介中依然保持加粗的文字。"
+  ],
+  "italic-text-generator": [
+   "斜体字生成",
+   "生成随处可粘贴的斜体字，即使在不支持格式的地方也能用。"
+  ],
+  "cursive-text-generator": [
+   "花体字生成",
+   "生成可复制粘贴的英文花体和哥特体字母。"
+  ],
+  "bubble-text": [
+   "圆圈字",
+   "把字母放进圆圈或方框：可复制粘贴的 ⓑⓤⓑⓑⓛⓔ 文字。"
+  ],
+  "small-caps-text": [
+   "小型大写字母",
+   "生成 ꜱᴍᴀʟʟ ᴄᴀᴘꜱ 小型大写字母或上标小字母。"
+  ],
+  "strikethrough-text": [
+   "删除线文字",
+   "在不支持格式的地方为文字添加删除线或下划线。"
+  ],
+  "upside-down-text": [
+   "倒置文字",
+   "将文字上下颠倒，或反向书写。"
+  ],
+  "fancy-to-plain-text": [
+   "花式字体转普通文本",
+   "将粗体、花体、圆圈字等花式 Unicode 字母还原为普通文字。"
+  ],
+  "encrypt-text": [
+   "文本加密",
+   "使用 AES-256 加密，用密码锁定消息。"
+  ],
+  "decrypt-text": [
+   "文本解密",
+   "解锁在本站用密码加密的消息。"
+  ],
+  "text-redactor": [
+   "文本脱敏",
+   "分享文本前隐藏邮箱、电话号码、银行卡号和姓名。"
+  ],
+  "extract-emails": [
+   "提取邮箱地址",
+   "从任意文本中提取所有邮箱地址，自动去重。"
+  ],
+  "extract-urls": [
+   "提取网址",
+   "从任意文本中提取所有链接，或只提取域名。"
+  ],
+  "extract-phone-numbers": [
+   "提取电话号码",
+   "查找文本中的电话号码，并统一格式列出。"
+  ],
+  "extract-numbers": [
+   "提取数字",
+   "从文本中提取数字，需要时可计算总和与平均值。"
+  ],
+  "extract-hashtags": [
+   "提取话题标签",
+   "列出帖子或文本中的所有话题标签及其出现次数。"
+  ],
+  "extract-mentions": [
+   "提取 @提及",
+   "列出帖子或文本中的所有 @提及。"
+  ],
+  "find-replace": [
+   "查找替换",
+   "替换文本中的词语或模式，支持区分大小写和全词匹配。"
+  ],
+  "remove-duplicate-lines": [
+   "删除重复行",
+   "删除重复的行，保留第一次或最后一次出现的行。"
+  ],
+  "remove-empty-lines": [
+   "删除空行",
+   "删除空白行，或在段落之间保留一行。"
+  ],
+  "remove-extra-spaces": [
+   "删除多余空格",
+   "将连续空格和制表符合并为单个空格。"
+  ],
+  "trim-whitespace": [
+   "去除首尾空白",
+   "删除每行开头和结尾的空格与制表符。"
+  ],
+  "text-cleaner": [
+   "文本清理",
+   "清理从 PDF、Word 或网页粘贴的文本：去除不可见字符、异常空格和多余空行。"
+  ],
+  "smart-quotes": [
+   "弯引号转直引号",
+   "将弯引号和破折号转为普通符号，也可反向转换。"
+  ],
+  "sort-lines": [
+   "行排序",
+   "按字母、数字或长度对行排序。"
+  ],
+  "reverse-lines": [
+   "行倒序",
+   "反转行的顺序、每行中词的顺序或字母顺序。"
+  ],
+  "shuffle-lines": [
+   "行随机打乱",
+   "随机打乱行的顺序，适用于抽签、测验和名单。"
+  ],
+  "line-numbers": [
+   "添加行号",
+   "在每行开头添加行号，或删除行号。"
+  ],
+  "strip-html-tags": [
+   "去除 HTML 标签",
+   "删除 HTML 标签，保留可读的纯文本。"
+  ],
+  "html-to-markdown": [
+   "HTML 转 Markdown",
+   "将包括表格和代码在内的 HTML 转为整洁的 Markdown。"
+  ],
+  "markdown-to-html": [
+   "Markdown 转 HTML",
+   "将 Markdown 转为 HTML 代码片段或完整页面。"
+  ],
+  "markdown-editor": [
+   "Markdown 编辑器",
+   "带工具栏和实时预览的 Markdown 编辑器，草稿保存在本设备上。"
+  ],
+  "markdown-preview": [
+   "Markdown 预览",
+   "粘贴 Markdown 即可查看渲染效果，支持表格和任务列表。"
+  ],
+  "markdown-formatter": [
+   "Markdown 格式化",
+   "整理 Markdown：统一列表格式、对齐表格、规范间距。"
+  ],
+  "markdown-toc": [
+   "Markdown 目录生成",
+   "根据 Markdown 文档的标题生成带链接的目录。"
+  ],
+  "markdown-link-extractor": [
+   "Markdown 链接提取",
+   "列出 Markdown 文档中的所有链接和图片。"
+  ],
+  "markdown-diff": [
+   "Markdown 对比",
+   "对比两份 Markdown 文档，可选择忽略格式变化。"
+  ],
+  "text-diff": [
+   "文本对比",
+   "对比两段文本，逐行、逐词查看改动。"
+  ],
+  "lorem-ipsum": [
+   "Lorem Ipsum 生成",
+   "按段落、句子、单词或列表项生成占位文本。"
+  ],
+  "unit-converter": [
+   "单位换算",
+   "一次换算长度、重量、体积、温度、能量、压强等单位。"
+  ],
+  "length-converter": [
+   "长度换算",
+   "在米、英尺、英寸、英里等各种长度单位之间换算。"
+  ],
+  "area-converter": [
+   "面积换算",
+   "换算平方米、平方英尺、英亩、公顷等面积单位。"
+  ],
+  "volume-converter": [
+   "体积换算",
+   "换算升、加仑、杯、液量盎司和立方单位。"
+  ],
+  "weight-converter": [
+   "重量换算",
+   "换算千克、磅、盎司、英石和吨。"
+  ],
+  "speed-converter": [
+   "速度换算",
+   "换算 km/h、mph、节、米每秒和马赫。"
+  ],
+  "temperature-converter": [
+   "温度换算",
+   "换算摄氏度、华氏度、开尔文和兰氏度。"
+  ],
+  "bytes-converter": [
+   "字节换算",
+   "换算字节、KB、MB、GB、TB，以及基于 1024 的 KiB、MiB、GiB。"
+  ],
+  "add-days": [
+   "日期加减",
+   "计算若干天、工作日、周、月或年之后（之前）的日期。"
+  ],
+  "age-calculator": [
+   "年龄计算",
+   "精确计算年龄（年、月、日），以及距下次生日还有几天。"
+  ],
+  "date-difference": [
+   "日期间隔计算",
+   "计算两个日期之间相差的天数、周数、月数和年数。"
+  ],
+  "working-days": [
+   "工作日计算",
+   "计算两个日期之间的工作日，自动跳过周末和你设定的节假日。"
+  ],
+  "duration-calculator": [
+   "时长计算",
+   "计算两个日期时间之间相差的天数、小时和分钟。"
+  ],
+  "time-calculator": [
+   "时间计算器",
+   "加减小时、分钟和秒，例如 1:45 + 2h 30m。"
+  ],
+  "week-number": [
+   "周数查询",
+   "查询任意日期的 ISO 周数，以及该周涵盖的日期。"
+  ],
+  "iso-8601-formatter": [
+   "ISO 8601 格式化",
+   "将日期时间转为 ISO 8601、RFC 2822、周日期、序数日期和 Unix 格式。"
+  ],
+  "relative-time": [
+   "相对时间",
+   "将日期转为“3 天前”或“2 小时后”这样的表述，支持多种语言。"
+  ],
+  "average-calculator": [
+   "平均数计算",
+   "计算一组数字的平均数、中位数、众数、极差和标准差。"
+  ],
+  "weighted-average": [
+   "加权平均数",
+   "计算权重不同的数值的平均值，例如带权重的成绩。"
+  ],
+  "exponent-calculator": [
+   "乘方与开方计算",
+   "计算任意次幂或任意次方根，大数结果精确无误。"
+  ],
+  "factorial-calculator": [
+   "阶乘计算",
+   "精确计算 n!，即使 n 上千也没问题。"
+  ],
+  "fraction-calculator": [
+   "分数计算",
+   "分数和带分数的加减乘除。"
+  ],
+  "gcd-lcm": [
+   "最大公约数与最小公倍数",
+   "求最大公约数和最小公倍数，并显示质因数分解。"
+  ],
+  "logarithm-calculator": [
+   "对数计算",
+   "计算以 10、e、2 或任意数为底的对数。"
+  ],
+  "modulo-calculator": [
+   "取模计算",
+   "计算 a mod n，并说明不同编程语言对负数取模的差异。"
+  ],
+  "percentage-calculator": [
+   "百分比计算",
+   "解答各类百分比问题：Y 的 X% 是多少、X 占 Y 的百分之几等。"
+  ],
+  "percentage-change": [
+   "百分比变化",
+   "计算两个数值之间的增长或下降百分比。"
+  ],
+  "prime-checker": [
+   "质数判断",
+   "判断一个数是否为质数并查看其质因数，最多支持 40 位。"
+  ],
+  "proportion-calculator": [
+   "比例计算",
+   "求解 A : B = C : x 中的未知数。"
+  ],
+  "quadratic-solver": [
+   "一元二次方程求解",
+   "求解 ax² + bx + c = 0，给出实根或复根以及顶点。"
+  ],
+  "ratio-calculator": [
+   "比率计算",
+   "化简比率，并按比例缩放到新数值。"
+  ],
+  "roman-numerals": [
+   "罗马数字转换",
+   "将数字与罗马数字互相转换，并显示每一步。"
+  ],
+  "number-to-words": [
+   "数字转英文",
+   "将任意数字写成英文单词，支持基数词、序数词以及 million 或 lakh 计数方式。"
+  ],
+  "amount-in-words": [
+   "金额大写（支票）",
+   "将金额转为文字，用于填写支票，支持多种货币。"
+  ],
+  "emi-calculator": [
+   "等额月供计算",
+   "计算贷款的每月等额还款（EMI）、总利息和每年剩余本金。"
+  ],
+  "loan-calculator": [
+   "贷款计算器",
+   "查看贷款的月供和总利息，以及提前还款能省多少。"
+  ],
+  "mortgage-calculator": [
+   "房贷计算器",
+   "估算房贷的每月总支出，包括税费、保险和 PMI。"
+  ],
+  "compound-interest": [
+   "复利计算",
+   "查看在复利和每月定投下储蓄如何增长。"
+  ],
+  "simple-interest": [
+   "单利计算",
+   "计算单利和本息合计。"
+  ],
+  "sip-calculator": [
+   "定投计算器",
+   "估算每月定投（SIP）能增长到多少，可设置每年递增。"
+  ],
+  "cagr-calculator": [
+   "CAGR 计算",
+   "计算两个数值之间的复合年增长率。"
+  ],
+  "inflation-calculator": [
+   "通货膨胀计算",
+   "查看未来的物价水平，或未来一笔钱相当于现在的多少。"
+  ],
+  "roi-calculator": [
+   "ROI 计算",
+   "计算投资回报率，包括总回报率和年化回报率。"
+  ],
+  "rule-of-72": [
+   "72 法则",
+   "估算在给定收益率下资金翻倍所需的时间，或所需的收益率。"
+  ],
+  "savings-goal": [
+   "储蓄目标计算",
+   "计算每月需存多少钱才能在指定日期前达成目标。"
+  ],
+  "salary-calculator": [
+   "时薪 ↔ 年薪换算",
+   "在时薪、日薪、周薪、月薪和年薪之间换算。"
+  ],
+  "discount-calculator": [
+   "折扣计算",
+   "计算折后价和节省金额，支持叠加折扣和税费。"
+  ],
+  "tip-calculator": [
+   "小费计算",
+   "计算小费金额，并按人数分摊账单。"
+  ],
+  "split-bill": [
+   "AA 分账计算",
+   "按每人点的菜分摊账单，并公平分摊税费、小费和共享菜品。"
+  ],
+  "unit-price": [
+   "单价比较",
+   "比较每克、每升或每件的价格，找出最划算的选择。"
+  ],
+  "vat-calculator": [
+   "增值税 / 消费税计算",
+   "为价格加上税费，或从总价中扣除税费。"
+  ],
+  "freelance-rate-calculator": [
+   "自由职业报价计算",
+   "根据期望收入算出所需的时薪和日薪。"
+  ],
+  "electricity-cost-calculator": [
+   "电费计算",
+   "计算设备每天、每月和每年的用电成本。"
+  ],
+  "fuel-cost-calculator": [
+   "油费计算",
+   "按公里或英里估算出行的油费。"
+  ],
+  "bmi-calculator": [
+   "BMI 计算",
+   "按公制或美制单位计算身体质量指数，并给出健康体重范围。"
+  ],
+  "calorie-calculator": [
+   "卡路里计算（TDEE）",
+   "估算每日消耗的热量，以及减重或增重的目标摄入量。"
+  ],
+  "pace-calculator": [
+   "跑步配速计算",
+   "计算每公里和每英里的配速，并预测 5 公里到马拉松的完赛时间。"
+  ],
+  "resolution-calculator": [
+   "分辨率计算",
+   "根据分辨率计算宽高比、像素数、打印尺寸和像素密度。"
+  ],
+  "qr-generator": [
+   "二维码生成",
+   "为链接、文本、邮箱、电话、短信和地点生成 QR 二维码，可自定义颜色和 Logo。"
+  ],
+  "vcard-qr": [
+   "名片二维码（vCard）",
+   "将联系人信息转为二维码，扫码即可直接存入手机通讯录。"
+  ],
+  "wifi-qr": [
+   "Wi-Fi 二维码",
+   "生成访客扫码即可连接 Wi-Fi 的二维码，并可打印成卡片。"
+  ],
+  "qr-scanner": [
+   "二维码扫描",
+   "用摄像头扫描二维码，或从照片、截图中识别。"
+  ],
+  "barcode-generator": [
+   "条形码生成",
+   "生成 Code 128、EAN、UPC、Code 39、ITF-14 和 ISBN 条形码，支持 PNG 或 SVG。"
+  ],
+  "ean-barcode": [
+   "EAN-13 条形码",
+   "生成 EAN-13 商品条形码，自动计算校验位。"
+  ],
+  "upc-barcode": [
+   "UPC-A 条形码",
+   "生成适用于美国和加拿大的 UPC-A 商品条形码，自动添加校验位。"
+  ],
+  "timer": [
+   "倒计时器",
+   "带预设、闹铃和到时通知的计时器。"
+  ],
+  "countdown-timer": [
+   "倒数日",
+   "倒数距离任意日期或活动还有多少天、小时和分钟。"
+  ],
+  "stopwatch": [
+   "秒表",
+   "精确的秒表，支持分圈计时、最快和最慢分段以及快捷键。"
+  ],
+  "pomodoro-timer": [
+   "番茄钟",
+   "按时段专注工作，穿插短休息和长休息，切换时响铃提醒。"
+  ],
+  "world-clock": [
+   "世界时钟",
+   "查看世界各地城市的时间，白天黑夜一目了然。"
+  ],
+  "timezone-converter": [
+   "时区换算",
+   "在不同时区之间换算时间，并找出各地都合适的会议时间。"
+  ],
+  "metronome": [
+   "节拍器",
+   "稳定的节拍器，支持敲击测速、重音和细分节拍。"
+  ],
+  "noise-generator": [
+   "白噪音 / 粉红噪音 / 棕色噪音",
+   "播放白噪音、粉红噪音或棕色噪音，助你专注或入睡，带睡眠定时。"
+  ],
+  "tone-generator": [
+   "音调生成器",
+   "播放任意频率的音调，支持音符和多种波形。"
+  ],
+  "dice-roller": [
+   "掷骰子与抛硬币",
+   "用 2d6+3 这样的写法掷任意骰子，或抛硬币。"
+  ],
+  "random-number": [
+   "随机数生成",
+   "在任意范围内抽取随机数，可选择是否允许重复。"
+  ],
+  "random-picker": [
+   "随机抽取",
+   "从名单中抽取中奖者、随机分组或打乱顺序。"
+  ],
+  "random-name": [
+   "随机姓名生成",
+   "生成来自多种文化的随机姓名。"
+  ],
+  "random-color": [
+   "随机颜色生成",
+   "生成随机颜色和配色方案，并锁定你喜欢的颜色。"
+  ],
+  "scientific-calculator": [
+   "科学计算器",
+   "支持三角函数、对数、乘方和历史记录的科学计算器。"
+  ],
+  "scientific-calculator-pro": [
+   "科学计算器专业版",
+   "功能完整的科学计算器：反三角和双曲函数、存储、常数、数字格式和历史记录。"
+  ],
+  "csv-analyzer": [
+   "CSV 分析",
+   "逐列分析数据：类型、缺失值、唯一值数量、取值范围和异常值。"
+  ],
+  "csv-chart": [
+   "CSV 图表",
+   "将 CSV 数据绘制成柱状图、条形图、折线图或散点图，并保存为 PNG 或 SVG。"
+  ],
+  "csv-studio": [
+   "CSV 编辑器",
+   "在类似电子表格的网格中编辑 CSV：修改单元格、重命名和排序列、增删行。"
+  ],
+  "csv-cleaner": [
+   "CSV 清洗",
+   "去除空格、删除空行空列、修正数字格式、整理列名。"
+  ],
+  "csv-duplicates": [
+   "重复行查找",
+   "按整行或指定列比较，查找并删除重复行。"
+  ],
+  "csv-missing": [
+   "缺失值分析",
+   "查看每列缺失值的数量，然后填充或删除。"
+  ],
+  "csv-sort-filter": [
+   "数据排序与筛选",
+   "按多列排序，只保留符合筛选条件的行。"
+  ],
+  "csv-split-column": [
+   "拆分列",
+   "将一列拆分为多列，例如把全名拆成名和姓。"
+  ],
+  "csv-merge-columns": [
+   "合并列",
+   "用分隔符或模板将多列合并为一列。"
+  ],
+  "csv-formatter": [
+   "CSV 格式化",
+   "以统一的引号和换行符重写 CSV，或输出为对齐表格、Markdown 表格。"
+  ],
+  "csv-delimiter-converter": [
+   "CSV 分隔符转换",
+   "在逗号、分号、制表符和竖线分隔符之间切换。"
+  ],
+  "csv-to-tsv": [
+   "CSV 转 TSV",
+   "将逗号分隔值转为制表符分隔值。"
+  ],
+  "tsv-to-csv": [
+   "TSV 转 CSV",
+   "将制表符分隔值或从电子表格复制的单元格转为 CSV。"
+  ],
+  "statistics-calculator": [
+   "统计计算器",
+   "平均数、中位数、众数、四分位数、标准差、偏度、置信区间和异常值。"
+  ],
+  "standard-deviation": [
+   "标准差计算",
+   "分步计算样本或总体的标准差和方差。"
+  ],
+  "percentile-calculator": [
+   "百分位数计算",
+   "计算一组数字的任意百分位数，或某个值的百分位排名。"
+  ],
+  "camel-case": [
+   "camelCase 小驼峰",
+   "将名称和短语逐行转为 camelCase。"
+  ],
+  "pascal-case": [
+   "PascalCase 大驼峰",
+   "将名称和短语转为用于类和类型的 PascalCase。"
+  ],
+  "snake-case": [
+   "snake_case 蛇形命名",
+   "将名称和短语转为 snake_case。"
+  ],
+  "constant-case": [
+   "CONSTANT_CASE 常量命名",
+   "将名称转为用于常量和环境变量的 CONSTANT_CASE。"
+  ],
+  "kebab-case": [
+   "kebab-case 短横线命名",
+   "将名称和短语转为用于 URL 和 CSS 的 kebab-case。"
+  ],
+  "dot-case": [
+   "dot.case 点号命名",
+   "将名称转为用于配置键的 dot.case。"
+  ],
+  "path-case": [
+   "path/case 路径命名",
+   "将名称转为用于文件和路由路径的 path/case。"
+  ],
+  "title-case": [
+   "Title Case 标题大写",
+   "规范地将英文标题首字母大写，正确处理虚词和缩写。"
+  ],
+  "sentence-case": [
+   "Sentence case 句首大写",
+   "修正全大写文本：转为小写，并将每句首字母大写。"
+  ],
+  "uppercase": [
+   "转大写",
+   "将文本全部转为大写字母。"
+  ],
+  "lowercase": [
+   "转小写",
+   "将文本全部转为小写字母。"
+  ],
+  "slug-generator": [
+   "Slug 生成",
+   "将标题转为干净的 URL slug，自动去除重音和符号。"
+  ],
+  "ascii-converter": [
+   "文本 ⇄ ASCII 码",
+   "将文本转为十进制或十六进制字符码，也可反向转换。"
+  ],
+  "binary-converter": [
+   "文本 ⇄ 二进制",
+   "将文本与二进制字节互相转换，完整支持 Unicode。"
+  ],
+  "octal-converter": [
+   "文本 ⇄ 八进制",
+   "将文本与八进制字节互相转换。"
+  ],
+  "hex-encoder": [
+   "Hex 编码",
+   "将文本转为十六进制字节，分隔符可自选。"
+  ],
+  "hex-decoder": [
+   "Hex 解码",
+   "将十六进制字节还原为可读文本。"
+  ],
+  "base32-encoder": [
+   "Base32 编码 / 解码",
+   "将文本编码为 Base32（RFC 4648），或解码还原。"
+  ],
+  "code-point-converter": [
+   "文本 ⇄ Unicode 码点",
+   "显示每个字符的 U+ 码点，或将码点转为文本。"
+  ],
+  "unicode-converter": [
+   "Unicode 转义转换",
+   "为 JavaScript、JSON、Python、CSS 或 HTML 转义和反转义 Unicode。"
+  ],
+  "html-entities": [
+   "HTML 编码",
+   "转义文本以便在 HTML 中安全使用，支持命名实体或数字实体。"
+  ],
+  "html-decode": [
+   "HTML 解码",
+   "将 &amp; 和 &eacute; 这类 HTML 实体还原为字符。"
+  ],
+  "rot13": [
+   "ROT13",
+   "编码或解码 ROT13 和 ROT47 文本。"
+  ],
+  "morse-code": [
+   "摩斯密码翻译",
+   "将文本与摩斯密码互译，自动识别转换方向。"
+  ],
+  "regex-escape": [
+   "正则转义",
+   "转义特殊字符，让文本在正则表达式中按字面匹配。"
+  ],
+  "json-escape": [
+   "JSON 转义",
+   "转义文本，以便放入 JSON 字符串中。"
+  ],
+  "json-unescape": [
+   "JSON 反转义",
+   "将转义过的 JSON 字符串还原为纯文本。"
+  ],
+  "json-minifier": [
+   "JSON 压缩",
+   "删除 JSON 中的所有空白，使其体积尽可能小。"
+  ],
+  "json-sort-keys": [
+   "JSON 键排序",
+   "按字母顺序对每个 JSON 对象的键排序。"
+  ],
+  "json-flatten": [
+   "JSON 扁平化",
+   "将嵌套 JSON 展平为 user.address.city 这样的单层键。"
+  ],
+  "json-unflatten": [
+   "JSON 反扁平化",
+   "根据 user.address.city 这样的点号键重建嵌套 JSON。"
+  ],
+  "json-validator": [
+   "JSON 校验",
+   "检查 JSON 是否有效，并精确定位错误位置。"
+  ],
+  "json-to-typescript": [
+   "JSON 转 TypeScript",
+   "根据示例 JSON 生成 TypeScript 接口或类型。"
+  ],
+  "json-schema": [
+   "JSON Schema 生成",
+   "根据示例 JSON 生成 JSON Schema，包含必填键和格式。"
+  ],
+  "yaml-json": [
+   "YAML ⇄ JSON",
+   "将 YAML 转为 JSON，或将 JSON 转为 YAML。"
+  ],
+  "json-to-sql": [
+   "JSON 转 SQL INSERT",
+   "将 JSON 记录转为 SQL INSERT 语句，可选生成 CREATE TABLE。"
+  ],
+  "csv-to-sql": [
+   "CSV 转 SQL INSERT",
+   "将 CSV 文件转为 SQL INSERT 语句，自动识别列类型。"
+  ],
+  "sql-in-clause": [
+   "SQL IN 子句生成",
+   "将一组值转为 SQL IN (...) 子句。"
+  ],
+  "css-formatter": [
+   "CSS 格式化",
+   "将压缩或杂乱的 CSS 格式化为整洁易读的规则。"
+  ],
+  "css-minifier": [
+   "CSS 压缩",
+   "安全地删除注释和空白，缩小 CSS 体积。"
+  ],
+  "html-formatter": [
+   "HTML 格式化",
+   "缩进并整理 HTML，让结构清晰易读。"
+  ],
+  "html-minifier": [
+   "HTML 压缩",
+   "删除注释和多余空白，缩小 HTML 体积。"
+  ],
+  "xml-formatter": [
+   "XML 格式化",
+   "先检查 XML 格式是否规范，再缩进以便阅读。"
+  ],
+  "xml-validator": [
+   "XML 校验",
+   "检查 XML 格式是否规范，并定位错误所在行。"
+  ],
+  "yaml-formatter": [
+   "YAML 格式化",
+   "重新缩进并整理 YAML，同时保留注释。"
+  ],
+  "sql-formatter": [
+   "SQL 格式化",
+   "格式化 PostgreSQL、MySQL、SQL Server 等数据库的 SQL 查询。"
+  ],
+  "sql-minifier": [
+   "SQL 压缩",
+   "将 SQL 压缩到尽可能少的行，不改动字符串内容。"
+  ],
+  "uuid-generator": [
+   "UUID 生成",
+   "批量生成 UUID（v4 随机或 v7 按时间排序）。"
+  ],
+  "nanoid-generator": [
+   "Nano ID 生成",
+   "生成简短、URL 安全的唯一 ID，可自定义长度和字符集。"
+  ],
+  "random-string": [
+   "随机字符串生成",
+   "按指定字符和长度生成随机字符串。"
+  ],
+  "secret-generator": [
+   "密钥生成",
+   "为 JWT、会话和 API 令牌生成高强度密钥。"
+  ],
+  "rsa-key-generator": [
+   "RSA 密钥生成",
+   "生成 RSA 密钥对（2048–4096 位），输出 PEM 或 JWK 格式。"
+  ],
+  "ssh-key-generator": [
+   "SSH 密钥生成",
+   "生成 OpenSSH 格式的 Ed25519 或 RSA SSH 密钥。"
+  ],
+  "key-pair-generator": [
+   "密钥对生成",
+   "生成 ECDSA、Ed25519 或 RSA 密钥对，输出 PEM 或 JWK 格式。"
+  ],
+  "jwt-generator": [
+   "JWT 生成 / 签名",
+   "使用 HS256、RS256 或 ES256 创建并签名 JWT，还可验证签名。"
+  ],
+  "totp-generator": [
+   "两步验证码生成（TOTP）",
+   "根据密钥实时显示 2FA 验证码，并可创建测试密钥和设置链接。"
+  ],
+  "file-hash": [
+   "文件哈希 / 校验和",
+   "计算文件的 MD5、SHA-1、SHA-256 和 SHA-512 校验和并进行比对。"
+  ],
+  "hash-generator": [
+   "哈希生成",
+   "用 MD5、SHA-1、SHA-256、SHA-512、CRC32 或 HMAC 计算文本哈希。"
+  ],
+  "jwt-decoder": [
+   "JWT 解码",
+   "解码 JWT，查看其头部、声明和过期时间。"
+  ],
+  "regex-tester": [
+   "正则表达式测试",
+   "测试正则表达式，实时高亮匹配、分组并支持替换。"
+  ],
+  "regex-library": [
+   "常用正则表达式",
+   "现成且经过测试的正则表达式，涵盖邮箱、URL、日期、IP 等。"
+  ],
+  "regex-match-extractor": [
+   "正则匹配提取",
+   "从文本中提取正则表达式的所有匹配项。"
+  ],
+  "regex-splitter": [
+   "正则拆分",
+   "以正则表达式为分隔符，将文本拆分成多行。"
+  ],
+  "url-parser": [
+   "URL 解析",
+   "将 URL 拆解为协议、主机、路径、查询参数和片段。"
+  ],
+  "query-string-parser": [
+   "查询字符串解析",
+   "将 URL 查询字符串转为易读的 JSON。"
+  ],
+  "query-string-builder": [
+   "查询字符串构建",
+   "构建查询参数编码正确的 URL。"
+  ],
+  "url-cleaner": [
+   "URL 清理",
+   "删除链接中的 utm_、fbclid、gclid 等跟踪参数。"
+  ],
+  "utm-cleaner": [
+   "UTM 清理",
+   "只删除链接中的 utm_ 参数。"
+  ],
+  "utm-builder": [
+   "UTM 链接生成",
+   "生成带 utm_source、utm_medium 和 utm_campaign 的推广跟踪链接。"
+  ],
+  "github-url-parser": [
+   "GitHub URL 解析",
+   "从任意 GitHub URL 中获取所有者、仓库、分支和路径，以及克隆链接和原始文件链接。"
+  ],
+  "ip-converter": [
+   "IP 地址转换",
+   "将 IPv4 地址转为整数、十六进制、二进制和 IPv6 形式。"
+  ],
+  "subnet-calculator": [
+   "子网 / CIDR 计算",
+   "计算子网的网络地址、子网掩码、广播地址和主机范围。"
+  ],
+  "cidr-splitter": [
+   "子网划分",
+   "将一个网络划分为多个大小相等的子网。"
+  ],
+  "ip-range-to-cidr": [
+   "IP 范围转 CIDR",
+   "将起止 IP 范围转为数量最少的 CIDR 地址块。"
+  ],
+  "ipv6-calculator": [
+   "IPv6 计算",
+   "展开、压缩并分析 IPv6 地址和前缀。"
+  ],
+  "timestamp-converter": [
+   "时间戳转换",
+   "在 Unix 时间戳、ISO 8601 和任意时区的日期之间转换。"
+  ],
+  "unix-timestamp": [
+   "Unix 时间戳",
+   "实时查看当前 Unix 时间戳，并将任意时间戳转为日期。"
+  ],
+  "cron-helper": [
+   "Cron 表达式助手",
+   "用通俗的语言解释 cron 表达式，并列出接下来的运行时间。"
+  ],
+  "semver-parser": [
+   "SemVer 解析",
+   "将版本号拆分为主版本、次版本、修订号、预发布和构建信息。"
+  ],
+  "semver-calculator": [
+   "SemVer 计算",
+   "对版本排序，检查是否符合 ^1.2 等范围，并查看下一个版本号。"
+  ],
+  "curl-generator": [
+   "cURL 命令生成",
+   "通过表单生成 cURL 命令：请求方法、URL、请求头、认证和请求体。"
+  ],
+  "fetch-generator": [
+   "fetch() 代码生成",
+   "为 HTTP 请求生成 JavaScript fetch() 代码。"
+  ],
+  "axios-generator": [
+   "Axios 代码生成",
+   "为 HTTP 请求生成 Axios 代码。"
+  ],
+  "httpie-generator": [
+   "HTTPie 命令生成",
+   "为 HTTP 请求生成 HTTPie 命令。"
+  ],
+  "curl-converter": [
+   "cURL 转换",
+   "将 cURL 命令转为 fetch、Axios、Python requests 或 HTTPie 代码。"
+  ],
+  "http-client": [
+   "HTTP 客户端",
+   "直接在浏览器中发送 HTTP 请求并查看响应。"
+  ],
+  "html-playground": [
+   "HTML / CSS / JS 在线运行",
+   "编写 HTML、CSS 和 JavaScript，在沙盒中实时预览并查看控制台。"
+  ],
+  "javascript-playground": [
+   "JavaScript 在线运行",
+   "在安全沙盒中运行 JavaScript 并查看控制台输出。"
+  ],
+  "json-viewer": [
+   "JSON 查看器",
+   "以可折叠树形结构浏览 JSON，支持搜索和复制路径。"
+  ],
+  "json-studio": [
+   "JSON 工作台",
+   "编辑、格式化、压缩、排序、浏览和查询 JSON，一站搞定。"
+  ],
+  "json-diff": [
+   "JSON 对比",
+   "对比两份 JSON 文档，列出所有新增、删除和修改的值。"
+  ],
+  "json-path": [
+   "JSONPath 测试",
+   "针对你的 JSON 测试 JSONPath 表达式，支持过滤器。"
+  ],
+  "diff-checker": [
+   "差异对比",
+   "并排对比两段文本，查看改动的行和词。"
+  ],
+  "mock-data-generator": [
+   "模拟数据生成",
+   "生成逼真的虚拟数据记录，输出 JSON、CSV 或 SQL。"
+  ],
+  "mock-json": [
+   "模拟 JSON 生成",
+   "按所选字段生成虚拟 JSON 数据。"
+  ],
+  "mock-csv": [
+   "模拟 CSV 生成",
+   "按所选列生成虚拟 CSV 文件。"
+  ],
+  "sql-insert-generator": [
+   "SQL INSERT 生成",
+   "将从电子表格粘贴的行、CSV 或 JSON 转为 SQL INSERT 语句。"
+  ],
+  "hex-viewer": [
+   "十六进制查看器",
+   "以十六进制和 ASCII 查看任意文件的字节，并识别其真实类型。"
+  ],
+  "keyboard-tester": [
+   "键盘按键检测",
+   "查看每次按键的 key、code 和 keyCode，并测试键盘。"
+  ],
+  "browser-info": [
+   "浏览器信息",
+   "查看你的浏览器、屏幕、偏好设置、硬件和支持的功能。"
+  ],
+  "user-agent": [
+   "User-Agent 解析",
+   "从任意 User-Agent 字符串中识别浏览器、系统和设备。"
+  ],
+  "chmod-calculator": [
+   "chmod 计算",
+   "在复选框、八进制（755）和 rwx 表示法之间转换 Unix 权限。"
+  ],
+  "number-base-converter": [
+   "进制转换",
+   "在十进制、十六进制、八进制、二进制和三十六进制之间转换数字。"
+  ],
+  "unicode-inspector": [
+   "Unicode 字符查看",
+   "查看每个字符的码点、类别和 UTF-8 字节。"
+  ],
+  "whitespace-visualizer": [
+   "空白字符可视化",
+   "显示文本中的空格、制表符、换行符和不可见字符。"
+  ],
+  "git-branch-name": [
+   "Git 分支名生成",
+   "将任务标题转为规范的 Git 分支名。"
+  ],
+  "conventional-commit": [
+   "Conventional Commits 提交信息生成",
+   "按 Conventional Commits 规范编写提交信息。"
+  ],
+  "gitignore-generator": [
+   "Gitignore 生成",
+   "基于语言、框架和编辑器模板生成 .gitignore 文件。"
+  ],
+  "git-commands": [
+   "Git 命令速查",
+   "搜索常用 Git 命令，附带通俗易懂的说明。"
+  ],
+  "http-status": [
+   "HTTP 状态码",
+   "查询每个 HTTP 状态码的含义。"
+  ],
+  "http-headers-reference": [
+   "HTTP 请求头参考",
+   "查询常用 HTTP 头及示例，包括 CORS 和安全相关头部。"
+  ],
+  "mime-lookup": [
+   "MIME 类型查询",
+   "根据文件扩展名查询 MIME 类型，或根据类型查询扩展名。"
+  ],
+  "ascii-table": [
+   "ASCII 码表",
+   "全部 128 个 ASCII 码的十进制、十六进制、八进制和二进制表示。"
+  ],
+  "base64": [
+   "Base64 编码",
+   "将 Unicode 文本转为 Base64 字符串。"
+  ],
+  "base64-decode": [
+   "Base64 解码",
+   "将 Base64 解码为可读的 UTF-8 文本。"
+  ],
+  "url-encoder": [
+   "URL 编码",
+   "对文本进行百分号编码，以便用于 URL 组件。"
+  ],
+  "url-decoder": [
+   "URL 解码",
+   "将百分号编码的文本还原为可读字符。"
+  ],
+  "color-tools": [
+   "取色器",
+   "选取颜色并在 HEX、RGB、HSL、HSV、HWB、CMYK、Lab 和 OKLCH 之间转换，附带浅色和深色色阶。"
+  ],
+  "palette-generator": [
+   "配色生成",
+   "根据色彩和谐规则或 50–950 色阶生成调色板，锁定喜欢的颜色，并导出 CSS 或 Tailwind。"
+  ],
+  "contrast-checker": [
+   "对比度检测",
+   "按 WCAG AA 和 AAA 标准检查文字与背景色，并给出最接近的达标颜色。"
+  ],
+  "gradient-generator": [
+   "渐变生成",
+   "设计线性、径向和锥形 CSS 渐变，色标数量不限，并可保存为图片。"
+  ],
+  "css-shadow": [
+   "阴影生成",
+   "从预设开始叠加 box-shadow，调整偏移、模糊、扩展和颜色，并复制 CSS。"
+  ],
+  "border-radius": [
+   "圆角生成",
+   "单独设置每个角的圆角，或用八个值做出有机形状，并复制 border-radius CSS。"
+  ],
+  "css-blob-generator": [
+   "CSS 不规则形状生成",
+   "用纯 CSS border-radius 制作有机的不规则形状，还可在形状间添加动画。"
+  ],
+  "css-button-generator": [
+   "CSS 按钮生成",
+   "设置按钮的颜色、内边距、圆角、边框和悬停效果，然后复制 HTML 和 CSS。"
+  ],
+  "css-noise-generator": [
+   "CSS 噪点生成",
+   "用小巧的 SVG 滤镜为纯色或渐变背景添加胶片颗粒噪点，无需图片文件。"
+  ],
+  "glassmorphism-generator": [
+   "玻璃拟态生成",
+   "制作带背景模糊、着色和边框的毛玻璃卡片，在多彩背景上预览效果。"
+  ],
+  "neumorphism-generator": [
+   "新拟态生成",
+   "用成对的亮暗阴影制作柔和凸起的 UI 形状：平面、凹陷、凸起或按下。"
+  ],
+  "neo-brutalism-generator": [
+   "新粗野主义生成",
+   "为卡片和按钮打造粗边框、硬偏移阴影和平涂色彩，带有触感按压效果。"
+  ],
+  "text-shadow-generator": [
+   "文字阴影生成",
+   "叠加文字阴影，做出霓虹、3D、描边和复古效果，并复制 CSS。"
+  ],
+  "type-scale": [
+   "字号比例",
+   "根据基础字号和比例生成固定或流式的模块化字号体系，可实时预览并导出 CSS 变量。"
+  ],
+  "clamp-generator": [
+   "CSS clamp() 生成",
+   "生成流式 CSS clamp() 值，在两个屏幕宽度之间从最小值平滑增长到最大值。"
+  ],
+  "responsive-font-calculator": [
+   "响应式字号计算",
+   "计算从手机到桌面的流式字号，查看常见屏幕宽度下的字号，并复制 CSS。"
+  ],
+  "spacing-calculator": [
+   "间距计算",
+   "构建统一的间距体系（线性、T 恤尺码、斐波那契或模块化），并导出为 CSS 变量。"
+  ],
+  "px-to-rem": [
+   "px ⇄ rem / em 换算",
+   "在任意根字号下互换像素与 rem、em，附常用尺寸对照表。"
+  ],
+  "viewport-calculator": [
+   "视口单位换算",
+   "针对任意屏幕尺寸，在 vw、vh、vmin、vmax 和像素之间换算。"
+  ],
+  "grid-calculator": [
+   "8px 网格计算",
+   "将任意尺寸对齐到最接近的网格单位倍数，并查看附近的网格步长。"
+  ],
+  "golden-ratio": [
+   "黄金比例计算",
+   "按黄金比例分割长度，或求出较长和较短部分，并给出相应的尺寸序列。"
+  ],
+  "aspect-ratio": [
+   "宽高比计算",
+   "根据宽高比求出缺失的宽度或高度，化简比例，并获取常见尺寸和 CSS。"
+  ],
+  "dpi-calculator": [
+   "DPI 与打印尺寸",
+   "查看图片在指定 DPI 下的打印尺寸、某打印尺寸所需的像素，或屏幕的 PPI。"
+  ],
+  "svg-tools": [
+   "SVG 查看器",
+   "打开或粘贴 SVG，在任意背景上查看和缩放，并保存为 PNG、Data URI 或 JSX。"
+  ],
+  "svg-inspector": [
+   "SVG 检查器",
+   "查看 SVG 的尺寸、viewBox、元素、颜色、字体和 ID，并提示脚本和缺失标题等问题。"
+  ],
+  "svg-optimizer": [
+   "SVG 优化",
+   "用 SVGO 压缩 SVG 文件：删除元数据、精简数值、合并路径，并对比优化前后。"
+  ],
+  "font-inspector": [
+   "字体预览",
+   "打开 TTF、OTF、WOFF 或 WOFF2 字体进行预览，查看所有字形，并读取名称、可变轴和特性。"
+  ],
+  "font-pairing": [
+   "字体搭配",
+   "在示例文章上试用标题与正文字体组合（支持你自己的字体文件），并复制 CSS。"
+  ],
+  "code-to-image": [
+   "代码转图片",
+   "将代码转为带语法高亮、窗口边框和背景的图片，方便分享。"
+  ],
+  "css-playground": [
+   "CSS 在线调试",
+   "针对你自己的 HTML 编写 CSS，在手机、平板和桌面宽度下实时预览。"
+  ],
+  "invoice-generator": [
+   "发票生成",
+   "创建包含 Logo、明细、税费和折扣的专业发票，并保存为 PDF。"
+  ],
+  "proforma-invoice": [
+   "形式发票",
+   "在交货前发送预开发票，包含买方、卖方、收货地址和销售条款。"
+  ],
+  "quote-generator": [
+   "报价单生成",
+   "制作带有效期、明细和签字栏的报价单或估价单，并保存为 PDF。"
+  ],
+  "receipt-generator": [
+   "收据生成",
+   "制作包含付款方式、商品和“已付款”印章的收据，可直接打印或保存。"
+  ],
+  "bill-generator": [
+   "简易账单生成",
+   "为商店、咖啡馆或服务快速开具账单，包含商品、数量和合计。"
+  ],
+  "credit-note": [
+   "贷项通知单",
+   "针对之前的发票开具贷项通知单，用于退款、退货或更正。"
+  ],
+  "purchase-order": [
+   "采购订单生成",
+   "为供应商创建采购订单，包含 SKU、数量、价格、交货日期和收货地址。"
+  ],
+  "packing-slip": [
+   "装箱单",
+   "打印列明箱内物品的装箱单，包含订购数量、发货数量和物流信息。"
+  ],
+  "expense-report": [
+   "报销单",
+   "按日期和类别列出业务开支，扣除预支款，生成应报销金额的 PDF。"
+  ],
+  "invoice-hours": [
+   "工时转发票",
+   "将工作时长转为发票：以 1:30 或 9:00–10:30 格式录入时间，按计费单位取整，并按费率计费。"
+  ],
+  "break-even-calculator": [
+   "盈亏平衡计算",
+   "计算需要卖出多少件才能覆盖固定成本，以及不同销量下的利润。"
+  ],
+  "commission-calculator": [
+   "佣金计算",
+   "按固定比例或阶梯比例计算销售佣金，以及加上底薪后的总收入。"
+  ],
+  "conversion-rate": [
+   "转化率计算",
+   "计算转化率、每位访客带来的收入，以及达到目标转化率时的转化数。"
+  ],
+  "cpc-calculator": [
+   "CPC 计算",
+   "计算广告活动的单次点击成本，或一定预算能买到多少点击。"
+  ],
+  "cpm-calculator": [
+   "CPM 计算",
+   "已知其中两项，即可求出 CPM、活动花费或展示次数。"
+  ],
+  "ctr-calculator": [
+   "CTR 计算",
+   "根据点击次数和展示次数计算点击率，以及达到目标 CTR 所需的点击数。"
+  ],
+  "markup-calculator": [
+   "加价率计算",
+   "根据成本和加价率计算售价，或根据售价计算加价率和利润率。"
+  ],
+  "profit-margin": [
+   "利润率计算",
+   "计算毛利率、净利率、利润和加价率，或达到目标利润率所需的售价。"
+  ],
+  "revenue-calculator": [
+   "营收计算",
+   "根据单价和销量计算每日到每年的营收，可选按月增长预测。"
+  ],
+  "roas-calculator": [
+   "ROAS 计算",
+   "衡量广告支出回报率、按你的利润率计算的盈亏平衡 ROAS，以及扣除广告费后的利润。"
+  ],
+  "social-character-counter": [
+   "社交平台字数统计",
+   "按各平台自己的规则，统计 X、Threads、Bluesky、Instagram、LinkedIn、YouTube、短信等的字符数。"
+  ],
+  "thread-splitter": [
+   "长帖拆分",
+   "将长文本按句子拆分成带编号的串帖，适用于 X、Threads、Bluesky 或 Mastodon。"
+  ],
+  "caption-formatter": [
+   "文案排版",
+   "保留 Instagram 文案中的空行，并将话题标签移到末尾或首条评论。"
+  ],
+  "line-break-formatter": [
+   "换行排版",
+   "保留帖子中的空行，将 PDF 中断开的行合并成段落，或去除不可见的空白。"
+  ],
+  "hashtag-formatter": [
+   "话题标签格式化",
+   "将词语和短语转为 CamelCase 或小写的规范话题标签，自动去重。"
+  ],
+  "social-image-maker": [
+   "社交配图制作",
+   "为任意平台设计帖子配图，支持照片、背景、标题和安全区参考线。"
+  ],
+  "profile-picture-maker": [
+   "头像制作",
+   "用照片或姓名首字母制作圆形或方形头像，搭配多彩背景。"
+  ],
+  "instagram-post-image": [
+   "Instagram 帖子图（1080×1080）",
+   "用你的照片、配色和文字制作正方形 Instagram 帖子图。"
+  ],
+  "instagram-story-image": [
+   "Instagram 快拍图（1080×1920）",
+   "制作竖版快拍或 Reels 封面，并标出会被 Instagram 遮挡的区域。"
+  ],
+  "linkedin-banner-image": [
+   "LinkedIn 横幅（1584×396）",
+   "制作 LinkedIn 个人主页横幅，并标出头像遮挡的位置。"
+  ],
+  "linkedin-post-image": [
+   "LinkedIn 帖子图（1200×627）",
+   "用标题和照片制作 LinkedIn 帖子图或链接配图。"
+  ],
+  "x-header-image": [
+   "X / Twitter 头图（1500×500）",
+   "制作 X 主页头图，并标出头像位置和手机端裁切范围。"
+  ],
+  "x-post-image": [
+   "X / Twitter 帖子图（1600×900）",
+   "制作 16:9 的 X 帖子配图，在时间线中不会被裁切。"
+  ],
+  "youtube-banner-image": [
+   "YouTube 频道横幅（2560×1440）",
+   "制作 YouTube 频道横幅，并标出在手机、电脑和电视上都能显示的安全区。"
+  ],
+  "youtube-thumbnail-image": [
+   "YouTube 缩略图（1280×720）",
+   "用照片、大字和撞色设计醒目的 YouTube 缩略图。"
+  ],
+  "og-image-maker": [
+   "Open Graph 分享图（1200×630）",
+   "制作网页在社交应用和聊天中分享时显示的链接预览图。"
+  ],
+  "social-image-resizer": [
+   "社交图片尺寸调整",
+   "围绕焦点将一张照片一次裁切成各平台所需尺寸，并打包为 ZIP 下载。"
+  ],
+  "file-inspector": [
+   "文件检查",
+   "根据内容识别文件的真实类型、文件名是否匹配，并查看哈希值、熵和开头字节。"
+  ],
+  "file-type-detector": [
+   "文件类型检测",
+   "批量检查文件的真实类型，标记名不副实的文件，例如被改名为 .pdf 的程序。"
+  ],
+  "file-size-analyzer": [
+   "文件大小分析",
+   "查看文件夹中哪些文件类型和文件最占空间，附图表和最大文件列表。"
+  ],
+  "folder-inspector": [
+   "文件夹概览",
+   "以树形结构浏览文件夹的大小和文件数，找出隐藏文件、空文件以及对 Windows 来说过长的路径。"
+  ],
+  "duplicate-files": [
+   "重复文件查找",
+   "找出内容相同的文件（即使文件名不同），并查看重复文件浪费了多少空间。"
+  ],
+  "file-compare": [
+   "文件对比",
+   "逐字节检查两个文件是否完全相同、找出第一处差异，或查看文本文件中改动的行。"
+  ],
+  "batch-rename": [
+   "批量重命名",
+   "用模式、编号、日期和查找替换批量重命名文件，逐一预览新文件名，并打包为 ZIP 下载。"
+  ],
+  "encrypt-file": [
+   "文件加密",
+   "使用 AES-256-GCM 为任意文件设置密码，只有你的密码才能打开。"
+  ],
+  "decrypt-file": [
+   "文件解密",
+   "打开用“文件加密”工具加密的文件，并校验文件未被篡改。"
+  ],
+  "zip-browser": [
+   "压缩包浏览",
+   "无需全部解压即可查看 ZIP、TAR、GZ 压缩包，以及 DOCX、EPUB 等基于 ZIP 的文件，支持预览。"
+  ],
+  "zip-tool": [
+   "ZIP 解压",
+   "从 ZIP、TAR 或 GZ 压缩包中解压全部或部分文件，浏览器支持时可直接解压到文件夹。"
+  ],
+  "zip-create": [
+   "ZIP 压缩",
+   "将文件和文件夹打包为 ZIP，保留目录结构，可选择压缩级别。"
+  ],
+  "exif-viewer": [
+   "EXIF 查看器",
+   "查看照片暴露了哪些信息：位置、相机、序列号、日期，以及所有 EXIF、XMP 和 IPTC 字段。"
+  ],
+  "exif-remover": [
+   "EXIF 清除",
+   "清除照片中的位置、相机和日期信息，且不重新压缩。"
+  ],
+  "jwt-inspect": [
+   "令牌检查",
+   "解码 JWT 并检查过期时间和签名，还能识别泄露的 GitHub、Stripe、AWS 等 API 密钥。"
+  ],
+  "password-generator": [
+   "密码生成",
+   "用你选择的字符生成高强度随机密码，并估算强度和破解时间。"
+  ],
+  "passphrase-generator": [
+   "口令短语生成",
+   "用随机单词（EFF 词表）生成好记的口令短语，强度足以用作主密码。"
+  ],
+  "pin-generator": [
+   "PIN 码生成",
+   "生成随机 PIN 码，避开 1234、1111 和出生年份等易猜组合。"
+  ],
+  "random-hex": [
+   "随机十六进制生成",
+   "利用浏览器的安全随机源，为 ID、nonce 和密钥生成随机十六进制字符串。"
+  ],
+  "random-base64": [
+   "随机 Base64 / 密钥生成",
+   "生成 Base64、Base64url 或十六进制格式的随机密钥，用于 HMAC、JWT、会话和 API 令牌。"
+  ],
+  "audio-converter": [
+   "音频格式转换",
+   "将 MP3、M4A、FLAC、OGG、WAV 或视频中的声音转为 WAV、MP3、M4A 或 OGG。"
+  ],
+  "audio-trimmer": [
+   "音频剪辑",
+   "在波形上拖动选区，从歌曲或录音中剪出片段，或删除某一段。"
+  ],
+  "audio-fade": [
+   "音频淡入淡出",
+   "为音轨的开头和结尾添加平滑的淡入淡出。"
+  ],
+  "audio-volume": [
+   "音量调整",
+   "以分贝为单位增大或减小音量，峰值自动限幅，不会削波失真。"
+  ],
+  "normalize-audio": [
+   "音频响度标准化",
+   "将响度统一到 −14 LUFS（流媒体）、−16 LUFS（播客）或指定峰值电平。"
+  ],
+  "audio-speed": [
+   "音频变速",
+   "像磁带一样加快或放慢音频，音调随之改变。"
+  ],
+  "audio-tempo": [
+   "变速不变调",
+   "加快或放慢语音、音乐的速度，而不改变音调。"
+  ],
+  "audio-pitch": [
+   "音频变调",
+   "按半音升高或降低音调，不改变时长。"
+  ],
+  "remove-silence": [
+   "去除静音",
+   "自动剪掉录音中的长时间停顿，并在语音前后保留少许空白。"
+  ],
+  "reverse-audio": [
+   "音频倒放",
+   "倒放任意音频并保存。"
+  ],
+  "stereo-to-mono": [
+   "立体声 ↔ 单声道",
+   "将立体声混为单声道、将单声道转为立体声、双声道使用同一侧，或交换左右声道。"
+  ],
+  "audio-joiner": [
+   "音频合并",
+   "按任意顺序将多个音频文件合并为一个，可选交叉淡化。"
+  ],
+  "audio-inspector": [
+   "音频信息查看",
+   "查看音频文件的格式、码率、采样率、响度、峰值和削波情况。"
+  ],
+  "audio-waveform": [
+   "波形查看器",
+   "查看任意音频文件的波形，可放大细看并保存为 PNG 或 SVG。"
+  ],
+  "audio-spectrogram": [
+   "音频频谱图",
+   "以对数或线性刻度查看各频率随时间的分布，并保存为图片。"
+  ],
+  "video-trim": [
+   "视频剪辑",
+   "剪掉视频的开头和结尾，尽可能无需重新编码。"
+  ],
+  "video-crop": [
+   "视频裁剪",
+   "将视频裁剪为任意区域或比例，例如适合社交媒体的 1:1、9:16 或 4:5。"
+  ],
+  "video-resize": [
+   "视频尺寸调整",
+   "将视频缩小到 1080p、720p 或更低。"
+  ],
+  "video-rotate": [
+   "视频旋转 / 翻转",
+   "把横躺的视频转正，或镜像翻转。"
+  ],
+  "video-speed": [
+   "视频变速",
+   "制作视频的延时或慢动作版本。"
+  ],
+  "video-compress": [
+   "视频压缩",
+   "按你选择的画质和大小，大幅缩小视频文件。"
+  ],
+  "video-converter": [
+   "视频格式转换",
+   "在 MP4、WebM、MOV 和 MKV 之间转换视频。"
+  ],
+  "mute-video": [
+   "视频去除声音",
+   "去除视频中的声音，画面无需重新编码。"
+  ],
+  "extract-audio": [
+   "视频提取音频",
+   "将视频音轨保存为 M4A、MP3、WAV 或 OGG，尽可能无损直接复制。"
+  ],
+  "video-inspector": [
+   "视频元数据",
+   "查看视频的编码、分辨率、帧率、码率、音频和标签。"
+  ],
+  "video-frames": [
+   "视频帧提取",
+   "以原始尺寸保存任意一帧，或将多个等间隔的帧保存为图片。"
+  ],
+  "video-thumbnails": [
+   "视频缩略图",
+   "为整段视频生成带时间戳的缩略图索引图。"
+  ],
+  "video-to-gif": [
+   "视频转 GIF",
+   "将短视频片段转为动态 GIF，可选择帧率、尺寸和颜色。"
+  ],
+  "gif-maker-media": [
+   "图片转 GIF",
+   "用一组图片制作动态 GIF，可设置时间和循环。"
+  ],
+  "screen-recorder": [
+   "屏幕录制",
+   "录制整个屏幕、单个窗口或标签页，可同时录制系统声音和麦克风。"
+  ],
+  "webcam-recorder": [
+   "摄像头录像",
+   "用摄像头录制带声音的视频，并保存为 WebM 或 MP4。"
+  ],
+  "voice-recorder": [
+   "录音机",
+   "带音量电平表的录音工具，可保存为 WebM、MP3 或 WAV。"
+  ],
+  "binaural-beats": [
+   "双耳节拍",
+   "生成适合耳机收听的双耳节拍，提供从 δ 波到 γ 波的预设。"
+  ],
+  "dtmf-generator": [
+   "DTMF 拨号音生成",
+   "播放并保存任意数字的电话按键音。"
+  ],
+  "frequency-sweep": [
+   "扫频信号",
+   "生成从低频到高频的扫频信号，用于测试音箱和听力。"
+  ]
+ }
+}
