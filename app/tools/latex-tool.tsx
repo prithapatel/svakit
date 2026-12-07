@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import type { Tool } from "@/lib/tools";
 import {
-  compilerFiles, isTextPath, latexEnginePath, mainFile, newProject, outline, parseTexLog, safeProjectPath, snippets, symbols,
+  compilerFiles, isTextPath, latexEngineVersion, mainFile, newProject, outline, parseTexLog, safeProjectPath, snippets, symbols,
   templates, type LatexEngine, type LatexFile, type LatexIssue, type LatexProject, type TemplateId,
 } from "@/lib/latex";
 import { useStorageReady, useStored, writeStored } from "../local-store";
@@ -44,7 +44,7 @@ function useLatexEngine() {
   }, []);
   const ensure = useCallback(() => {
     if (worker.current) return worker.current;
-    const created = new Worker(latexEnginePath + "latex-worker.js");
+    const created = new Worker(`/latex-worker.js?engine=${latexEngineVersion}`);
     created.onmessage = ({ data }) => {
       if (data.type === "progress") setState({ status: "loading", loaded: data.loaded, total: data.total });
       else if (data.type === "ready") setState({ status: "ready" });

@@ -4,5 +4,6 @@ out
 node_modules
 public/pdf-renderer
 public/latex
+public/latex-worker.js
 tsconfig.tsbuildinfo
 next-env.d.ts
