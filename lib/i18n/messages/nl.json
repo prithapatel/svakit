@@ -54,6 +54,14 @@
   "removedFromHistory": "{name} uit geschiedenis verwijderd",
   "clearHistory": "Geschiedenis wissen",
   "historyCleared": "Geschiedenis gewist",
+  "recentFiles": "Recente bestanden",
+  "recentTools": "Recente tools",
+  "fileSaved": "Opgeslagen",
+  "moreFiles": "+{count} meer",
+  "removeFileFromRecent": "{name} uit recente bestanden verwijderen",
+  "removedFromRecentFiles": "{name} uit recente bestanden verwijderd",
+  "recentFilesCleared": "Recente bestanden gewist",
+  "clearFiles": "Bestanden wissen",
   "undo": "Ongedaan maken",
   "dismiss": "Sluiten",
   "allCount": "Alle {count}",
@@ -72,6 +80,7 @@
   "privacyStorage": "Een paar dingen worden in de lokale opslag van deze browser bewaard, zodat de site je keuzes onthoudt. Ze verlaten dit apparaat nooit en je kunt ze altijd wissen via Instellingen.",
   "privacyItemPrefs": "Je thema en je instellingen voor de zijbalk en offline gebruik",
   "privacyItemTools": "Je favorieten en recent gebruikte tools",
+  "privacyItemFiles": "Namen, groottes en kleine voorbeelden van bestanden die je onlangs hebt geopend (uit te zetten in Instellingen), en kopieën van de bestanden alleen als je ‘Keep copies’ aanzet",
   "privacyItemDrafts": "Concepten die sommige tools voor je bewaren, zoals Markdown-tekst, facturen, handtekeningen en klokken",
   "privacyOfflineTitle": "Offline kopie",
   "privacyOffline": "Offline gebruik staat uit tot je het aanzet in Instellingen. Als offline gebruik aan staat, worden de pagina’s die je opent in de cache van deze browser bewaard, zodat ze zonder verbinding werken. Zet je het uit in Instellingen, dan wordt die kopie verwijderd.",
@@ -112,7 +121,7 @@
   "faqSizeQ": "Is er een maximale bestandsgrootte?",
   "faqSizeA": "Svakit stelt geen limiet. Heel grote bestanden worden beperkt door het geheugen van je apparaat, dus een telefoon kan moeite hebben met een bestand dat een computer makkelijk aankan.",
   "faqEnglishQ": "Waarom zijn de tools in het Engels?",
-  "faqEnglishA": "Menu’s, toolnamen en pagina’s zijn vertaald in 21 talen. De tools zelf zijn voorlopig in het Engels.",
+  "faqEnglishA": "Menu’s, toolnamen en pagina’s zijn vertaald in {count} talen. De tools zelf zijn voorlopig in het Engels.",
   "faqClearQ": "Hoe wis ik mijn gegevens?",
   "faqClearA": "Wis de geschiedenis op de pagina Recent, verwijder favorieten op de pagina Favorieten, of wis alles in één keer in Instellingen. Je kunt de gegevens van deze site ook in je browser wissen.",
   "faqInstallQ": "Kan ik Svakit als app installeren?",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Markdown-editor",
    "Schrijf Markdown met een werkbalk en live voorbeeld. Je concept blijft op dit apparaat."
+  ],
+  "latex-editor": [
+   "LaTeX-editor",
+   "Schrijf LaTeX en compileer het met TeX Live tot een PDF, gewoon in je browser."
   ],
   "markdown-preview": [
    "Markdown-voorbeeld",

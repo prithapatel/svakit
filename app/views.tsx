@@ -2,13 +2,16 @@
 
 import Link from "@/app/locale-link";
 import { useCallback, useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
-import { ArrowRight, ClipboardPaste, FolderOpen, Search, ShieldCheck, Star, X } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { ArrowRight, ClipboardPaste, File, FileArchive, FileAudio, FileCode, FileImage, FileSpreadsheet, FileText, FileVideo, FolderOpen, Search, ShieldCheck, Star, X } from "lucide-react";
 import { categoryPath, toolPath, tools, toolsForFiles } from "@/lib/tools";
 import type { Tool, ToolCategory } from "@/lib/tools";
 import { useI18n, useToolNames } from "./i18n";
 import { storagePrefixes, useWorkspace } from "./shell";
 import { useStorageReady, useStored } from "./local-store";
 import { setOffline, startOffline } from "./offline";
+import { clearRecentFiles, copiesKey, copiesSize, pruneCopies, recordingKey, removeRecentFile, reopenFiles, restoreRecentFiles, setKeepCopies, setRecording, useRecentFiles } from "./recent-files";
+import { copyLimits, type RecentFile } from "@/lib/recent-files";
 import { button, CategoryIcon, cx, Segmented, Switch, ToolIcon } from "./ui";
 
 // For useSyncExternalStore values that never change after load (like browser support).
@@ -199,6 +202,7 @@ export function QuickAccess() {
 
 export function SavedTools({ mode }: { mode: "favorites" | "recent" }) {
   const { favorites, recents, toggleFavorite, removeRecent, clearHistory, restoreSaved } = useWorkspace();
+  const recentFiles = useRecentFiles();
   const { t } = useI18n();
   const { ready, localize } = useToolNames();
   const [undo, setUndo] = useState<{ message: string; slugs: Tool["slug"][] } | null>(null);
@@ -234,12 +238,15 @@ export function SavedTools({ mode }: { mode: "favorites" | "recent" }) {
   };
 
   return <>
+    {mode === "recent" && <RecentFileList />}
+    {mode === "recent" && recentFiles.length > 0 && <h2 className="mb-1 text-xl font-bold tracking-tight">{t("recentTools")}</h2>}
     {items.length ? <>
       <div className="mb-4 flex min-h-11 flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-muted">{t(items.length === 1 ? "toolCountOne" : "toolCountMany", { count: items.length })}</p>
         {mode === "recent" && <button type="button" className={button("secondary")} onClick={clear}>{t("clearHistory")}</button>}
       </div>
-      <ToolCards items={items} heading="h2" action={action} />
+      {/* Under the "Recent tools" heading when files are listed above, the cards are one level down. */}
+      <ToolCards items={items} heading={mode === "recent" && recentFiles.length > 0 ? "h3" : "h2"} action={action} />
     </> : <EmptyNote>
       <p>{mode === "favorites" ? t("favoritesEmpty") : t("recentEmpty")}</p>
       <Link href="/" className={button("secondary", "mt-3")}>{t("browseTools")}</Link>
@@ -394,8 +401,10 @@ export function Settings() {
     })();
   }, []);
   // Storage use is outside React: measure it again whenever something saved changes.
-  useEffect(() => { measure(); }, [measure, recents, favorites, theme, sidebarCollapsed]);
-  const sidebarId = useId();
+  const recentFiles = useRecentFiles();
+  const recording = useStored(recordingKey) !== "off", keepCopies = useStored(copiesKey) === "on";
+  useEffect(() => { measure(); }, [measure, recents, favorites, theme, sidebarCollapsed, recentFiles]);
+  const sidebarId = useId(), recordingId = useId(), copiesId = useId();
   const storageReady = useStorageReady();
   return <div className="grid max-w-3xl gap-8">
     <p className="text-sm text-muted">Everything here is saved in this browser only. Nothing is synced or sent anywhere.</p>
@@ -411,18 +420,139 @@ export function Settings() {
       <SettingRow title="Recently used tools" description={`Used for “Jump back in” on the home page. ${recents.length} ${recents.length === 1 ? "tool" : "tools"} in your history.`}>
         <button type="button" className={button("secondary")} disabled={recents.length === 0} onClick={clearHistory}>Clear history</button>
       </SettingRow>
+      <SettingRow title="Recent files" htmlFor={recordingId} description={`Remembers the names, sizes, and small previews of files you open, for the home and Recent pages. ${recentFiles.length} ${recentFiles.length === 1 ? "file" : "files"} remembered.`}>
+        <button type="button" className={button("secondary")} disabled={recentFiles.length === 0} onClick={() => void clearRecentFiles()}>Clear</button>
+        <Switch id={recordingId} checked={storageReady ? recording : undefined} onChange={(on) => void setRecording(on)} />
+      </SettingRow>
+      <SettingRow title="Keep copies of recent files" htmlFor={copiesId} description={<>
+        Also keeps the files themselves in this browser, so a recent file opens again with one click. Up to {copyLimits.maxTotalBytes / 1048576} MB in total; files over {copyLimits.maxEntryBytes / 1048576} MB aren’t kept.
+        {!recording && <span className="mt-1 block">Turn on Recent files to use this.</span>}
+      </>}>
+        <Switch id={copiesId} disabled={!recording} checked={storageReady ? keepCopies && recording : undefined} onChange={(on) => void setKeepCopies(on)} />
+      </SettingRow>
     </SettingsGroup>
     <OfflineSettings />
     <SettingsGroup title="Stored data">
       <SettingRow title="Favorites, history, drafts, and preferences"><span className="text-sm font-semibold tabular-nums">{usage ? formatSize(usage.local) : "…"}</span></SettingRow>
-      <SettingRow title="Offline copy of the app"><span className="text-sm font-semibold tabular-nums">{usage?.offline != null ? formatSize(Math.max(0, usage.offline - usage.local)) : usage ? "Not available" : "…"}</span></SettingRow>
+      <SettingRow title="Saved copies of recent files"><span className="text-sm font-semibold tabular-nums">{formatSize(copiesSize(recentFiles))}</span></SettingRow>
+      <SettingRow title="Offline copy of the app"><span className="text-sm font-semibold tabular-nums">{usage?.offline != null ? formatSize(Math.max(0, usage.offline - usage.local - copiesSize(recentFiles))) : usage ? "Not available" : "…"}</span></SettingRow>
       <SettingRow title="Erase all local data" description={<>
-        Removes your favorites, history, drafts, and preferences from this browser, and turns off offline use (deleting the offline copy).
+        Removes your favorites, history, recent files and their copies, drafts, and preferences from this browser, and turns off offline use (deleting the offline copy).
         {erased && <span role="status" className="mt-1 block text-success">Local data erased.</span>}
       </>}>
-        <button type="button" className={button("danger")} disabled={erased && !favorites.length && !recents.length}
-          onClick={() => { if (confirm("Erase all data this site saved in this browser? Favorites, history, drafts, preferences, and the offline copy will be removed.")) { eraseLocalData(); setErased(true); measure(); } }}>Erase</button>
+        <button type="button" className={button("danger")} disabled={erased && !favorites.length && !recents.length && !recentFiles.length}
+          onClick={() => { if (confirm("Erase all data this site saved in this browser? Favorites, history, recent files, drafts, preferences, and the offline copy will be removed.")) { eraseLocalData(); setErased(true); measure(); } }}>Erase</button>
       </SettingRow>
     </SettingsGroup>
   </div>;
+}
+
+/** An icon for a file type, as an element (so no component is chosen during render). */
+function fileIcon(type: string, name: string, className: string) {
+  const props = { className, "aria-hidden": true } as const;
+  if (type.startsWith("image/")) return <FileImage {...props} />;
+  if (type === "application/pdf" || /\.pdf$/i.test(name)) return <FileText {...props} />;
+  if (type.startsWith("audio/")) return <FileAudio {...props} />;
+  if (type.startsWith("video/")) return <FileVideo {...props} />;
+  if (/zip|tar|gzip|compressed/.test(type) || /\.(zip|tar|gz|tgz|7z|rar)$/i.test(name)) return <FileArchive {...props} />;
+  if (/csv|spreadsheet|excel/.test(type) || /\.(csv|tsv|xlsx?)$/i.test(name)) return <FileSpreadsheet {...props} />;
+  if (/json|xml|javascript|html|css/.test(type)) return <FileCode {...props} />;
+  return <File {...props} />;
+}
+
+/** "5 minutes ago" in the page's language. */
+function timeAgo(time: number, locale: string) {
+  const seconds = Math.round((time - Date.now()) / 1000);
+  const units: [Intl.RelativeTimeFormatUnit, number][] = [["year", 31536000], ["month", 2592000], ["week", 604800], ["day", 86400], ["hour", 3600], ["minute", 60]];
+  const format = new Intl.RelativeTimeFormat(locale, { numeric: "auto" });
+  for (const [unit, size] of units) if (Math.abs(seconds) >= size) return format.format(Math.round(seconds / size), unit);
+  return format.format(0, "minute");
+}
+
+/** A recent file's preview: the stored thumbnail for images, otherwise an icon for its type. */
+function FileThumb({ file, size }: { file: RecentFile; size: "sm" | "lg" }) {
+  const box = size === "lg" ? "size-12 rounded-[10px]" : "size-7 rounded-md";
+  // eslint-disable-next-line @next/next/no-img-element -- a tiny data URL from this browser's storage; next/image can't optimize it.
+  return file.thumb ? <img src={file.thumb} alt="" className={cx(box, "shrink-0 border border-line bg-surface-2 object-cover")} />
+    : <span className={cx(box, "grid shrink-0 place-items-center border border-line bg-surface-2 text-muted")}>{fileIcon(file.type, file.name, size === "lg" ? "size-5" : "size-4")}</span>;
+}
+
+/** Opens a recent file: its saved copy when there is one, otherwise just the tool it was opened in. */
+function useOpenRecent() {
+  const { openFiles } = useWorkspace();
+  const router = useRouter();
+  const { href } = useI18n();
+  return async (file: RecentFile) => {
+    const files = await reopenFiles(file);
+    if (files) openFiles(file.slug as Tool["slug"], files); else router.push(href(toolPath(file.slug as Tool["slug"])));
+  };
+}
+
+/** Recent files on the home page, under "Jump back in". Hidden until there is something to show. */
+export function RecentFileChips() {
+  const files = useRecentFiles();
+  const { t } = useI18n();
+  const open = useOpenRecent();
+  if (!files.length) return null;
+  return <section aria-labelledby="recent-files-title" className="mt-4">
+    <h2 id="recent-files-title" className="mb-2 text-sm font-semibold text-muted">{t("recentFiles")}</h2>
+    <ul className="-mx-3 flex gap-2 overflow-x-auto px-3 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">{files.slice(0, 6).map((file) => <li key={file.id} className="shrink-0">
+      {/* Corner radius = preview radius (6px) + padding (8px), like the tool chips above. */}
+      <button type="button" onClick={() => void open(file)} className="inline-flex min-h-11 max-w-64 items-center gap-2.5 rounded-[14px] border border-line bg-surface p-[7px] pe-3.5 text-sm font-semibold hover:border-line-strong hover:bg-surface-2">
+        <FileThumb file={file} size="sm" /><span className="min-w-0 truncate">{file.name}</span>
+      </button>
+    </li>)}</ul>
+  </section>;
+}
+
+/** Recent files on the Recent page: open, remove (with Undo), or clear. */
+function RecentFileList() {
+  const files = useRecentFiles();
+  const { t, locale } = useI18n();
+  const { ready, localize } = useToolNames();
+  const open = useOpenRecent();
+  const [undo, setUndo] = useState<{ message: string; files: RecentFile[] } | null>(null);
+  const actions = useRef(new Map<string, HTMLButtonElement>());
+  const undoButton = useRef<HTMLButtonElement>(null);
+  // Copies of removed files are deleted once Undo is gone (or on the next visit).
+  const dismiss = useCallback(() => { setUndo(null); void pruneCopies(); }, []);
+  useEffect(() => { void pruneCopies(); }, []);
+  if (!ready || (!files.length && !undo)) return null;
+  const toolName = (slug: string) => { const tool = tools.find((item) => item.slug === slug); return tool ? localize(tool).name : slug; };
+  const remove = (file: RecentFile, index: number) => {
+    setUndo({ message: t("removedFromRecentFiles", { name: file.name }), files });
+    removeRecentFile(file.id);
+    const neighbor = files[index + 1] ?? files[index - 1];
+    requestAnimationFrame(() => (neighbor ? actions.current.get(neighbor.id) : undoButton.current)?.focus());
+  };
+  const clear = () => {
+    // Clearing deletes the copies too, so it has no Undo; the list itself can come back without them.
+    setUndo({ message: t("recentFilesCleared"), files: files.map((file) => ({ ...file, saved: false })) });
+    void clearRecentFiles();
+    requestAnimationFrame(() => undoButton.current?.focus());
+  };
+  return <section aria-labelledby="recent-files-heading" className="mb-10">
+    <div className="mb-3 flex min-h-11 flex-wrap items-center justify-between gap-3">
+      <h2 id="recent-files-heading" className="text-xl font-bold tracking-tight">{t("recentFiles")}</h2>
+      {files.length > 0 && <button type="button" className={button("secondary")} onClick={clear}>{t("clearFiles")}</button>}
+    </div>
+    {files.length > 0 && <ul className="grid grid-cols-[minmax(0,1fr)] gap-2 sm:grid-cols-[repeat(2,minmax(0,1fr))]">{files.map((file, index) => {
+      const label = t("removeFileFromRecent", { name: file.name });
+      return <li key={file.id} className="flex items-center gap-1 rounded-2xl border border-line bg-surface p-2 pe-1.5 hover:border-line-strong">
+        <button type="button" onClick={() => void open(file)} className="flex min-w-0 flex-1 items-center gap-3 rounded-[10px] text-start">
+          <FileThumb file={file} size="lg" />
+          <span className="grid min-w-0 gap-0.5">
+            <span className="truncate font-semibold">{file.name}{file.count > 1 && <span className="font-normal text-muted"> {t("moreFiles", { count: file.count - 1 })}</span>}</span>
+            <span className="truncate text-sm text-muted">{toolName(file.slug)} · {formatSize(file.totalSize)} · {timeAgo(file.time, locale)}{file.saved && <> · <span className="font-semibold text-success">{t("fileSaved")}</span></>}</span>
+          </span>
+        </button>
+        <button type="button" ref={(element) => { if (element) actions.current.set(file.id, element); else actions.current.delete(file.id); }}
+          aria-label={label} title={label} onClick={() => remove(file, index)} className="grid size-10 shrink-0 place-items-center rounded-lg text-muted hover:bg-surface-2 hover:text-ink">
+          <X className="size-[1.1rem]" aria-hidden="true" />
+        </button>
+      </li>;
+    })}</ul>}
+    <UndoBar message={undo?.message ?? null} buttonRef={undoButton} onDismiss={dismiss}
+      onUndo={() => { if (undo) restoreRecentFiles(undo.files); setUndo(null); }} />
+  </section>;
 }

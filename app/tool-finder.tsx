@@ -21,7 +21,7 @@ export function ToolFinder({ inline = false, initialQuery = "", onChoose }: { in
   const [active, setActive] = useState(0);
   const { favorites, recents } = useWorkspace();
   // Before anything is typed: the inline finder shows nothing; the dialog suggests favorites, recent tools,
-  // and the most used tools (the catalog lists them first), instead of all 547.
+  // and the most used tools (the catalog lists them first), instead of all of them.
   const suggestions = useMemo(() => {
     const picked = [...new Set([...favorites, ...recents, ...tools.slice(0, 12).map((tool) => tool.slug)])].slice(0, 8);
     return picked.flatMap((slug) => tools.filter((tool) => tool.slug === slug)).map(localize);

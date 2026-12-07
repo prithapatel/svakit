@@ -9,7 +9,7 @@ import { validateMessages } from "../lib/i18n/validate.ts";
 const source = { ui, categories: categoryText, tools: Object.fromEntries(tools.map((tool) => [tool.slug, [tool.name, tool.description]])) };
 
 test("every language has a complete translation", () => {
-  assert.equal(locales.length, 21);
+  assert.equal(locales.length, 23);
   for (const { code } of locales) {
     const messages = JSON.parse(readFileSync(new URL(`../lib/i18n/messages/${code}.json`, import.meta.url), "utf8"));
     assert.deepEqual(validateMessages(source, messages), [], code);

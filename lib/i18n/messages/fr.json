@@ -54,6 +54,14 @@
   "removedFromHistory": "{name} retiré de l’historique",
   "clearHistory": "Effacer l’historique",
   "historyCleared": "Historique effacé",
+  "recentFiles": "Fichiers récents",
+  "recentTools": "Outils récents",
+  "fileSaved": "Enregistré",
+  "moreFiles": "+{count} autres",
+  "removeFileFromRecent": "Retirer {name} des fichiers récents",
+  "removedFromRecentFiles": "{name} retiré des fichiers récents",
+  "recentFilesCleared": "Fichiers récents effacés",
+  "clearFiles": "Effacer les fichiers",
   "undo": "Annuler",
   "dismiss": "Fermer",
   "allCount": "Tous ({count})",
@@ -72,6 +80,7 @@
   "privacyStorage": "Quelques éléments sont enregistrés dans le stockage local de ce navigateur pour que le site se souvienne de vos choix. Ils ne quittent jamais cet appareil, et vous pouvez les effacer à tout moment dans les Paramètres.",
   "privacyItemPrefs": "Votre thème et vos réglages de barre latérale et de mode hors ligne",
   "privacyItemTools": "Vos favoris et les outils utilisés récemment",
+  "privacyItemFiles": "Les noms, tailles et petits aperçus des fichiers ouverts récemment (vous pouvez désactiver cette option dans les Paramètres), et des copies des fichiers seulement si vous activez « Keep copies »",
   "privacyItemDrafts": "Les brouillons que certains outils conservent pour vous, comme du texte Markdown, des factures, des signatures et des horloges",
   "privacyOfflineTitle": "Copie hors ligne",
   "privacyOffline": "L’utilisation hors ligne est désactivée tant que vous ne l’activez pas dans les Paramètres. Quand l’utilisation hors ligne est activée, les pages que vous ouvrez sont conservées dans le cache de ce navigateur pour fonctionner sans connexion. La désactiver dans les Paramètres supprime cette copie.",
@@ -112,7 +121,7 @@
   "faqSizeQ": "Y a-t-il une taille de fichier maximale ?",
   "faqSizeA": "Svakit n’impose aucune limite. Les très gros fichiers dépendent de la mémoire de votre appareil : un téléphone peut peiner sur un fichier qu’un ordinateur traite sans effort.",
   "faqEnglishQ": "Pourquoi les outils sont-ils en anglais ?",
-  "faqEnglishA": "Les menus, les noms des outils et les pages sont traduits en 21 langues. Les outils eux-mêmes sont en anglais pour l’instant.",
+  "faqEnglishA": "Les menus, les noms des outils et les pages sont traduits en {count} langues. Les outils eux-mêmes sont en anglais pour l’instant.",
   "faqClearQ": "Comment effacer mes données ?",
   "faqClearA": "Effacez l’historique sur la page Récents, retirez des favoris sur la page Favoris, ou effacez tout d’un coup dans les Paramètres. Vous pouvez aussi effacer les données de ce site dans votre navigateur.",
   "faqInstallQ": "Puis-je installer Svakit comme une application ?",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Éditeur Markdown",
    "Écrivez en Markdown avec une barre d’outils et un aperçu en direct. Votre brouillon reste sur cet appareil."
+  ],
+  "latex-editor": [
+   "Éditeur LaTeX",
+   "Écrivez en LaTeX et compilez-le en PDF avec TeX Live, directement dans votre navigateur."
   ],
   "markdown-preview": [
    "Aperçu Markdown",

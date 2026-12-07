@@ -54,6 +54,14 @@
   "removedFromHistory": "已从历史记录中移除{name}",
   "clearHistory": "清除历史记录",
   "historyCleared": "历史记录已清除",
+  "recentFiles": "最近的文件",
+  "recentTools": "最近使用的工具",
+  "fileSaved": "已保存",
+  "moreFiles": "+{count} 个",
+  "removeFileFromRecent": "从最近的文件中移除{name}",
+  "removedFromRecentFiles": "已从最近的文件中移除{name}",
+  "recentFilesCleared": "最近的文件已清除",
+  "clearFiles": "清除文件",
   "undo": "撤销",
   "dismiss": "关闭",
   "allCount": "全部 {count}",
@@ -72,6 +80,7 @@
   "privacyStorage": "为了记住你的选择，少量信息会保存在此浏览器的本地存储中。这些信息不会离开此设备，你可以随时在“设置”中清除。",
   "privacyItemPrefs": "主题、侧边栏和离线设置",
   "privacyItemTools": "收藏和最近使用的工具",
+  "privacyItemFiles": "最近打开的文件的名称、大小和小预览图（可在“设置”中关闭），以及文件副本（仅在你开启“Keep copies”后保存）",
   "privacyItemDrafts": "部分工具为你保留的草稿，例如 Markdown 文本、发票、签名和时钟",
   "privacyOfflineTitle": "离线副本",
   "privacyOffline": "离线使用默认关闭，需在“设置”中开启。开启离线使用后，你打开的页面会保存在此浏览器的缓存中，没有网络也能使用。在“设置”中关闭后，该副本会被删除。",
@@ -112,7 +121,7 @@
   "faqSizeQ": "文件大小有限制吗？",
   "faqSizeA": "Svakit 本身没有限制。超大文件受设备内存限制，因此电脑能轻松处理的文件，手机可能难以应付。",
   "faqEnglishQ": "为什么工具界面是英文的？",
-  "faqEnglishA": "菜单、工具名称和页面已翻译成 21 种语言。工具本身目前仍为英文。",
+  "faqEnglishA": "菜单、工具名称和页面已翻译成 {count} 种语言。工具本身目前仍为英文。",
   "faqClearQ": "如何清除我的数据？",
   "faqClearA": "可以在“最近使用”页面清除历史记录，在“收藏”页面移除收藏，或在“设置”中一次性全部清除。你也可以在浏览器中清除本网站的数据。",
   "faqInstallQ": "可以把 Svakit 安装成应用吗？",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Markdown 编辑器",
    "带工具栏和实时预览的 Markdown 编辑器，草稿保存在本设备上。"
+  ],
+  "latex-editor": [
+   "LaTeX 编辑器",
+   "编写 LaTeX 并用 TeX Live 编译为 PDF，全程在浏览器中完成。"
   ],
   "markdown-preview": [
    "Markdown 预览",

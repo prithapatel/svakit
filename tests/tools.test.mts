@@ -5,7 +5,7 @@ import { describeJsonIssue } from "../lib/json-issue.ts";
 import { centeredCrop, moveCrop, orientedSize, resizeCrop } from "../lib/image-edits.ts";
 
 test("every tool has its own route", () => {
-  assert.equal(tools.length, 547);
+  assert.equal(tools.length, 548);
   const routes = new Set(tools.map((tool) => toolPath(tool.slug)));
   assert.equal(routes.size, tools.length);
   for (const route of routes) assert.match(route, /^\/tools\/[a-z0-9-]+\/$/);

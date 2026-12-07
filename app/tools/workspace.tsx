@@ -94,6 +94,7 @@ import { SignalTool, RecorderTool } from "./media-gen-tool";
 import { TextStatsTool } from "./text-stats-tool";
 import { FancyTextTool } from "./fancy-text-tool";
 import { MarkdownTool } from "./markdown-tool";
+import { LatexTool } from "./latex-tool";
 import { CipherTool } from "./cipher-tool";
 import { LoremTool } from "./lorem-tool";
 import { HttpClientTool, RequestBuilderTool } from "./request-tool";
@@ -195,6 +196,7 @@ export function ToolWorkspace({ tool, heading }: { tool: Tool; heading: { name: 
     {tool.kind === "text-stats" && <TextStatsTool tool={tool} />}
     {tool.kind === "fancy-text" && <FancyTextTool tool={tool} />}
     {tool.kind === "markdown" && <ClientOnly><MarkdownTool tool={tool} /></ClientOnly>}
+    {tool.kind === "latex" && <LatexTool tool={tool} />}
     {tool.kind === "cipher" && <CipherTool tool={tool} />}
     {tool.kind === "lorem" && <LoremTool />}
     {tool.kind === "calculator" && (needsClient(tool.slug) ? <ClientOnly><CalculatorTool key={tool.slug} tool={tool} /></ClientOnly> : <CalculatorTool key={tool.slug} tool={tool} />)}

@@ -1,4 +1,6 @@
 import { ChevronDown } from "lucide-react";
+import { format } from "@/lib/i18n/en";
+import { locales } from "@/lib/i18n/locales";
 import type { getMessages } from "@/lib/i18n/messages";
 
 type Ui = Awaited<ReturnType<typeof getMessages>>["ui"];
@@ -8,7 +10,8 @@ export const faqTopics = ["Free", "Upload", "Account", "Offline", "Browsers", "S
 export type FaqTopic = (typeof faqTopics)[number];
 
 const question = (ui: Ui, topic: FaqTopic) => ui[`faq${topic}Q` as keyof Ui];
-const answer = (ui: Ui, topic: FaqTopic) => ui[`faq${topic}A` as keyof Ui];
+// {count} is the number of translations (English not included).
+const answer = (ui: Ui, topic: FaqTopic) => format(ui[`faq${topic}A` as keyof Ui], { count: locales.length });
 
 /** Questions that open to show their answer (native details: works with the keyboard and without JavaScript). */
 export function FaqList({ ui, topics = faqTopics }: { ui: Ui; topics?: readonly FaqTopic[] }) {

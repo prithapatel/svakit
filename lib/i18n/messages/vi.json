@@ -54,6 +54,14 @@
   "removedFromHistory": "Đã xóa {name} khỏi lịch sử",
   "clearHistory": "Xóa lịch sử",
   "historyCleared": "Đã xóa lịch sử",
+  "recentFiles": "Tệp gần đây",
+  "recentTools": "Công cụ gần đây",
+  "fileSaved": "Đã lưu",
+  "moreFiles": "+{count} tệp khác",
+  "removeFileFromRecent": "Xóa {name} khỏi tệp gần đây",
+  "removedFromRecentFiles": "Đã xóa {name} khỏi tệp gần đây",
+  "recentFilesCleared": "Đã xóa tệp gần đây",
+  "clearFiles": "Xóa tệp",
   "undo": "Hoàn tác",
   "dismiss": "Đóng",
   "allCount": "Tất cả {count}",
@@ -72,6 +80,7 @@
   "privacyStorage": "Một vài thông tin được lưu trong bộ nhớ cục bộ của trình duyệt này để trang web nhớ lựa chọn của bạn. Chúng không bao giờ rời khỏi thiết bị và bạn có thể xóa bất cứ lúc nào trong Cài đặt.",
   "privacyItemPrefs": "Giao diện, thanh bên và cài đặt ngoại tuyến của bạn",
   "privacyItemTools": "Mục yêu thích và công cụ dùng gần đây",
+  "privacyItemFiles": "Tên, kích thước và bản xem trước nhỏ của các tệp bạn mở gần đây (có thể tắt trong Cài đặt), và bản sao của tệp chỉ khi bạn bật “Keep copies”",
   "privacyItemDrafts": "Bản nháp một số công cụ giữ cho bạn, như văn bản Markdown, hóa đơn, chữ ký và đồng hồ",
   "privacyOfflineTitle": "Bản sao ngoại tuyến",
   "privacyOffline": "Dùng ngoại tuyến tắt cho đến khi bạn bật trong Cài đặt. Khi bật dùng ngoại tuyến, các trang bạn mở được giữ trong bộ nhớ đệm của trình duyệt này để dùng được khi không có mạng. Tắt trong Cài đặt sẽ xóa bản sao đó.",
@@ -112,7 +121,7 @@
   "faqSizeQ": "Có giới hạn kích thước tệp không?",
   "faqSizeA": "Svakit không đặt giới hạn. Tệp rất lớn phụ thuộc vào bộ nhớ thiết bị, nên điện thoại có thể gặp khó với tệp mà máy tính xử lý dễ dàng.",
   "faqEnglishQ": "Vì sao giao diện công cụ bằng tiếng Anh?",
-  "faqEnglishA": "Menu, tên công cụ và các trang đã được dịch sang 21 ngôn ngữ. Bản thân các công cụ hiện vẫn bằng tiếng Anh.",
+  "faqEnglishA": "Menu, tên công cụ và các trang đã được dịch sang {count} ngôn ngữ. Bản thân các công cụ hiện vẫn bằng tiếng Anh.",
   "faqClearQ": "Làm sao để xóa dữ liệu của tôi?",
   "faqClearA": "Xóa lịch sử ở trang Gần đây, bỏ mục yêu thích ở trang Yêu thích, hoặc xóa tất cả cùng lúc trong Cài đặt. Bạn cũng có thể xóa dữ liệu của trang này trong trình duyệt.",
   "faqInstallQ": "Tôi có thể cài Svakit như một ứng dụng không?",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Trình soạn Markdown",
    "Viết Markdown với thanh công cụ và xem trước trực tiếp. Bản nháp luôn ở trên thiết bị này."
+  ],
+  "latex-editor": [
+   "Trình soạn LaTeX",
+   "Viết LaTeX và biên dịch thành PDF bằng TeX Live, ngay trong trình duyệt."
   ],
   "markdown-preview": [
    "Xem trước Markdown",

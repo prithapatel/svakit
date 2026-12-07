@@ -54,6 +54,14 @@
   "removedFromHistory": "{name} dihapus dari riwayat",
   "clearHistory": "Hapus riwayat",
   "historyCleared": "Riwayat dihapus",
+  "recentFiles": "File terbaru",
+  "recentTools": "Alat terbaru",
+  "fileSaved": "Tersimpan",
+  "moreFiles": "+{count} lainnya",
+  "removeFileFromRecent": "Hapus {name} dari file terbaru",
+  "removedFromRecentFiles": "{name} dihapus dari file terbaru",
+  "recentFilesCleared": "File terbaru dihapus",
+  "clearFiles": "Hapus file",
   "undo": "Urungkan",
   "dismiss": "Tutup",
   "allCount": "Semua {count}",
@@ -72,6 +80,7 @@
   "privacyStorage": "Beberapa hal disimpan di penyimpanan lokal browser ini agar situs mengingat pilihan Anda. Semuanya tidak pernah meninggalkan perangkat ini, dan bisa dihapus kapan saja dari Pengaturan.",
   "privacyItemPrefs": "Tema serta pengaturan sidebar dan offline Anda",
   "privacyItemTools": "Favorit dan alat yang baru digunakan",
+  "privacyItemFiles": "Nama, ukuran, dan pratinjau kecil file yang baru Anda buka (bisa dimatikan di Pengaturan), serta salinan file hanya jika Anda mengaktifkan “Keep copies”",
   "privacyItemDrafts": "Draf yang disimpan beberapa alat untuk Anda, seperti teks Markdown, faktur, tanda tangan, dan jam",
   "privacyOfflineTitle": "Salinan offline",
   "privacyOffline": "Penggunaan offline mati kecuali Anda menyalakannya di Pengaturan. Saat penggunaan offline aktif, halaman yang Anda buka disimpan di cache browser ini agar tetap berfungsi tanpa koneksi. Mematikannya di Pengaturan akan menghapus salinan itu.",
@@ -112,7 +121,7 @@
   "faqSizeQ": "Apakah ada batas ukuran file?",
   "faqSizeA": "Svakit tidak menetapkan batas. File yang sangat besar dibatasi oleh memori perangkat, jadi ponsel mungkin kesulitan dengan file yang mudah ditangani komputer.",
   "faqEnglishQ": "Mengapa tampilan alat berbahasa Inggris?",
-  "faqEnglishA": "Menu, nama alat, dan halaman sudah diterjemahkan ke 21 bahasa. Alatnya sendiri untuk saat ini masih berbahasa Inggris.",
+  "faqEnglishA": "Menu, nama alat, dan halaman sudah diterjemahkan ke {count} bahasa. Alatnya sendiri untuk saat ini masih berbahasa Inggris.",
   "faqClearQ": "Bagaimana cara menghapus data saya?",
   "faqClearA": "Hapus riwayat di halaman Terbaru, hapus favorit di halaman Favorit, atau hapus semuanya sekaligus di Pengaturan. Anda juga bisa menghapus data situs ini di browser.",
   "faqInstallQ": "Bisakah saya memasang Svakit sebagai aplikasi?",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Editor Markdown",
    "Tulis Markdown dengan toolbar dan pratinjau langsung. Draf Anda tetap di perangkat ini."
+  ],
+  "latex-editor": [
+   "Editor LaTeX",
+   "Tulis LaTeX dan kompilasi menjadi PDF dengan TeX Live, langsung di browser Anda."
   ],
   "markdown-preview": [
    "Pratinjau Markdown",

@@ -72,7 +72,7 @@ function Privacy({ ui, toolName }: { ui: Awaited<ReturnType<typeof getMessages>>
       <p>{ui.privacyNetworkContent}</p></> },
     { id: "content", title: ui.privacyContentTitle, body: <p>{ui.privacyContent}</p> },
     { id: "storage", title: ui.privacyStoredTitle, body: <><p>{ui.privacyStorage}</p>
-      <ul className={list}><li>{ui.privacyItemPrefs}</li><li>{ui.privacyItemTools}</li><li>{ui.privacyItemDrafts}</li></ul></> },
+      <ul className={list}><li>{ui.privacyItemPrefs}</li><li>{ui.privacyItemTools}</li><li>{ui.privacyItemFiles}</li><li>{ui.privacyItemDrafts}</li></ul></> },
     { id: "offline", title: ui.privacyOfflineTitle, body: <p>{ui.privacyOffline}</p> },
     { id: "erase", title: ui.privacyEraseTitle, body: <><p>{ui.privacyErase}</p>
       <Link href="/settings/" className="inline-flex min-h-10 w-fit items-center font-semibold text-brand dark:text-accent">{ui.settings}</Link></> },

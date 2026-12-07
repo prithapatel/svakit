@@ -54,6 +54,14 @@
   "removedFromHistory": "{name} aus dem Verlauf entfernt",
   "clearHistory": "Verlauf löschen",
   "historyCleared": "Verlauf gelöscht",
+  "recentFiles": "Zuletzt geöffnete Dateien",
+  "recentTools": "Zuletzt verwendete Tools",
+  "fileSaved": "Gespeichert",
+  "moreFiles": "+{count} weitere",
+  "removeFileFromRecent": "{name} aus den zuletzt geöffneten Dateien entfernen",
+  "removedFromRecentFiles": "{name} aus den zuletzt geöffneten Dateien entfernt",
+  "recentFilesCleared": "Zuletzt geöffnete Dateien gelöscht",
+  "clearFiles": "Dateien entfernen",
   "undo": "Rückgängig",
   "dismiss": "Schließen",
   "allCount": "Alle {count}",
@@ -72,6 +80,7 @@
   "privacyStorage": "Einiges wird im lokalen Speicher dieses Browsers gesichert, damit die Seite sich deine Auswahl merkt. Es verlässt nie dieses Gerät, und du kannst es jederzeit in den Einstellungen löschen.",
   "privacyItemPrefs": "Dein Farbschema sowie Seitenleisten- und Offline-Einstellungen",
   "privacyItemTools": "Deine Favoriten und zuletzt verwendeten Tools",
+  "privacyItemFiles": "Namen, Größen und kleine Vorschauen von Dateien, die du zuletzt geöffnet hast (lässt sich in den Einstellungen ausschalten), und Kopien der Dateien nur, wenn du „Keep copies“ einschaltest",
   "privacyItemDrafts": "Entwürfe, die manche Tools für dich aufbewahren, etwa Markdown-Text, Rechnungen, Unterschriften und Uhren",
   "privacyOfflineTitle": "Offline-Kopie",
   "privacyOffline": "Die Offline-Nutzung ist aus, bis du sie in den Einstellungen einschaltest. Wenn die Offline-Nutzung an ist, werden geöffnete Seiten im Cache dieses Browsers gespeichert, damit sie ohne Verbindung funktionieren. Wenn du sie in den Einstellungen ausschaltest, wird diese Kopie gelöscht.",
@@ -112,7 +121,7 @@
   "faqSizeQ": "Gibt es eine Dateigrößenbegrenzung?",
   "faqSizeA": "Svakit setzt keine Grenze. Sehr große Dateien sind durch den Arbeitsspeicher deines Geräts begrenzt, daher kann ein Smartphone mit einer Datei kämpfen, die ein Computer mühelos verarbeitet.",
   "faqEnglishQ": "Warum sind die Tool-Oberflächen auf Englisch?",
-  "faqEnglishA": "Menüs, Tool-Namen und Seiten sind in 21 Sprachen übersetzt. Die Tools selbst sind vorerst auf Englisch.",
+  "faqEnglishA": "Menüs, Tool-Namen und Seiten sind in {count} Sprachen übersetzt. Die Tools selbst sind vorerst auf Englisch.",
   "faqClearQ": "Wie lösche ich meine Daten?",
   "faqClearA": "Lösche den Verlauf auf der Seite „Zuletzt“, entferne Favoriten auf der Seite „Favoriten“ oder lösche alles auf einmal in den Einstellungen. Du kannst die Daten dieser Seite auch in deinem Browser löschen.",
   "faqInstallQ": "Kann ich Svakit als App installieren?",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Markdown-Editor",
    "Schreibe Markdown mit Werkzeugleiste und Live-Vorschau. Dein Entwurf bleibt auf diesem Gerät."
+  ],
+  "latex-editor": [
+   "LaTeX-Editor",
+   "Schreibe LaTeX und kompiliere es mit TeX Live zu einem PDF – direkt in deinem Browser."
   ],
   "markdown-preview": [
    "Markdown-Vorschau",

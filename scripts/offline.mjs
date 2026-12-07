@@ -9,6 +9,8 @@ const files = (await readdir(output, { recursive: true, withFileTypes: true }))
   .map((entry) => join(entry.parentPath, entry.name).replaceAll("\\", "/"))
   // Host config (_headers) is never served, so it must not be precached.
   .filter((path) => !path.endsWith(".map") && !path.startsWith("out/offline/") && !["out/sw.js", "out/cache-manifest.js", "out/_headers"].includes(path))
+  // The LaTeX engine (213 MB) is never part of "Save all": it is kept like any other file once the editor loads it.
+  .filter((path) => !path.startsWith("out/latex/"))
   .sort();
 
 // Next's static client requests dotted segment filenames. Also emit those
