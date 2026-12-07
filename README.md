@@ -64,7 +64,7 @@ The tool catalog is [`lib/tools.ts`](lib/tools.ts); processing logic is in `lib/
 
 `npm run build` writes a static site to `out/`; there is no server. Set `SITE_URL` to the site's address in the host's build settings so the sitemap, `robots.txt`, and page metadata use absolute URLs. On Vercel the production address is detected automatically ([`lib/site.ts`](lib/site.ts)).
 
-Every page is pre-built in every language, so the export is large: about 75,000 files (2.4 GB). Check your host's limits on file count and upload size. Letting the host build from this repository avoids uploading `out/` yourself.
+Every page is pre-built in every language, so the export is large: about 82,000 files (2.9 GB), including the LaTeX Editor's 214 MB engine. Check your host's limits on file count and upload size. Letting the host build from this repository avoids uploading `out/` yourself.
 
 The same response headers (security headers, no caching for the service worker, long caching for hashed build files) are configured for two kinds of host:
 
