@@ -37,7 +37,8 @@ const loaders: Record<Exclude<Locale, "en">, () => Promise<{ default: { tools: T
   de: () => import("@/lib/i18n/messages/de.json"), ko: () => import("@/lib/i18n/messages/ko.json"), id: () => import("@/lib/i18n/messages/id.json"),
   vi: () => import("@/lib/i18n/messages/vi.json"), ur: () => import("@/lib/i18n/messages/ur.json"), te: () => import("@/lib/i18n/messages/te.json"),
   ta: () => import("@/lib/i18n/messages/ta.json"), kn: () => import("@/lib/i18n/messages/kn.json"), nl: () => import("@/lib/i18n/messages/nl.json"),
-  pl: () => import("@/lib/i18n/messages/pl.json"), mai: () => import("@/lib/i18n/messages/mai.json"), bho: () => import("@/lib/i18n/messages/bho.json"),
+  pl: () => import("@/lib/i18n/messages/pl.json"), tr: () => import("@/lib/i18n/messages/tr.json"), el: () => import("@/lib/i18n/messages/el.json"),
+  mai: () => import("@/lib/i18n/messages/mai.json"), bho: () => import("@/lib/i18n/messages/bho.json"),
 };
 
 /**

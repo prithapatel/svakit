@@ -1,6 +1,6 @@
 # Svakit
 
-**547 free tools that run entirely in your browser.** Compress images, merge PDFs, format JSON, convert video, make invoices, and much more. Your files are processed on your device and never uploaded. No accounts, no ads, no tracking.
+**548 free tools that run entirely in your browser.** Compress images, merge PDFs, format JSON, convert video, make invoices, and much more. Your files are processed on your device and never uploaded. No accounts, no ads, no tracking.
 
 **Use it at [svakit.vercel.app](https://svakit.vercel.app).**
 
@@ -11,15 +11,15 @@
 
 ## What's inside
 
-Some tools belong to more than one category, so the counts add up to more than 547.
+Some tools belong to more than one category, so the counts add up to more than 548.
 
 | Category | Tools | Examples |
 | --- | ---: | --- |
 | Images | 100 | Compress, resize, convert, crop, remove background, photo editor, GIF maker |
-| PDF | 61 | Merge, split, compress, sign, redact, rotate, unlock and protect, convert to and from images |
+| PDF | 62 | Merge, split, compress, sign, redact, rotate, unlock and protect, convert to and from images |
 | Data | 38 | CSV viewer, cleaner and converter, charts, statistics |
 | Developer | 133 | JSON, YAML and SQL formatters, regex tester, JWT, hashes, HTTP client, code playgrounds |
-| Text | 70 | Word counter, case converter, Markdown editor, diff checker, find and replace |
+| Text | 71 | Word counter, case converter, Markdown and LaTeX editors, diff checker, find and replace |
 | Design | 31 | Color picker, contrast checker, gradients, shadows, SVG optimizer, font pairing |
 | Files | 12 | File type detector, archive extractor, file encryption, batch rename |
 | Utilities | 87 | Calculators, unit converters, timers, QR codes and barcodes, time zones |
@@ -36,13 +36,13 @@ Some tools belong to more than one category, so the counts add up to more than 5
 
 ## Languages and offline use
 
-Menus, tool names, descriptions, and pages are available in **22 languages** (English plus 21 translations, including Arabic and Urdu right to left). Tool screens are in English for now.
+Menus, tool names, descriptions, and pages are available in **24 languages** (English plus 23 translations, including Arabic and Urdu right to left). Tool screens are in English for now.
 
 **Offline use** is off until you turn it on in Settings. Then pages you open are kept on your device and work without a connection, and "Save all" can download every tool in your language.
 
 ## Built with
 
-[Next.js](https://nextjs.org) (static export), [React](https://react.dev), [Tailwind CSS](https://tailwindcss.com), and open-source engines such as [PDF.js](https://mozilla.github.io/pdf.js/), [pdf-lib](https://pdf-lib.js.org), [qpdf](https://qpdf.sourceforge.io) (WebAssembly), and [Mediabunny](https://mediabunny.dev) (WebCodecs). There is no server: the whole site is static files.
+[Next.js](https://nextjs.org) (static export), [React](https://react.dev), [Tailwind CSS](https://tailwindcss.com), and open-source engines such as [PDF.js](https://mozilla.github.io/pdf.js/), [pdf-lib](https://pdf-lib.js.org), [qpdf](https://qpdf.sourceforge.io) (WebAssembly), [Mediabunny](https://mediabunny.dev) (WebCodecs), and [TeX Live](https://tug.org/texlive/) through [busytex](https://github.com/busytex/busytex) (WebAssembly). There is no server: the whole site is static files.
 
 ## Development
 

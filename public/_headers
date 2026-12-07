@@ -10,6 +10,10 @@
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
 
+# The LaTeX engine lives in a versioned folder (public/latex/<version>/), so it never changes in place.
+/latex/*
+  Cache-Control: public, max-age=31536000, immutable
+
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

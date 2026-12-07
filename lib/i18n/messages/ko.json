@@ -54,6 +54,14 @@
   "removedFromHistory": "기록에서 {name}을(를) 삭제했습니다",
   "clearHistory": "기록 지우기",
   "historyCleared": "기록을 지웠습니다",
+  "recentFiles": "최근 파일",
+  "recentTools": "최근 도구",
+  "fileSaved": "저장됨",
+  "moreFiles": "외 {count}개",
+  "removeFileFromRecent": "최근 파일에서 {name} 삭제",
+  "removedFromRecentFiles": "최근 파일에서 {name}을(를) 삭제했습니다",
+  "recentFilesCleared": "최근 파일을 지웠습니다",
+  "clearFiles": "파일 지우기",
   "undo": "실행 취소",
   "dismiss": "닫기",
   "allCount": "전체 {count}",
@@ -72,6 +80,7 @@
   "privacyStorage": "선택한 설정을 기억하기 위해 몇 가지 정보가 이 브라우저의 로컬 저장소에 저장됩니다. 이 기기를 떠나지 않으며 설정에서 언제든지 지울 수 있습니다.",
   "privacyItemPrefs": "테마, 사이드바, 오프라인 설정",
   "privacyItemTools": "즐겨찾기와 최근 사용한 도구",
+  "privacyItemFiles": "최근에 연 파일의 이름, 크기, 작은 미리보기(설정에서 끌 수 있음), 그리고 ‘Keep copies’를 켠 경우에만 파일 사본",
   "privacyItemDrafts": "일부 도구가 보관하는 초안(Markdown 텍스트, 청구서, 서명, 시계 등)",
   "privacyOfflineTitle": "오프라인 사본",
   "privacyOffline": "오프라인 사용은 설정에서 켜기 전까지 꺼져 있습니다. 오프라인 사용을 켜면 연 페이지가 이 브라우저의 캐시에 보관되어 연결 없이도 작동합니다. 설정에서 끄면 이 사본은 삭제됩니다.",
@@ -112,7 +121,7 @@
   "faqSizeQ": "파일 크기 제한이 있나요?",
   "faqSizeA": "Svakit 자체 제한은 없습니다. 아주 큰 파일은 기기 메모리에 따라 달라지므로, 컴퓨터는 쉽게 처리하는 파일도 휴대폰에서는 어려울 수 있습니다.",
   "faqEnglishQ": "도구 화면이 영어인 이유는 무엇인가요?",
-  "faqEnglishA": "메뉴, 도구 이름, 페이지는 21개 언어로 번역되어 있습니다. 도구 자체는 당분간 영어입니다.",
+  "faqEnglishA": "메뉴, 도구 이름, 페이지는 {count}개 언어로 번역되어 있습니다. 도구 자체는 당분간 영어입니다.",
   "faqClearQ": "데이터를 지우려면 어떻게 하나요?",
   "faqClearA": "최근 페이지에서 기록을 지우거나, 즐겨찾기 페이지에서 즐겨찾기를 삭제하거나, 설정에서 한 번에 모두 지울 수 있습니다. 브라우저에서 이 사이트의 데이터를 지울 수도 있습니다.",
   "faqInstallQ": "Svakit을 앱으로 설치할 수 있나요?",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Markdown 편집기",
    "도구 모음과 실시간 미리 보기로 Markdown을 씁니다. 초안은 이 기기에만 저장됩니다."
+  ],
+  "latex-editor": [
+   "LaTeX 편집기",
+   "LaTeX를 작성하고 TeX Live로 PDF를 컴파일합니다. 모두 브라우저 안에서 처리됩니다."
   ],
   "markdown-preview": [
    "Markdown 미리 보기",

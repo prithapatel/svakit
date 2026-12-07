@@ -8,7 +8,7 @@ By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 - **Ask a question or float an idea** in [Discussions](https://github.com/prithapatel/svakit/discussions).
 - **Report a bug or suggest a tool** with an [issue form](https://github.com/prithapatel/svakit/issues/new/choose). Please don't attach private files.
-- **Fix a translation**: menus, tool names, and pages are translated into 21 languages in `lib/i18n/messages/`.
+- **Fix a translation**: menus, tool names, and pages are translated into 23 languages in `lib/i18n/messages/`.
 - **Send a pull request**: for anything bigger than a small fix, open an issue first so we can agree on the approach.
 - **Security problems** go through a [private report](SECURITY.md), never a public issue.
 
@@ -22,7 +22,7 @@ npm run dev        # development server at http://localhost:3000
 npm test           # unit tests (Node's built-in test runner)
 npm run lint
 npx tsc --noEmit   # type check
-npm run build      # static export to out/ (takes a while: every page in 22 languages)
+npm run build      # static export to out/ (takes a while: every page in 24 languages)
 npm run preview    # serves out/ at http://127.0.0.1:3210, including offline support
 ```
 

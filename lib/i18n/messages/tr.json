@@ -1,0 +1,2388 @@
+{
+ "ui": {
+  "skipToContent": "İçeriğe geç",
+  "home": "Ana sayfa",
+  "recent": "Son kullanılanlar",
+  "recentTitle": "Son kullanılanlar",
+  "favorites": "Favoriler",
+  "categories": "Kategoriler",
+  "settings": "Ayarlar",
+  "privacy": "Gizlilik",
+  "tools": "Araçlar",
+  "language": "Dil",
+  "menu": "Menü",
+  "openMenu": "Menüyü aç",
+  "closeMenu": "Menüyü kapat",
+  "mainNavigation": "Ana gezinme",
+  "breadcrumb": "Sayfa yolu",
+  "collapseSidebar": "Kenar çubuğunu daralt",
+  "expandSidebar": "Kenar çubuğunu genişlet",
+  "searchTools": "Araçlarda ara",
+  "findATool": "Araç bul",
+  "closeSearch": "Aramayı kapat",
+  "searchPlaceholderHome": "Ara, ör. “PDF birleştir”",
+  "searchPlaceholder": "“Fotoğraf küçült” yazmayı dene",
+  "matchingTools": "Eşleşen araçlar",
+  "matchingToolOne": "{count} eşleşen araç",
+  "matchingToolMany": "{count} eşleşen araç",
+  "noMatchingTools": "Eşleşen araç yok. Bir dosya türü ya da başka bir işlem dene.",
+  "colorTheme": "Renk teması",
+  "themeSystem": "Sistem",
+  "themeLight": "Açık",
+  "themeDark": "Koyu",
+  "themeTitle": "Tema: {theme}",
+  "homeTitle": "Tarayıcında çalışan ücretsiz araçlar",
+  "homeSubtitle": "Görseller, PDF’ler, veriler ve kod için {count} araç. Kayıt yok, yükleme yok.",
+  "openAnyFile": "Herhangi bir dosya aç",
+  "dropToOpen": "Açmak için bırak",
+  "openFileHint": "PDF, görsel, CSV, JSON ya da metin. Sana uygun aracı önerelim.",
+  "chooseFiles": "Dosya seç",
+  "orDropHere": "ya da buraya bırak",
+  "nothingUploaded": "Hiçbir şey yüklenmez. Dosyalar bu cihazda kalır.",
+  "openWith": "{name} ile ne yapmak istersin?",
+  "fileCount": "{count} dosya",
+  "chooseDifferentFiles": "Başka dosyalar seç",
+  "cantOpenTogether": "Bu dosyalar birlikte açılamaz. Yalnızca PDF’leri ya da yalnızca görselleri seç.",
+  "noToolForType": "Bu dosya türünü açan bir araç henüz yok. Bir PDF, görsel, CSV, JSON ya da metin dosyası dene.",
+  "jumpBackIn": "Kaldığın yerden devam et",
+  "favorite": "Favori",
+  "addToFavorites": "Favorilere ekle",
+  "removeFromFavorites": "Favorilerden çıkar",
+  "removeToolFromFavorites": "{name} aracını favorilerden çıkar",
+  "removeToolFromHistory": "{name} aracını geçmişten kaldır",
+  "removedFromFavorites": "{name} favorilerden çıkarıldı",
+  "removedFromHistory": "{name} geçmişten kaldırıldı",
+  "clearHistory": "Geçmişi temizle",
+  "historyCleared": "Geçmiş temizlendi",
+  "recentFiles": "Son dosyalar",
+  "recentTools": "Son araçlar",
+  "fileSaved": "Kaydedildi",
+  "moreFiles": "+{count} dosya daha",
+  "removeFileFromRecent": "{name} dosyasını son dosyalardan kaldır",
+  "removedFromRecentFiles": "{name} son dosyalardan kaldırıldı",
+  "recentFilesCleared": "Son dosyalar temizlendi",
+  "clearFiles": "Dosyaları temizle",
+  "undo": "Geri al",
+  "dismiss": "Kapat",
+  "allCount": "Tümü ({count})",
+  "toolCountOne": "{count} araç",
+  "toolCountMany": "{count} araç",
+  "relatedTools": "İlgili araçlar",
+  "showAllTools": "{count} aracın tümünü göster",
+  "filterTools": "Araçları filtrele",
+  "searchInCategory": "{category} içinde ara",
+  "noCategoryMatches": "{category} içinde “{query}” ile eşleşen bir şey yok.",
+  "searchAllTools": "Tüm araçlarda ara",
+  "toolInEnglish": "Aracın kendisi şimdilik İngilizce.",
+  "favoritesEmpty": "Bir aracı kendi sayfasında yıldızla, burada görünsün.",
+  "recentEmpty": "Açtığın araçlar burada görünür.",
+  "browseTools": "Araçlara göz at",
+  "privacyIntro": "Svakit’te hesap, reklam, analiz ya da çerez yok. Dosyaların cihazından hiç çıkmaz.",
+  "onThisPage": "Bu sayfada",
+  "privacyFilesTitle": "Dosyaların cihazında kalır",
+  "privacyLocal": "Her araç bu tarayıcı sekmesinde çalışır. Dosyalar, metinler ve kamera ya da mikrofon girişi cihazında işlenir ve asla yüklenmez.",
+  "privacyStoredTitle": "Tarayıcının sakladıkları",
+  "privacyStorage": "Sitenin seçimlerini hatırlaması için birkaç şey bu tarayıcının yerel depolamasına kaydedilir. Bunlar bu cihazdan hiç çıkmaz ve istediğin zaman Ayarlar’dan silebilirsin.",
+  "privacyItemPrefs": "Tema, kenar çubuğu ve çevrimdışı ayarların",
+  "privacyItemTools": "Favorilerin ve son kullandığın araçlar",
+  "privacyItemFiles": "Son açtığın dosyaların adları, boyutları ve küçük önizlemeleri (Ayarlar’dan kapatabilirsin) ve yalnızca “Keep copies” seçeneğini açarsan dosyaların kopyaları",
+  "privacyItemDrafts": "Bazı araçların senin için sakladığı taslaklar: Markdown metni, faturalar, imzalar ve saatler gibi",
+  "privacyOfflineTitle": "Çevrimdışı kopya",
+  "privacyOffline": "Çevrimdışı kullanım, Ayarlar’dan açmadığın sürece kapalıdır. Çevrimdışı kullanım açıkken açtığın sayfalar bu tarayıcının önbelleğinde tutulur, böylece bağlantı olmadan da çalışır. Ayarlar’dan kapatmak bu kopyayı siler.",
+  "privacyNetworkTitle": "Svakit ne zaman internete bağlanır",
+  "privacyNetwork": "Svakit yalnızca kendi sayfalarını yüklemek için internete bağlanır. İki özellik başka sitelere erişir, o da yalnızca onları kullandığında:",
+  "privacyNetworkRequest": "{tool}, yazdığın isteği girdiğin adrese gönderir.",
+  "privacyNetworkMap": "Fotoğraf meta verisi araçlarındaki harita bağlantısı, OpenStreetMap’i fotoğrafın çekildiği konumda açar.",
+  "privacyHost": "Svakit, Vercel üzerinde barındırılır. Her web barındırıcısı gibi Vercel de siteyi sunmak ve korumak için IP adresin ve tarayıcı türün gibi temel istek bilgilerini kaydedebilir. Svakit kendi başına hiçbir izleme eklemez.",
+  "privacyWorkers": "Hesap gerekmez. PDF’leri işleme ve görüntüleme gibi ağır işler, sayfa akıcı kalsın diye arka plan işçilerinde çalışır.",
+  "privacyNetworkContent": "Getirdiğin içerik de web’e işaret edebilir: Markdown ya da HTML önizlemesindeki görseller ve bir oyun alanında çalıştırdığın kod, her tarayıcıda olduğu gibi belirttikleri adreslerden yüklenir.",
+  "privacyContentTitle": "Güvenilmeyen içerik",
+  "privacyContent": "HTML, Markdown ve belge önizlemeleri, betik çalıştıramayan korumalı çerçevelerde gösterilir. Oyun alanları kodunu sitenin geri kalanından yalıtılmış bir korumalı alanda çalıştırır. SVG araçları bir dosyadaki betikler ve olay işleyicileri konusunda seni uyarır.",
+  "privacyEraseTitle": "Verilerini silme",
+  "privacyErase": "Ayarlar’daki “Erase all local data” yukarıda listelenen her şeyi kaldırır. Çevrimdışı kullanımı kapatmak çevrimdışı kopyayı siler. Bu sitenin verilerini tarayıcının ayarlarından da temizleyebilirsin.",
+  "privacyTrackingTitle": "İzleme yok",
+  "privacyTracking": "Svakit’te analiz, reklam ve çerez yoktur; dosyalarını ya da yazdıklarını asla görmez.",
+  "privacyLimitsTitle": "Sınırlar",
+  "privacyLimits": "Her şey cihazında çalıştığı için birkaç şey cihazına bağlıdır:",
+  "privacyLimitMemory": "Çok büyük dosyalar cihazının belleğiyle sınırlıdır.",
+  "privacyLimitHeic": "HEIC fotoğraflar yalnızca bunları destekleyen tarayıcılarda (ör. Safari) açılır.",
+  "privacyLimitLocked": "Parola korumalı PDF’ler için önce {tool} gerekir.",
+  "privacyLimitScanned": "Taranmış PDF’lerde çıkarılacak metin yoktur, çünkü Svakit metin tanıma (OCR) içermez.",
+  "faq": "SSS",
+  "faqTitle": "Sıkça sorulan sorular",
+  "faqIntro": "Svakit hakkında kısa yanıtlar. Verilerinle ilgili tüm ayrıntılar için Gizlilik sayfasına bak.",
+  "commonQuestions": "Sık sorulanlar",
+  "allQuestions": "Tüm sorular",
+  "faqFreeQ": "Svakit ücretsiz mi?",
+  "faqFreeA": "Evet. Her araç ücretsizdir; kayıt yok, kullanım sınırı yok, sonuçlarında Svakit filigranı da yok.",
+  "faqUploadQ": "Dosyalarım yükleniyor mu?",
+  "faqUploadA": "Hayır. Her araç tarayıcında çalışır, bu yüzden dosyaların ve metinlerin cihazında kalır. Gizlilik sayfası, başka sitelere erişen birkaç özelliği listeler; bunlar da yalnızca onları kullandığında devreye girer.",
+  "faqAccountQ": "Hesap gerekiyor mu?",
+  "faqAccountA": "Hayır. Hesap diye bir şey yok. Favorilerin, son kullandığın araçlar ve ayarların yalnızca bu tarayıcıda saklanır.",
+  "faqOfflineQ": "Svakit çevrimdışı çalışır mı?",
+  "faqOfflineA": "Evet, Ayarlar’dan çevrimdışı kullanımı açarsan. Açtığın sayfalar cihazında tutulur, böylece bir dahaki sefere bağlantı olmadan da çalışır. Tüm araçları önceden hazır tutmak için oradaki “Save all” seçeneğini kullan.",
+  "faqBrowsersQ": "Hangi tarayıcılar ve cihazlarda çalışır?",
+  "faqBrowsersA": "Bilgisayar, telefon ve tabletlerde Chrome, Edge, Firefox ve Safari’nin güncel sürümlerinde. Birkaç araç, telefonlarda ekran kaydı gibi bazı tarayıcılarda olmayan özelliklere ihtiyaç duyar; bu araçlar bunu belirtir.",
+  "faqSizeQ": "Dosya boyutu sınırı var mı?",
+  "faqSizeA": "Svakit bir sınır koymaz. Çok büyük dosyalar cihazının belleğiyle sınırlıdır; bu yüzden bir bilgisayarın kolayca işlediği bir dosya telefonu zorlayabilir.",
+  "faqEnglishQ": "Araç ekranları neden İngilizce?",
+  "faqEnglishA": "Menüler, araç adları ve sayfalar {count} dile çevrildi. Araçların kendisi şimdilik İngilizce.",
+  "faqClearQ": "Verilerimi nasıl temizlerim?",
+  "faqClearA": "Son kullanılanlar sayfasında geçmişi temizle, Favoriler sayfasında favorileri kaldır ya da Ayarlar’dan her şeyi tek seferde sil. Bu sitenin verilerini tarayıcından da temizleyebilirsin.",
+  "faqInstallQ": "Svakit’i uygulama olarak yükleyebilir miyim?",
+  "faqInstallA": "Evet. Chrome ya da Edge’de adres çubuğundan veya menüden Yükle’yi seç. iPhone ve iPad’de Paylaş’a, ardından Ana Ekrana Ekle’ye dokun. Svakit artık kendi penceresinde açılır.",
+  "faqContactQ": "Bir hatayı nasıl bildiririm ya da araç nasıl isterim?",
+  "faqContactA": "GitHub’da bir issue aç ya da bize X’ten yaz. Her iki bağlantı da her sayfanın en altında.",
+  "privacyContactTitle": "Sorular",
+  "privacyContact": "Sorun ya da gizlilikle ilgili bir endişen mi var? Bize GitHub veya X üzerinden ulaş.",
+  "settingsInEnglish": "Ayarlar şimdilik İngilizce.",
+  "siteTitle": "Ücretsiz tarayıcı araçları, yükleme yok | Svakit",
+  "siteDescription": "Tarayıcında çalışan görsel, PDF, veri ve geliştirici araçları. Dosyaların cihazından hiç çıkmaz.",
+  "toolMetaSuffix": "Ücretsiz, tarayıcında çalışır, yükleme yok.",
+  "categoryTitle": "{category} araçları"
+ },
+ "categories": {
+  "Images": {
+   "name": "Görseller",
+   "description": "Tarayıcında çalışan ücretsiz görsel araçları: fotoğrafları dönüştür, sıkıştır, yeniden boyutlandır, kırp ve düzenle. Yükleme yok."
+  },
+  "PDF": {
+   "name": "PDF",
+   "description": "Tarayıcında çalışan ücretsiz PDF araçları: PDF’leri birleştir, böl, sıkıştır, imzala ve dönüştür. Yükleme yok."
+  },
+  "Data": {
+   "name": "Veri",
+   "description": "Tarayıcında çalışan ücretsiz veri araçları: CSV ve JSON’u temizle, dönüştür, grafiğe dök ve analiz et. Yükleme yok."
+  },
+  "Developer": {
+   "name": "Geliştirici",
+   "description": "Tarayıcında çalışan ücretsiz geliştirici araçları: biçimlendiriciler, kodlayıcılar, oluşturucular ve test araçları. Yükleme yok."
+  },
+  "Text": {
+   "name": "Metin",
+   "description": "Tarayıcında çalışan ücretsiz metin araçları: metni say, temizle, dönüştür ve karşılaştır. Yükleme yok."
+  },
+  "Design": {
+   "name": "Tasarım",
+   "description": "Tarayıcında çalışan ücretsiz tasarım araçları: renkler, gradyanlar, gölgeler, yazı tipleri ve SVG. Yükleme yok."
+  },
+  "Files": {
+   "name": "Dosyalar",
+   "description": "Tarayıcında çalışan ücretsiz dosya araçları: dosyaları incele, karşılaştır, yeniden adlandır, şifrele ve ZIP’le. Yükleme yok."
+  },
+  "Utilities": {
+   "name": "Yardımcı Araçlar",
+   "description": "Tarayıcında çalışan ücretsiz günlük hesap makineleri, dönüştürücüler, zamanlayıcılar ve oluşturucular."
+  },
+  "Business": {
+   "name": "İş",
+   "description": "Tarayıcında çalışan ücretsiz fatura, teklif ve makbuz oluşturucular ile iş hesap makineleri."
+  },
+  "Social": {
+   "name": "Sosyal Medya",
+   "description": "Tarayıcında çalışan ücretsiz sosyal medya araçları: karakter sayaçları, flood bölücüler ve görsel şablonları."
+  },
+  "Security": {
+   "name": "Güvenlik",
+   "description": "Tarayıcında çalışan ücretsiz güvenlik araçları: parola, parola cümlesi ve anahtar oluşturucular ile token denetleyicileri."
+  },
+  "Media": {
+   "name": "Medya",
+   "description": "Tarayıcında çalışan ücretsiz ses ve video araçları: kırp, dönüştür, sıkıştır ve kaydet. Yükleme yok."
+  }
+ },
+ "tools": {
+  "image-compress": [
+   "Görsel Sıkıştırıcı",
+   "Bir fotoğrafı küçült ve ortaya çıkan dosya boyutunu karşılaştır."
+  ],
+  "json-formatter": [
+   "JSON Biçimlendirici",
+   "JSON’u biçimlendir, küçült ve anlaşılır hata mesajlarıyla doğrula."
+  ],
+  "csv-validator": [
+   "CSV Doğrulayıcı",
+   "Bozuk satırları, geçersiz tırnakları ve eksik ya da yinelenen başlıkları bul."
+  ],
+  "csv-to-json": [
+   "CSV’den JSON’a",
+   "Bir CSV tablosunu JSON kayıtlarına dönüştür ve sonucu önizle."
+  ],
+  "json-to-csv": [
+   "JSON’dan CSV’ye",
+   "JSON kayıtlarını elektronik tabloya hazır bir CSV dosyasına dönüştür."
+  ],
+  "word-counter": [
+   "Kelime Sayacı",
+   "Kelimeleri, karakterleri, cümleleri ve paragrafları say; okuma süresini ve en sık kelimeleri gör."
+  ],
+  "image-convert": [
+   "Görsel Dönüştürücü",
+   "Bir resmi PNG, JPEG ya da WebP olarak yeniden kaydet."
+  ],
+  "image-resize": [
+   "Görsel Boyutlandırıcı",
+   "Görselin boyutlarını değiştir ve en-boy oranını koru."
+  ],
+  "image-crop": [
+   "Görsel Kırpıcı",
+   "Bir fotoğrafı kırpma çerçevesini sürükleyerek ya da tam ölçüleri girerek kırp."
+  ],
+  "image-rotate": [
+   "Görsel Döndürücü",
+   "Bir fotoğrafı 90° döndür ya da birkaç derece düzelt."
+  ],
+  "image-flip": [
+   "Görsel Çevirici",
+   "Bir görseli ya da bir grubu yatay, dikey veya her iki yönde aynala."
+  ],
+  "pdf-merge": [
+   "PDF Birleştir",
+   "PDF dosyalarını sırayla birleştir ve hangi sayfaların dahil edileceğini seç."
+  ],
+  "pdf-split": [
+   "PDF Böl",
+   "Sayfaları ayıkla ya da kaldır veya bir PDF’yi daha küçük dosyalara böl."
+  ],
+  "pdf-reorder": [
+   "Sayfaları Yeniden Sırala",
+   "Yeni bir PDF kaydetmeden önce sayfaları önizle, taşı ve kaldır."
+  ],
+  "pdf-rotate": [
+   "Sayfaları Döndür",
+   "Seçili PDF sayfalarını döndür ve kaydetmeden önce yönlerini kontrol et."
+  ],
+  "pdf-to-images": [
+   "PDF’den Görsele",
+   "PDF sayfalarını PNG, JPG ya da WebP görselleri olarak dışa aktar."
+  ],
+  "pdf-to-jpg": [
+   "PDF’den JPG’ye",
+   "PDF sayfalarını ayarlanabilir çözünürlük ve kaliteyle JPEG görselleri olarak kaydet."
+  ],
+  "pdf-to-png": [
+   "PDF’den PNG’ye",
+   "Seçili PDF sayfalarını kayıpsız PNG görselleri olarak kaydet."
+  ],
+  "images-to-pdf": [
+   "Görsellerden PDF’ye",
+   "Görselleri sırala, sayfa düzenini ayarla ve hepsini tek bir PDF olarak kaydet."
+  ],
+  "pdf-compress": [
+   "PDF Sıkıştır",
+   "Metni seçilebilir tutarak bir PDF’yi e-posta ya da yükleme için küçült."
+  ],
+  "pdf-watermark": [
+   "Filigran Ekle",
+   "PDF sayfalarına metin ya da logo bas ve belgende önizle."
+  ],
+  "pdf-page-numbers": [
+   "Sayfa Numarası Ekle",
+   "PDF sayfalarını istediğin köşede, kendi biçimin ve başlangıç numaranla numaralandır."
+  ],
+  "pdf-organizer": [
+   "Sayfa Düzenleyici",
+   "Her sayfayı küçük resim olarak gör; döndür, çoğalt, sil, yeniden sırala ya da boş sayfa ekle."
+  ],
+  "pdf-extract": [
+   "Sayfaları Ayıkla",
+   "Küçük resimlerden sayfaları seç ve yeni bir PDF olarak kaydet."
+  ],
+  "pdf-delete-pages": [
+   "Sayfaları Sil",
+   "İhtiyacın olmayan sayfaları seç ve PDF’yi onlarsız kaydet."
+  ],
+  "pdf-delete-blank": [
+   "Aralığa Göre Sayfa Kaldır",
+   "Sayfaları numaraya ya da aralığa göre kaldır ve boş sayfaları otomatik bul."
+  ],
+  "pdf-extract-odd-even": [
+   "Tek veya Çift Sayfaları Ayıkla",
+   "Yalnızca tek ya da yalnızca çift sayfaları kaydet; örneğin çift taraflı taramaları düzeltmek için."
+  ],
+  "pdf-reverse": [
+   "Sayfaları Ters Çevir",
+   "Bir PDF’nin sayfa sırasını ters çevir, böylece son sayfa en başa gelsin."
+  ],
+  "pdf-duplicate": [
+   "Sayfaları Çoğalt",
+   "Seçili sayfaları kopyala ve her kopyayı orijinalinin hemen arkasına yerleştir."
+  ],
+  "pdf-to-webp": [
+   "PDF’den WebP’ye",
+   "PDF sayfalarını küçük ve keskin WebP görselleri olarak kaydet."
+  ],
+  "pdf-header-footer": [
+   "PDF Üst ve Alt Bilgi",
+   "Sayfaların üstüne ya da altına sayfa numaraları, tarihler ve dosya adlarıyla metin ekle."
+  ],
+  "pdf-bates": [
+   "Bates Numaralandırma",
+   "Hukuki belgelere kendi önekinle sıralı Bates numaraları bas."
+  ],
+  "pdf-add-date": [
+   "PDF’ye Tarih Ekle",
+   "PDF sayfalarına bir tarih ve istersen saat bas."
+  ],
+  "pdf-inspector": [
+   "PDF Meta Verileri",
+   "Bir PDF’nin başlığını, yazarını, konusunu ve anahtar kelimelerini görüntüle ve düzenle."
+  ],
+  "pdf-remove-metadata": [
+   "PDF Meta Verilerini Kaldır",
+   "Paylaşmadan önce yazarı, yazılımı, tarihleri ve diğer gizli özellikleri temizle."
+  ],
+  "pdf-page-counter": [
+   "PDF Sayfa Sayacı",
+   "Bir ya da birden çok PDF’deki sayfaları tek seferde say ve toplamı gör."
+  ],
+  "pdf-page-dimensions": [
+   "PDF Sayfa Boyutu ve Yönü",
+   "Her sayfanın boyutunu punto, milimetre ve inç olarak, kâğıt adıyla birlikte gör."
+  ],
+  "pdf-version": [
+   "PDF Sürüm Denetleyici",
+   "Bir PDF’nin sürümünü, şifrelemesini, erişilebilirlik etiketlerini, yazı tiplerini ve eklerini kontrol et."
+  ],
+  "pdf-crop": [
+   "PDF Kırp",
+   "PDF sayfalarının kenarlarını kırp ya da beyaz kenar boşluklarını otomatik bulup kaldır."
+  ],
+  "pdf-margins": [
+   "PDF’ye Kenar Boşluğu Ekle",
+   "Ciltleme, notlar ya da baskı için sayfa içeriğinin çevresine boşluk ekle."
+  ],
+  "pdf-resize": [
+   "PDF Sayfalarını Boyutlandır",
+   "Tüm sayfaları A4 ya da Letter gibi aynı kâğıt boyutuna getir, içerik sığacak şekilde ölçeklensin."
+  ],
+  "pdf-n-up": [
+   "N-up PDF (Kâğıt Başına Sayfa)",
+   "Kâğıttan tasarruf etmek için her yaprağa 2, 4 ya da daha fazla sayfa bas."
+  ],
+  "pdf-booklet": [
+   "PDF Kitapçık Oluşturucu",
+   "Sayfaları, çift taraflı çıktı katlandığında kitapçık olacak şekilde düzenle."
+  ],
+  "pdf-interleave": [
+   "Ön ve Arka Taramaları Birleştir",
+   "Ayrı taranmış ön ve arka sayfaları doğru sırada birleştir."
+  ],
+  "pdf-to-text": [
+   "PDF’den Metne",
+   "Bir PDF’nin metnini temiz, kopyalanabilir düz metin olarak çıkar."
+  ],
+  "pdf-word-counter": [
+   "PDF Kelime Sayacı",
+   "Bir PDF’deki kelimeleri, karakterleri ve okuma süresini sayfa sayfa say."
+  ],
+  "pdf-attachments": [
+   "PDF Ek Çıkarıcı",
+   "Bir PDF’ye gömülü dosyaları bul ve tek tek ya da hepsini birden kaydet."
+  ],
+  "pdf-fonts": [
+   "PDF Yazı Tipi Denetleyici",
+   "Bir PDF’deki tüm yazı tiplerini türleri, geçtikleri sayfalar ve gömülü olup olmadıklarıyla listele."
+  ],
+  "pdf-color-space": [
+   "PDF Renk Uzayı Denetleyici",
+   "Baskıdan önce sayfaların ve görsellerin RGB, CMYK, gri tonlama ya da spot renk kullanıp kullanmadığını kontrol et."
+  ],
+  "pdf-structure": [
+   "PDF Yapı Denetleyici",
+   "Bir PDF’nin nesne ağacında gezin, sözlüklerin ve akışların içine bak."
+  ],
+  "pdf-size-analyzer": [
+   "PDF Boyut Analizcisi",
+   "Bir PDF’yi neyin büyüttüğünü gör: görseller, yazı tipleri, sayfa içeriği ya da ekler."
+  ],
+  "pdf-viewer": [
+   "PDF Görüntüleyici",
+   "Bir PDF’yi yüklemeden yakınlaştırma, arama ve seçilebilir metinle oku."
+  ],
+  "pdf-presentation": [
+   "PDF Sunum Modu",
+   "Bir PDF’yi klavye, tıklama ve kaydırma kontrolleriyle tam ekran slayt olarak göster."
+  ],
+  "pdf-screenshot": [
+   "PDF Ekran Görüntüsü",
+   "Bir sayfanın istediğin alanını keskin bir PNG görseli olarak yakala."
+  ],
+  "text-to-pdf": [
+   "Metinden PDF’ye",
+   "Düz metni seçtiğin kâğıt, kenar boşlukları ve yazı tipiyle temiz bir PDF’ye dönüştür."
+  ],
+  "markdown-to-pdf": [
+   "Markdown’dan PDF’ye",
+   "Markdown’u başlıklar, listeler, tablolar ve kodla biçimlendirilmiş bir PDF olarak yazdır."
+  ],
+  "html-to-pdf": [
+   "HTML’den PDF’ye",
+   "HTML’yi ve stillerini, betikler kapalıyken güvenle bir PDF’ye dönüştür."
+  ],
+  "pdf-protect": [
+   "PDF’yi Koru",
+   "Bir PDF’ye AES-256 şifrelemeyle parola ekle ve okuyucuların neler yapabileceğini seç."
+  ],
+  "pdf-unlock": [
+   "PDF Kilidini Aç",
+   "Parolasını bildiğin bir PDF’den parolayı ve kısıtlamaları kaldır."
+  ],
+  "pdf-change-password": [
+   "PDF Parolasını Değiştir",
+   "Korumalı bir PDF’nin parolasını ya da izinlerini değiştir."
+  ],
+  "pdf-restrict": [
+   "PDF İzinlerini Kısıtla",
+   "Okuyucuların bir PDF’yi yazdırmasını, kopyalamasını ya da düzenlemesini engelle."
+  ],
+  "pdf-images": [
+   "PDF Görsellerini Çıkar",
+   "Bir PDF’deki tüm resimleri tam çözünürlükte, saydamlığı koruyarak kaydet."
+  ],
+  "pdf-flatten": [
+   "PDF Formunu Düzleştir",
+   "Doldurulmuş form değerlerini sayfanın parçası yap; böylece doğru yazdırılsın ve düzenlenemesin."
+  ],
+  "pdf-redact": [
+   "PDF Karartma (güvenli)",
+   "Metinleri ve alanları kalıcı olarak karart. Karartılan sayfalar yeniden oluşturulur, böylece gizli hiçbir şey kalmaz."
+  ],
+  "pdf-compare": [
+   "PDF Karşılaştır",
+   "Bir PDF’nin iki sürümü arasındaki farkları görsel olarak ve kelime kelime bul."
+  ],
+  "pdf-studio": [
+   "PDF Stüdyo",
+   "Sayfaları düzenle, PDF’leri ve görselleri birleştir, not ekle ya da imzala; hepsi tek yerde."
+  ],
+  "pdf-editor": [
+   "PDF Düzenleyici",
+   "Herhangi bir sayfaya metin, beyaz örtü, çizim, görsel ve imza ekle."
+  ],
+  "pdf-annotate": [
+   "PDF Not Aracı",
+   "Vurgula, altını çiz, üstünü çiz, şekil ve ok çiz, not ekle."
+  ],
+  "pdf-sign": [
+   "PDF İmzala",
+   "İmzanı çiz, yaz ya da yükle ve PDF’de istediğin yere yerleştir."
+  ],
+  "docx-to-pdf": [
+   "Word’den PDF’ye",
+   "Bir .docx dosyasını metnini, tablolarını, görsellerini ve sayfa düzenini koruyan bir PDF’ye dönüştür."
+  ],
+  "pptx-to-pdf": [
+   "PowerPoint’ten PDF’ye",
+   "Bir .pptx sunumunu her sayfada bir slayt olacak şekilde PDF’ye dönüştür."
+  ],
+  "pdf-to-html": [
+   "PDF’den HTML’ye",
+   "Bir PDF’yi başlıklar, paragraflar ve listelerle temiz HTML’ye dönüştür ya da görünümünü birebir koru."
+  ],
+  "avif-to-jpg": [
+   "AVIF’ten JPG’ye",
+   "AVIF görsellerini yaygın desteklenen JPG dosyalarına tek tek ya da toplu olarak dönüştür."
+  ],
+  "avif-to-png": [
+   "AVIF’ten PNG’ye",
+   "AVIF görsellerini saydamlığı koruyarak kayıpsız PNG dosyalarına dönüştür."
+  ],
+  "bmp-to-png": [
+   "BMP’den PNG’ye",
+   "Büyük BMP bitmap’lerini kompakt, kayıpsız PNG dosyalarına dönüştür."
+  ],
+  "gif-to-png": [
+   "GIF’ten PNG’ye",
+   "GIF görsellerini saydamlığı koruyarak PNG olarak kaydet."
+  ],
+  "jpg-to-png": [
+   "JPG’den PNG’ye",
+   "JPG fotoğrafları kayıpsız PNG dosyalarına dönüştür."
+  ],
+  "jpg-to-webp": [
+   "JPG’den WebP’ye",
+   "JPG fotoğrafları web için daha küçük WebP dosyalarına dönüştür."
+  ],
+  "png-to-jpg": [
+   "PNG’den JPG’ye",
+   "PNG görsellerini, saydam alanlar için bir arka plan rengiyle JPG’ye dönüştür."
+  ],
+  "png-to-webp": [
+   "PNG’den WebP’ye",
+   "PNG görsellerini saydamlığı koruyarak, boyutun küçük bir kısmıyla WebP’ye dönüştür."
+  ],
+  "webp-to-jpg": [
+   "WebP’den JPG’ye",
+   "WebP görsellerini her yerde açılsın diye JPG’ye dönüştür."
+  ],
+  "webp-to-png": [
+   "WebP’den PNG’ye",
+   "WebP görsellerini kayıpsız PNG dosyalarına dönüştür."
+  ],
+  "svg-to-png": [
+   "SVG’den PNG’ye",
+   "SVG grafiklerini seçtiğin boyutta keskin PNG görselleri olarak çiz."
+  ],
+  "batch-convert": [
+   "Toplu Dönüştürücü",
+   "Birçok görseli tek seferde PNG, JPEG ya da WebP’ye dönüştür, istersen yeniden boyutlandır."
+  ],
+  "batch-compress": [
+   "Toplu Sıkıştırıcı",
+   "Birçok fotoğrafı tek seferde sıkıştır ve her birinde ne kadar tasarruf ettiğini gör."
+  ],
+  "image-optimizer": [
+   "Görsel Optimize Edici",
+   "Bir görselin iyi görünen en küçük sürümünü önce-sonra kaydırıcısıyla bul."
+  ],
+  "batch-resize": [
+   "Toplu Boyutlandırma",
+   "Birçok görseli bir azami boyuta, yüzdeye ya da tam ölçülere göre yeniden boyutlandır."
+  ],
+  "batch-rotate": [
+   "Toplu Döndürme",
+   "Birçok görseli tek seferde döndür ya da aynala."
+  ],
+  "batch-crop": [
+   "Orana Göre Toplu Kırpma",
+   "Birçok görseli kare ya da 16:9 gibi aynı biçime kırp."
+  ],
+  "image-transform": [
+   "Döndür, Çevir ve Kırp (Toplu)",
+   "Birçok görsele aynı döndürme, aynalama ve kırpmayı uygula."
+  ],
+  "batch-images": [
+   "Toplu Görsel İşleyici",
+   "Birçok görseli tek seferde döndür, kırp, yeniden boyutlandır ve dönüştür."
+  ],
+  "grayscale-image": [
+   "Gri Tonlamalı Görsel",
+   "Renkli bir fotoğrafı tamamen ya da kısmen gri tonlarına dönüştür."
+  ],
+  "sepia-filter": [
+   "Sepya Filtresi",
+   "Bir fotoğrafa sıcak, eski usul kahverengi bir ton ver."
+  ],
+  "invert-image": [
+   "Renkleri Ters Çevir",
+   "Her rengi bir negatif gibi zıttına çevir."
+  ],
+  "blur-image": [
+   "Görseli Bulanıklaştır",
+   "Bir fotoğrafı ayarlanabilir bulanıklıkla yumuşat."
+  ],
+  "sharpen-image": [
+   "Görseli Keskinleştir",
+   "Yumuşak ya da hafif bulanık fotoğrafları daha net hale getir."
+  ],
+  "hue-shift": [
+   "Renk Tonu Kaydırma",
+   "Bir görseldeki her rengi renk çarkı etrafında döndür."
+  ],
+  "gamma-correction": [
+   "Gama Düzeltme",
+   "Parlak alanları kırpmadan orta tonları aydınlat ya da koyulaştır."
+  ],
+  "posterize-image": [
+   "Posterleştir",
+   "Poster görünümü için renkleri düz bantlara indir."
+  ],
+  "threshold-image": [
+   "Siyah Beyaz Eşik",
+   "Taramalar ve şablonlar için her pikseli saf siyah ya da beyaz yap."
+  ],
+  "solarize-image": [
+   "Solarize",
+   "Gerçeküstü bir karanlık oda efekti için en parlak tonları ters çevir."
+  ],
+  "emboss-image": [
+   "Kabartma Efekti",
+   "Kenarları damgalanmış metal gibi kabarık göster."
+  ],
+  "edge-detection": [
+   "Kenar Algılama",
+   "Bir görseldeki şekillerin dış hatlarını çizgilerle belirt."
+  ],
+  "vignette-effect": [
+   "Vinyet",
+   "Dikkati merkeze çekmek için köşeleri koyulaştır."
+  ],
+  "film-grain": [
+   "Film Greni",
+   "Dijital bir fotoğrafa analog film dokusu ekle."
+  ],
+  "duotone-generator": [
+   "Duotone Efekti",
+   "Bir görseli gölgelerden parlak alanlara iki renge eşle."
+  ],
+  "colorize-image": [
+   "Görseli Renklendir",
+   "Bir görseli tek bir renkle tonla."
+  ],
+  "image-pixelate": [
+   "Pikselleştir",
+   "Bir görseli büyük kare bloklara dönüştür."
+  ],
+  "pixel-art-maker": [
+   "Görseli Pikselleştir",
+   "Bir fotoğrafı sınırlı bir paletle retro piksel sanatına dönüştür."
+  ],
+  "photo-to-sketch": [
+   "Fotoğraftan Karakalem Çizime",
+   "Bir fotoğrafı yumuşak bir kurşun kalem çizimine dönüştür."
+  ],
+  "halftone-generator": [
+   "Yarım Ton Oluşturucu",
+   "Gazete ve çizgi romanların baskı nokta desenini yeniden oluştur."
+  ],
+  "image-effects": [
+   "Görsel Efektleri",
+   "Duotone’dan karakalem çizime 21 efektten birini ayarlanabilir güçle uygula."
+  ],
+  "image-filters": [
+   "Görsel Filtreleri",
+   "Cinematic, Vintage, Noir ve Film gibi tek tıkla fotoğraf görünümleri."
+  ],
+  "color-blindness-simulator": [
+   "Renk Körlüğü Simülatörü",
+   "Bir görselin protanopi, döteranopi, tritanopi ya da hiç renk görmeme durumunda nasıl göründüğünü gör."
+  ],
+  "image-color-blindness": [
+   "Renk Körlüğü Kontrolü (Görsel)",
+   "Bir görseli dört renk görme türüyle yan yana karşılaştır."
+  ],
+  "screenshot-studio": [
+   "Ekran Görüntüsü Stüdyosu",
+   "Ekran görüntülerini çerçeve, gradyan arka plan, iç boşluk ve gölgeyle şık hale getir."
+  ],
+  "macos-window-frame": [
+   "macOS Pencere Çerçevesi",
+   "Bir ekran görüntüsünü trafik ışığı düğmeli bir macOS penceresine sar."
+  ],
+  "windows-window-frame": [
+   "Windows Pencere Çerçevesi",
+   "Bir ekran görüntüsünü Windows tarzı bir pencere çerçevesine sar."
+  ],
+  "browser-mockup": [
+   "Tarayıcı Maketi",
+   "Bir ekran görüntüsünü kendi adresinle bir tarayıcı penceresine yerleştir."
+  ],
+  "phone-mockup": [
+   "Telefon Maketi",
+   "Bir ekran görüntüsünü modern bir telefon çerçevesine yerleştir."
+  ],
+  "laptop-mockup": [
+   "Dizüstü Maketi",
+   "Bir ekran görüntüsünü bir dizüstü bilgisayar ekranına yerleştir."
+  ],
+  "image-border": [
+   "Kenarlık ve Çerçeve Ekle",
+   "Bir görselin çevresine düz bir kenarlık ya da paspartu ekle."
+  ],
+  "rounded-corners": [
+   "Yuvarlak Köşeler",
+   "Bir görselin köşelerini saydam kenarlarla yuvarla."
+  ],
+  "circle-crop": [
+   "Daire Kırpma",
+   "Bir görseli daire şeklinde kırp; profil fotoğrafları için ideal."
+  ],
+  "meme-generator": [
+   "Meme Oluşturucu",
+   "Klasik üst ve alt meme metni, bir altyazı şeridi ya da serbest metin ekle."
+  ],
+  "add-caption": [
+   "Görsele Altyazı Ekle",
+   "Bir görselin üstüne ya da altına bir altyazı şeridi ekle."
+  ],
+  "add-text-to-image": [
+   "Görsele Metin Ekle",
+   "Seçtiğin yazı tipi ve stille görselin istediğin yerine metin yerleştir."
+  ],
+  "image-watermark": [
+   "Görsel Filigranı",
+   "Bir ya da birçok görsele metin veya logo filigranı ekle."
+  ],
+  "image-combine": [
+   "Görsel Birleştirici",
+   "Görselleri yan yana, üst üste ya da ızgara halinde, aralık ve arka planla birleştir."
+  ],
+  "screenshot-stitch-horizontal": [
+   "Görselleri Birleştir (Yan Yana)",
+   "Görselleri aynı yükseklikte, boşluksuz olarak soldan sağa birleştir."
+  ],
+  "screenshot-stitch-vertical": [
+   "Ekran Görüntülerini Birleştir (Dikey)",
+   "Ekran görüntülerini yukarıdan aşağıya tek uzun bir görselde birleştir."
+  ],
+  "contact-sheet": [
+   "Kontak Baskı",
+   "Birçok fotoğrafı etiketli küçük resimler olarak tek bir sayfaya diz."
+  ],
+  "sprite-sheet-generator": [
+   "Sprite Sayfası Oluşturucu",
+   "Simgeleri ya da animasyon karelerini CSS ve bir JSON atlasıyla tek bir PNG’de topla."
+  ],
+  "image-split": [
+   "Görsel Bölücü",
+   "Bir görseli 3 × 3 Instagram ızgarası gibi parçalardan oluşan bir ızgaraya böl."
+  ],
+  "gif-maker": [
+   "GIF Oluşturucu",
+   "Bir dizi görseli kendi zamanlamanla animasyonlu bir GIF’e dönüştür."
+  ],
+  "gif-frames": [
+   "GIF Kare Çıkarıcı",
+   "Animasyonlu bir GIF’in her karesini gör ve istediklerini görsel olarak kaydet."
+  ],
+  "image-compare": [
+   "Görsel Karşılaştır",
+   "İki görseli bir kaydırıcı, bindirme ya da değişiklik haritasıyla karşılaştır."
+  ],
+  "image-metadata": [
+   "Görsel Meta Verileri",
+   "Bir fotoğrafın kamerasını, ayarlarını, tarihini, GPS konumunu ve tüm EXIF, XMP ve IPTC alanlarını gör."
+  ],
+  "remove-metadata": [
+   "Meta Verileri Kaldır",
+   "Fotoğraflardan GPS konumu, kamera ve tarih bilgilerini kalite kaybı olmadan temizle."
+  ],
+  "image-dimensions": [
+   "Görsel Boyutları",
+   "Bir ya da birçok görselin genişliğini, yüksekliğini, en-boy oranını ve megapikselini kontrol et."
+  ],
+  "image-viewer": [
+   "Görsel Görüntüleyici",
+   "Fotoğrafları yakınlaştırma, kaydırma, döndürme ve gerçek piksel boyutuyla gizlice görüntüle."
+  ],
+  "image-to-base64": [
+   "Görselden Base64’e",
+   "Bir görseli data URL’ye ya da yapıştırmaya hazır HTML, CSS veya Markdown parçacığına dönüştür."
+  ],
+  "image-to-ico": [
+   "Görselden ICO’ya",
+   "İçinde birkaç boyut bulunan Windows ve tarayıcı için .ico simgesi oluştur."
+  ],
+  "favicon-generator": [
+   "Favicon Oluşturucu",
+   "Bir web sitesinin ihtiyaç duyduğu tüm favicon’ları tek bir logodan, yapıştırılacak HTML etiketleriyle oluştur."
+  ],
+  "app-icon-generator": [
+   "Uygulama Simgesi Oluşturucu",
+   "Tek bir görselden gereken her boyutta iOS, Android ve web uygulaması simgeleri oluştur."
+  ],
+  "text-favicon": [
+   "Harf / Emoji Favicon",
+   "Renkli bir şekil üzerindeki bir harf ya da emojiden favicon oluştur."
+  ],
+  "color-extractor": [
+   "Renk Yakalayıcı",
+   "Herhangi bir piksele tıklayıp rengini büyüteç yardımıyla HEX, RGB ya da HSL olarak al."
+  ],
+  "image-palette": [
+   "Görselden Palet",
+   "Bir görselin ana renklerini CSS, Tailwind ya da tasarım araçları için palet olarak al."
+  ],
+  "image-to-ascii": [
+   "Görselden ASCII Sanatına",
+   "Bir resmi düz karakterlerle ya da renkli olarak metin sanatına dönüştür."
+  ],
+  "remove-background": [
+   "Düz Arka Planı Kaldır",
+   "Düz bir arka plan rengini temiz kenarlarla saydam yap."
+  ],
+  "remove-white-background": [
+   "Beyaz Arka Planı Kaldır",
+   "Bir logonun ya da ürün fotoğrafının beyaz arka planını saydam yap."
+  ],
+  "green-screen-remover": [
+   "Yeşil Ekran Kaldırıcı",
+   "Yeşil ya da mavi ekranı ayıkla ve kenarlardaki renk taşmasını temizle."
+  ],
+  "signature-extractor": [
+   "İmza Çıkarıcı",
+   "Kâğıttaki bir imzayı belgeler için saydam bir PNG olarak çıkar."
+  ],
+  "image-redact": [
+   "Bulanıklaştır ve Karart",
+   "Yüzleri, plakaları ve kişisel bilgileri pikselleştir, bulanıklaştır ya da karart."
+  ],
+  "webcam-photo": [
+   "Web Kamerası Fotoğrafı",
+   "Web kameranla zamanlayıcı ve ayna seçeneğiyle fotoğraf çek."
+  ],
+  "background-generator": [
+   "Arka Plan Oluşturucu",
+   "Her boyutta gradyan duvar kâğıtları ve arka planlar oluştur, uyumlu CSS’iyle birlikte."
+  ],
+  "css-pattern-generator": [
+   "CSS Desen Oluşturucu",
+   "Saf CSS ile ya da görsel olarak çizgiler, noktalar, ızgaralar ve kareli desenler oluştur."
+  ],
+  "mesh-gradient-generator": [
+   "Mesh Gradyan Oluşturucu",
+   "Uyumlu CSS’iyle yumuşak, harmanlanmış mesh gradyanlar oluştur."
+  ],
+  "noise-texture-generator": [
+   "Gürültü Dokusu Oluşturucu",
+   "Kendi renklerinle kesintisiz gren, bulut ve mermer dokuları oluştur."
+  ],
+  "pattern-generator": [
+   "Desen Oluşturucu",
+   "Altıgenler, dalgalar ve üçgenler gibi kesintisiz SVG desenleri oluştur."
+  ],
+  "placeholder-image": [
+   "Yer Tutucu Görsel Oluşturucu",
+   "Her boyutta PNG, JPEG, WebP ya da SVG yer tutucu görseller oluştur."
+  ],
+  "photo-editor": [
+   "Fotoğraf Düzenleyici",
+   "Pozlamayı, rengi ve beyaz dengesini ayarla, filtre ekle, fotoğrafları kırp ya da döndür."
+  ],
+  "character-counter": [
+   "Karakter Sayacı",
+   "Karakterleri boşluklu ve boşluksuz say; gönderi, SMS ve SEO sınırlarını kontrol et."
+  ],
+  "line-counter": [
+   "Satır Sayacı",
+   "Herhangi bir metindeki satırları, boş satırları ve en uzun satırı say."
+  ],
+  "paragraph-counter": [
+   "Paragraf Sayacı",
+   "Paragrafları, cümleleri ve paragraf başına kelimeleri say."
+  ],
+  "sentence-counter": [
+   "Cümle Sayacı",
+   "Cümleleri say, ortalama uzunluğu gör ve fazla uzun cümleleri bul."
+  ],
+  "reading-time": [
+   "Okuma Süresi Hesaplayıcı",
+   "Bir metnin okunmasının ve sesli söylenmesinin ne kadar süreceğini tahmin et."
+  ],
+  "text-analyzer": [
+   "Metin Analizcisi",
+   "Tüm sayımlar tek yerde; okunabilirlik puanları ve en çok kullanılan kelimelerle."
+  ],
+  "duplicate-word-finder": [
+   "Tekrarlanan Kelime Bulucu",
+   "“ve ve” gibi art arda yazılmış kelimeleri ve en çok tekrarladığın kelimeleri bul."
+  ],
+  "repeated-phrase-finder": [
+   "Tekrarlanan İfade Bulucu",
+   "İki kelimeden tam cümlelere kadar birden fazla kullandığın ifadeleri bul."
+  ],
+  "case-converter": [
+   "Büyük/Küçük Harf Dönüştürücü",
+   "Metni cümle düzenine, küçük harfe, BÜYÜK HARFE, Başlık Düzenine ve daha fazlasına çevir."
+  ],
+  "fancy-text-generator": [
+   "Süslü Yazı Oluşturucu",
+   "Metni her yere yapıştırabileceğin kalın, el yazısı, gotik, baloncuk ve diğer Unicode stillerine dönüştür."
+  ],
+  "bold-text-generator": [
+   "Kalın Yazı Oluşturucu",
+   "Gönderilere ve biyografilere yapıştırdığında kalın kalan yazılar oluştur."
+  ],
+  "italic-text-generator": [
+   "İtalik Yazı Oluşturucu",
+   "Biçimlendirmeye izin verilmeyen yerlerde bile yapıştırabileceğin italik yazılar oluştur."
+  ],
+  "cursive-text-generator": [
+   "El Yazısı Oluşturucu",
+   "Kopyalayıp yapıştırabileceğin el yazısı ve gotik harflerle yaz."
+  ],
+  "bubble-text": [
+   "Baloncuk Yazı",
+   "Harfleri dairelere ve karelere koy: kopyalayıp yapıştırmak için ⓑⓤⓑⓑⓛⓔ yazı."
+  ],
+  "small-caps-text": [
+   "Küçük Büyük Harf Yazı",
+   "ꜱᴍᴀʟʟ ᴄᴀᴘꜱ ya da minik üst simge harflerle yaz."
+  ],
+  "strikethrough-text": [
+   "Üstü Çizili Yazı",
+   "Biçimlendirmeye izin vermeyen yerlerde metnin üstünü ya da altını çiz."
+  ],
+  "upside-down-text": [
+   "Ters Yazı",
+   "Metni baş aşağı çevir ya da tersten yaz."
+  ],
+  "fancy-to-plain-text": [
+   "Süslü Yazıdan Düz Metne",
+   "Kalın, el yazısı, baloncuk ve diğer süslü Unicode harfleri normal metne geri çevir."
+  ],
+  "encrypt-text": [
+   "Metin Şifrele",
+   "Bir mesajı AES-256 şifrelemeyle bir parolayla kilitle."
+  ],
+  "decrypt-text": [
+   "Metin Şifresini Çöz",
+   "Burada parolayla şifrelenmiş bir mesajın kilidini aç."
+  ],
+  "text-redactor": [
+   "Metin Karartıcı",
+   "Metni paylaşmadan önce e-postaları, telefon numaralarını, kart numaralarını ve isimleri gizle."
+  ],
+  "extract-emails": [
+   "E-posta Çıkar",
+   "Herhangi bir metindeki tüm e-posta adreslerini yinelemeler olmadan çıkar."
+  ],
+  "extract-urls": [
+   "URL Çıkar",
+   "Herhangi bir metindeki tüm bağlantıları ya da yalnızca alan adlarını çıkar."
+  ],
+  "extract-phone-numbers": [
+   "Telefon Numarası Çıkar",
+   "Herhangi bir metindeki telefon numaralarını bul ve tek bir biçimde listele."
+  ],
+  "extract-numbers": [
+   "Sayı Çıkar",
+   "Metindeki sayıları çıkar; gerekirse toplamını ve ortalamasını al."
+  ],
+  "extract-hashtags": [
+   "Hashtag Çıkar",
+   "Bir gönderideki ya da metindeki tüm hashtag’leri ve her birinin kaç kez kullanıldığını listele."
+  ],
+  "extract-mentions": [
+   "Bahsetme Çıkar",
+   "Bir gönderideki ya da metindeki tüm @bahsetmeleri listele."
+  ],
+  "find-replace": [
+   "Bul ve Değiştir",
+   "Metindeki kelimeleri ya da kalıpları büyük/küçük harf ve tam kelime eşleştirerek değiştir."
+  ],
+  "remove-duplicate-lines": [
+   "Yinelenen Satırları Kaldır",
+   "Tekrarlanan satırları sil, ilk ya da son kopyayı tut."
+  ],
+  "remove-empty-lines": [
+   "Boş Satırları Kaldır",
+   "Boş satırları sil ya da paragraflar arasında bir tane bırak."
+  ],
+  "remove-extra-spaces": [
+   "Fazla Boşlukları Kaldır",
+   "Çift boşlukları ve sekmeleri tek boşluğa indir."
+  ],
+  "trim-whitespace": [
+   "Boşlukları Kırp",
+   "Her satırın başındaki ve sonundaki boşlukları ve sekmeleri kaldır."
+  ],
+  "text-cleaner": [
+   "Metin Temizleyici",
+   "PDF’lerden, Word’den ya da web’den yapıştırılan metni temizle: görünmez karakterler, garip boşluklar ve fazla boş satırlar."
+  ],
+  "smart-quotes": [
+   "Akıllı Tırnakları Düzelt",
+   "Kıvrık tırnakları ve tireleri düz olanlara çevir ya da tersini yap."
+  ],
+  "sort-lines": [
+   "Satırları Sırala",
+   "Satırları alfabetik olarak, sayıya ya da uzunluğa göre sırala."
+  ],
+  "reverse-lines": [
+   "Satırları Ters Çevir",
+   "Satırların sırasını, her satırdaki kelimeleri ya da harfleri ters çevir."
+  ],
+  "shuffle-lines": [
+   "Satırları Karıştır",
+   "Çekilişler, testler ve listeler için satırları rastgele sırala."
+  ],
+  "line-numbers": [
+   "Satır Numaraları",
+   "Her satırın başına numara ekle ya da kaldır."
+  ],
+  "strip-html-tags": [
+   "HTML Etiketlerini Temizle",
+   "HTML etiketlerini kaldır ve okunabilir düz metni tut."
+  ],
+  "html-to-markdown": [
+   "HTML’den Markdown’a",
+   "Tablolar ve kod dahil HTML’yi temiz Markdown’a dönüştür."
+  ],
+  "markdown-to-html": [
+   "Markdown’dan HTML’ye",
+   "Markdown’u parçacık ya da tam sayfa olarak HTML’ye dönüştür."
+  ],
+  "markdown-editor": [
+   "Markdown Düzenleyici",
+   "Araç çubuğu ve canlı önizlemeyle Markdown yaz. Taslağın bu cihazda kalır."
+  ],
+  "latex-editor": [
+   "LaTeX Düzenleyici",
+   "LaTeX yaz ve TeX Live ile doğrudan tarayıcında PDF’ye derle."
+  ],
+  "markdown-preview": [
+   "Markdown Önizleme",
+   "Markdown’u yapıştır ve tablolar ile görev listeleriyle nasıl göründüğünü gör."
+  ],
+  "markdown-formatter": [
+   "Markdown Biçimlendirici",
+   "Markdown’u düzenle: tutarlı listeler, hizalı tablolar ve temiz boşluklar."
+  ],
+  "markdown-toc": [
+   "Markdown İçindekiler Oluşturucu",
+   "Bir Markdown belgesinin başlıklarından bağlantılı bir içindekiler tablosu oluştur."
+  ],
+  "markdown-link-extractor": [
+   "Markdown Bağlantı Çıkarıcı",
+   "Bir Markdown belgesindeki tüm bağlantıları ve görselleri listele."
+  ],
+  "markdown-diff": [
+   "Markdown Karşılaştırma",
+   "İki Markdown belgesini, istersen biçim değişikliklerini yok sayarak karşılaştır."
+  ],
+  "text-diff": [
+   "Metin Karşılaştırma",
+   "İki metni karşılaştır ve neyin değiştiğini satır satır ve kelime kelime gör."
+  ],
+  "lorem-ipsum": [
+   "Lorem Ipsum Oluşturucu",
+   "Paragraf, cümle, kelime ya da liste öğesi olarak yer tutucu metin oluştur."
+  ],
+  "unit-converter": [
+   "Birim Dönüştürücü",
+   "Uzunluk, ağırlık, hacim, sıcaklık, enerji, basınç ve daha fazlasını tek seferde dönüştür."
+  ],
+  "length-converter": [
+   "Uzunluk Dönüştürücü",
+   "Metre, fit, inç, mil ve diğer tüm uzunluk birimleri arasında dönüştür."
+  ],
+  "area-converter": [
+   "Alan Dönüştürücü",
+   "Metrekare, fit kare, akre, hektar ve daha fazlasını dönüştür."
+  ],
+  "volume-converter": [
+   "Hacim Dönüştürücü",
+   "Litre, galon, fincan, sıvı ons ve kübik birimleri dönüştür."
+  ],
+  "weight-converter": [
+   "Ağırlık Dönüştürücü",
+   "Kilogram, pound, ons, stone ve tonu dönüştür."
+  ],
+  "speed-converter": [
+   "Hız Dönüştürücü",
+   "km/sa, mph, knot, metre/saniye ve Mach arasında dönüştür."
+  ],
+  "temperature-converter": [
+   "Sıcaklık Dönüştürücü",
+   "Celsius, Fahrenheit, Kelvin ve Rankine arasında dönüştür."
+  ],
+  "bytes-converter": [
+   "Bayt Dönüştürücü",
+   "Bayt, KB, MB, GB, TB ve bunların 1024 tabanlı KiB, MiB, GiB karşılıklarını dönüştür."
+  ],
+  "add-days": [
+   "Gün Ekle / Çıkar",
+   "Belirli sayıda gün, iş günü, hafta, ay ya da yıl sonraki veya önceki tarihi bul."
+  ],
+  "age-calculator": [
+   "Yaş Hesaplayıcı",
+   "Yıl, ay ve gün olarak tam yaşı ve bir sonraki doğum gününe kalan günleri hesapla."
+  ],
+  "date-difference": [
+   "Tarih Farkı",
+   "İki tarih arasındaki günleri, haftaları, ayları ve yılları say."
+  ],
+  "working-days": [
+   "İş Günü Hesaplayıcı",
+   "İki tarih arasındaki iş günlerini hafta sonlarını ve tatillerini atlayarak say."
+  ],
+  "duration-calculator": [
+   "Süre Hesaplayıcı",
+   "İki tarih ve saat arasındaki süreyi gün, saat ve dakika olarak bul."
+  ],
+  "time-calculator": [
+   "Zaman Hesaplayıcı",
+   "1:45 + 2h 30m gibi saat, dakika ve saniyeleri topla ve çıkar."
+  ],
+  "week-number": [
+   "Hafta Numarası",
+   "Herhangi bir tarihin ISO hafta numarasını ve o haftanın kapsadığı tarihleri bul."
+  ],
+  "iso-8601-formatter": [
+   "ISO 8601 Biçimlendirici",
+   "Bir tarih ve saati ISO 8601, RFC 2822, hafta, sıra günü ve Unix biçimlerinde yaz."
+  ],
+  "relative-time": [
+   "Göreli Zaman",
+   "Bir tarihi birkaç dilde “3 gün önce” ya da “2 saat sonra” biçimine çevir."
+  ],
+  "average-calculator": [
+   "Ortalama Hesaplayıcı",
+   "Bir sayı listesinin ortalamasını, medyanını, modunu, açıklığını ve standart sapmasını bul."
+  ],
+  "weighted-average": [
+   "Ağırlıklı Ortalama",
+   "Ağırlıklı notlar gibi farklı önem taşıyan değerlerin ortalamasını al."
+  ],
+  "exponent-calculator": [
+   "Üs ve Kök Hesaplayıcı",
+   "Sayıların istediğin kuvvetini ya da kökünü al, büyük sonuçlar bile tam olarak."
+  ],
+  "factorial-calculator": [
+   "Faktöriyel Hesaplayıcı",
+   "Binlerce basamaklı sayılar için bile n! değerini tam olarak hesapla."
+  ],
+  "fraction-calculator": [
+   "Kesir Hesaplayıcı",
+   "Kesirleri ve tam sayılı kesirleri topla, çıkar, çarp ve böl."
+  ],
+  "gcd-lcm": [
+   "EBOB ve EKOK Hesaplayıcı",
+   "En büyük ortak böleni ve en küçük ortak katı asal çarpanlarıyla bul."
+  ],
+  "logarithm-calculator": [
+   "Logaritma Hesaplayıcı",
+   "10, e, 2 ya da herhangi bir tabanda logaritma hesapla."
+  ],
+  "modulo-calculator": [
+   "Mod Hesaplayıcı",
+   "a mod n değerini bul; negatif sayıların diller arasında nasıl farklılaştığı dahil."
+  ],
+  "percentage-calculator": [
+   "Yüzde Hesaplayıcı",
+   "Her yüzde sorusunu yanıtla: Y’nin %X’i, X’in Y’ye göre yüzdesi ve daha fazlası."
+  ],
+  "percentage-change": [
+   "Yüzde Değişim",
+   "İki değer arasındaki yüzde artışı ya da azalışı bul."
+  ],
+  "prime-checker": [
+   "Asal Sayı Denetleyici",
+   "40 basamağa kadar bir sayının asal olup olmadığını kontrol et ve asal çarpanlarını gör."
+  ],
+  "proportion-calculator": [
+   "Orantı Hesaplayıcı",
+   "A : B = C : x orantısında eksik değeri bul."
+  ],
+  "quadratic-solver": [
+   "İkinci Derece Denklem Çözücü",
+   "ax² + bx + c = 0 denklemini gerçek ya da karmaşık köklerle ve tepe noktasıyla çöz."
+  ],
+  "ratio-calculator": [
+   "Oran Hesaplayıcı",
+   "Oranları sadeleştir ve yeni değerlere ölçekle."
+  ],
+  "roman-numerals": [
+   "Roma Rakamı Dönüştürücü",
+   "Sayıları Roma rakamlarına ve geri dönüştür, her adımı göstererek."
+  ],
+  "number-to-words": [
+   "Sayıdan Yazıya",
+   "Herhangi bir sayıyı İngilizce kelimelerle, asıl ya da sıra sayı olarak, milyon veya lakh düzeninde yaz."
+  ],
+  "amount-in-words": [
+   "Tutarı Yazıyla (Çek Yazıcı)",
+   "Çekler için bir para tutarını birçok para biriminde yazıyla yaz."
+  ],
+  "emi-calculator": [
+   "EMI Hesaplayıcı",
+   "Bir kredinin aylık taksitini (EMI), toplam faizini ve yıllık bakiyesini hesapla."
+  ],
+  "loan-calculator": [
+   "Kredi Hesaplayıcı",
+   "Bir kredinin aylık ödemesini, toplam faizini ve ek ödemelerin ne kadar tasarruf sağladığını gör."
+  ],
+  "mortgage-calculator": [
+   "Konut Kredisi Hesaplayıcı",
+   "Bir konut kredisinin vergiler, sigorta ve PMI dahil tüm aylık maliyetini tahmin et."
+  ],
+  "compound-interest": [
+   "Bileşik Faiz",
+   "Birikimlerin bileşik faiz ve aylık katkılarla nasıl büyüdüğünü gör."
+  ],
+  "simple-interest": [
+   "Basit Faiz",
+   "Basit faizi ve toplam tutarı hesapla."
+  ],
+  "sip-calculator": [
+   "SIP Hesaplayıcı",
+   "Aylık bir yatırımın (SIP), isteğe bağlı yıllık artışla ne kadara ulaşabileceğini tahmin et."
+  ],
+  "cagr-calculator": [
+   "CAGR Hesaplayıcı",
+   "İki değer arasındaki bileşik yıllık büyüme oranını bul."
+  ],
+  "inflation-calculator": [
+   "Enflasyon Hesaplayıcı",
+   "Paranın gelecekte neye mal olacağını ya da gelecekteki bir tutarın bugün ne ettiğini gör."
+  ],
+  "roi-calculator": [
+   "ROI Hesaplayıcı",
+   "Yatırım getirisini toplam ve yıllık olarak hesapla."
+  ],
+  "rule-of-72": [
+   "72 Kuralı",
+   "Belirli bir getiriyle paranın ne kadar sürede ikiye katlanacağını ya da gereken getiriyi tahmin et."
+  ],
+  "savings-goal": [
+   "Birikim Hedefi Hesaplayıcı",
+   "Bir hedefe belirli bir tarihe kadar ulaşmak için her ay ne kadar biriktirmen gerektiğini bul."
+  ],
+  "salary-calculator": [
+   "Saatlik ↔ Yıllık Maaş",
+   "Ücreti saatlik, günlük, haftalık, aylık ve yıllık arasında dönüştür."
+  ],
+  "discount-calculator": [
+   "İndirim Hesaplayıcı",
+   "Art arda indirimler ve vergiyle indirimli fiyatı ve ne kadar tasarruf ettiğini bul."
+  ],
+  "tip-calculator": [
+   "Bahşiş Hesaplayıcı",
+   "Bahşişi hesapla ve hesabı kişiler arasında paylaştır."
+  ],
+  "split-bill": [
+   "Hesap Bölme",
+   "Hesabı herkesin siparişine göre böl; vergiyi, bahşişi ve ortak yemekleri adil paylaştır."
+  ],
+  "unit-price": [
+   "Birim Fiyat Karşılaştırma",
+   "En iyi fırsatı bulmak için gram, litre ya da adet başına fiyatı karşılaştır."
+  ],
+  "vat-calculator": [
+   "KDV / GST / Satış Vergisi",
+   "Bir fiyata vergi ekle ya da bir toplamdan vergiyi çıkar."
+  ],
+  "freelance-rate-calculator": [
+   "Serbest Çalışan Ücret Hesaplayıcı",
+   "İstediğin gelir için gereken saatlik ve günlük ücreti bul."
+  ],
+  "electricity-cost-calculator": [
+   "Elektrik Maliyeti Hesaplayıcı",
+   "Bir cihazın günlük, aylık ve yıllık çalışma maliyetini bul."
+  ],
+  "fuel-cost-calculator": [
+   "Yakıt Maliyeti Hesaplayıcı",
+   "Bir yolculuğun yakıt maliyetini km ya da mil cinsinden tahmin et."
+  ],
+  "bmi-calculator": [
+   "VKİ Hesaplayıcı",
+   "Vücut kitle indeksini metrik ya da ABD birimleriyle, sağlıklı kilo aralığıyla hesapla."
+  ],
+  "calorie-calculator": [
+   "Kalori Hesaplayıcı (TDEE)",
+   "Her gün yaktığın kaloriyi ve kilo vermek ya da almak için hedefleri tahmin et."
+  ],
+  "pace-calculator": [
+   "Koşu Temposu Hesaplayıcı",
+   "Km ve mil başına temponu ve 5K’dan maratona tahmini sürelerini bul."
+  ],
+  "resolution-calculator": [
+   "Çözünürlük Hesaplayıcı",
+   "Bir çözünürlükten en-boy oranını, megapikseli, baskı boyutunu ve piksel yoğunluğunu bul."
+  ],
+  "qr-generator": [
+   "QR Kod Oluşturucu",
+   "Bağlantılar, metin, e-posta, telefon, SMS ve konumlar için kendi renklerin ve logonla QR kodlar oluştur."
+  ],
+  "vcard-qr": [
+   "Kişi QR Kodu (vCard)",
+   "İletişim bilgilerini doğrudan telefon rehberine kaydedilen bir QR koda dönüştür."
+  ],
+  "wifi-qr": [
+   "Wi-Fi QR Kodu",
+   "Misafirlerin Wi-Fi ağına katılmak için tarayacağı bir QR kod oluştur ve bunun için bir kart yazdır."
+  ],
+  "qr-scanner": [
+   "QR Kod Tarayıcı",
+   "QR kodları kameranla ya da bir fotoğraf veya ekran görüntüsünden tara."
+  ],
+  "barcode-generator": [
+   "Barkod Oluşturucu",
+   "Code 128, EAN, UPC, Code 39, ITF-14 ve ISBN barkodlarını PNG ya da SVG olarak oluştur."
+  ],
+  "ean-barcode": [
+   "EAN-13 Barkod",
+   "Kontrol basamağı senin için hesaplanan bir EAN-13 ürün barkodu oluştur."
+  ],
+  "upc-barcode": [
+   "UPC-A Barkod",
+   "ABD ve Kanada için kontrol basamağı eklenmiş bir UPC-A ürün barkodu oluştur."
+  ],
+  "timer": [
+   "Geri Sayım Zamanlayıcısı",
+   "Hazır ayarlar, alarm ve süre dolduğunda bildirim içeren bir zamanlayıcı."
+  ],
+  "countdown-timer": [
+   "Geri Sayım",
+   "Herhangi bir tarihe ya da etkinliğe kalan günleri, saatleri ve dakikaları geri say."
+  ],
+  "stopwatch": [
+   "Kronometre",
+   "Turlar, en hızlı ve en yavaş aralıklar ve klavye kısayollarıyla hassas bir kronometre."
+  ],
+  "pomodoro-timer": [
+   "Pomodoro Zamanlayıcısı",
+   "Kısa ve uzun molalı, aralarında alarm çalan zamanlı oturumlarla odaklan."
+  ],
+  "world-clock": [
+   "Dünya Saati",
+   "Dünyanın dört bir yanındaki şehirlerde saati, gece mi gündüz mü bir bakışta gör."
+  ],
+  "timezone-converter": [
+   "Saat Dilimi Dönüştürücü",
+   "Bir saati saat dilimleri arasında dönüştür ve herkese uyan toplantı saatlerini bul."
+  ],
+  "metronome": [
+   "Metronom",
+   "Dokunarak tempo belirleme, vurgular ve alt bölümlerle istikrarlı bir metronom."
+  ],
+  "noise-generator": [
+   "Beyaz / Pembe / Kahverengi Gürültü",
+   "Odaklanmak ya da uyumak için uyku zamanlayıcılı beyaz, pembe veya kahverengi gürültü çal."
+  ],
+  "tone-generator": [
+   "Ton Oluşturucu",
+   "Müzik notaları ve dalga biçimleriyle istediğin frekansta bir ton çal."
+  ],
+  "dice-roller": [
+   "Zar At ve Yazı Tura",
+   "2d6+3 gibi gösterimlerle istediğin zarı at ya da yazı tura at."
+  ],
+  "random-number": [
+   "Rastgele Sayı Oluşturucu",
+   "Herhangi bir aralıkta tekrarlı ya da tekrarsız rastgele sayılar çek."
+  ],
+  "random-picker": [
+   "Rastgele Seçici",
+   "Bir listeden kazananları seç, kişileri takımlara ayır ya da listeyi karıştır."
+  ],
+  "random-name": [
+   "Rastgele İsim Oluşturucu",
+   "Birçok kültürden rastgele ad ve soyadlar üret."
+  ],
+  "random-color": [
+   "Rastgele Renk Oluşturucu",
+   "Rastgele renkler ve paletler üret, beğendiklerini kilitle."
+  ],
+  "scientific-calculator": [
+   "Bilimsel Hesap Makinesi",
+   "Trigonometri, logaritma, üs ve geçmiş içeren bilimsel hesap makinesi."
+  ],
+  "scientific-calculator-pro": [
+   "Bilimsel Hesap Makinesi Pro",
+   "Tam bilimsel hesap makinesi: ters ve hiperbolik trigonometri, bellek, sabitler, sayı biçimleri ve geçmiş."
+  ],
+  "csv-analyzer": [
+   "CSV Analizcisi",
+   "Her sütunun profilini çıkar: türler, eksik değerler, benzersiz sayılar, aralıklar ve aykırı değerler."
+  ],
+  "csv-chart": [
+   "CSV Grafikleri",
+   "CSV verilerini sütun, çubuk, çizgi ya da dağılım grafiklerine dönüştür ve PNG veya SVG olarak kaydet."
+  ],
+  "csv-studio": [
+   "CSV Stüdyo",
+   "CSV’yi elektronik tablo benzeri bir ızgarada düzenle: hücreleri değiştir, sütunları yeniden adlandır ve sırala, satır ekle ya da sil."
+  ],
+  "csv-cleaner": [
+   "CSV Temizleyici",
+   "Boşlukları kırp, boş satır ve sütunları kaldır, sayıları düzelt ve sütun adlarını düzenle."
+  ],
+  "csv-duplicates": [
+   "Yinelenen Satır Bulucu",
+   "Tüm satırları ya da seçtiğin sütunları karşılaştırarak yinelenen satırları bul ve kaldır."
+  ],
+  "csv-missing": [
+   "Eksik Değer Analizcisi",
+   "Her sütunda kaç değerin eksik olduğunu gör, sonra bunları doldur ya da çıkar."
+  ],
+  "csv-sort-filter": [
+   "Verileri Sırala ve Filtrele",
+   "Birkaç sütuna göre sırala ve yalnızca filtrelerine uyan satırları tut."
+  ],
+  "csv-split-column": [
+   "Sütun Bölücü",
+   "Tam adları ad ve soyada ayırmak gibi bir sütunu birkaç sütuna böl."
+  ],
+  "csv-merge-columns": [
+   "Sütun Birleştirici",
+   "Sütunları bir ayırıcı ya da şablonla tek sütunda birleştir."
+  ],
+  "csv-formatter": [
+   "CSV Biçimlendirici",
+   "CSV’yi tutarlı tırnaklama ve satır sonlarıyla ya da hizalı veya Markdown tablo olarak yeniden yaz."
+  ],
+  "csv-delimiter-converter": [
+   "CSV Ayırıcı Dönüştürücü",
+   "Virgül, noktalı virgül, sekme ve dikey çizgi ayırıcıları arasında geçiş yap."
+  ],
+  "csv-to-tsv": [
+   "CSV’den TSV’ye",
+   "Virgülle ayrılmış değerleri sekmeyle ayrılmış değerlere dönüştür."
+  ],
+  "tsv-to-csv": [
+   "TSV’den CSV’ye",
+   "Sekmeyle ayrılmış değerleri ya da bir elektronik tablodan kopyalanan hücreleri CSV’ye dönüştür."
+  ],
+  "statistics-calculator": [
+   "İstatistik Hesaplayıcı",
+   "Ortalama, medyan, mod, çeyrekler, standart sapma, çarpıklık, güven aralığı ve aykırı değerler."
+  ],
+  "standard-deviation": [
+   "Standart Sapma Hesaplayıcı",
+   "Örneklem ya da evren standart sapmasını ve varyansını adım adım hesapla."
+  ],
+  "percentile-calculator": [
+   "Yüzdelik Hesaplayıcı",
+   "Bir sayı listesinin herhangi bir yüzdeliğini ya da bir değerin yüzdelik sırasını bul."
+  ],
+  "camel-case": [
+   "camelCase",
+   "Adları ve ifadeleri her satırda bir tane olacak şekilde camelCase’e dönüştür."
+  ],
+  "pascal-case": [
+   "PascalCase",
+   "Sınıflar ve türler için adları ve ifadeleri PascalCase’e dönüştür."
+  ],
+  "snake-case": [
+   "snake_case",
+   "Adları ve ifadeleri snake_case’e dönüştür."
+  ],
+  "constant-case": [
+   "CONSTANT_CASE",
+   "Sabitler ve ortam değişkenleri için adları CONSTANT_CASE’e dönüştür."
+  ],
+  "kebab-case": [
+   "kebab-case",
+   "URL’ler ve CSS için adları ve ifadeleri kebab-case’e dönüştür."
+  ],
+  "dot-case": [
+   "dot.case",
+   "Yapılandırma anahtarları için adları dot.case’e dönüştür."
+  ],
+  "path-case": [
+   "path/case",
+   "Dosya ve rota yolları için adları path/case’e dönüştür."
+  ],
+  "title-case": [
+   "Başlık Düzeni",
+   "Başlıklarda büyük harfleri doğru kullan; küçük kelimeleri ve kısaltmaları doğru bırak."
+  ],
+  "sentence-case": [
+   "Cümle Düzeni",
+   "Büyük harfle yazılmış metni düzelt: her cümle büyük harfle başlasın, gerisi küçük harf olsun."
+  ],
+  "uppercase": [
+   "BÜYÜK HARF",
+   "Metni tamamen büyük harfe çevir."
+  ],
+  "lowercase": [
+   "küçük harf",
+   "Metni tamamen küçük harfe çevir."
+  ],
+  "slug-generator": [
+   "Slug Oluşturucu",
+   "Başlıkları aksanlar ve semboller temizlenmiş, düzgün URL slug’larına dönüştür."
+  ],
+  "ascii-converter": [
+   "Metin ⇄ ASCII Kodları",
+   "Metni ondalık ya da onaltılık karakter kodlarına ve geri dönüştür."
+  ],
+  "binary-converter": [
+   "Metin ⇄ İkili",
+   "Metni ikili baytlara ve geri dönüştür, tam Unicode desteğiyle."
+  ],
+  "octal-converter": [
+   "Metin ⇄ Sekizli",
+   "Metni sekizli baytlara ve geri dönüştür."
+  ],
+  "hex-encoder": [
+   "Hex Kodlayıcı",
+   "Metni seçtiğin ayırıcıyla onaltılık baytlara dönüştür."
+  ],
+  "hex-decoder": [
+   "Hex Çözücü",
+   "Onaltılık baytları yeniden okunabilir metne dönüştür."
+  ],
+  "base32-encoder": [
+   "Base32 Kodla / Çöz",
+   "Metni Base32 (RFC 4648) olarak kodla ya da geri çöz."
+  ],
+  "code-point-converter": [
+   "Metin ⇄ Unicode Kod Noktaları",
+   "Her karakterin U+ kod noktasını göster ya da kod noktalarını metne dönüştür."
+  ],
+  "unicode-converter": [
+   "Unicode Kaçış Dönüştürücü",
+   "JavaScript, JSON, Python, CSS ya da HTML için Unicode kaçış dizileri ekle veya kaldır."
+  ],
+  "html-entities": [
+   "HTML Kodlayıcı",
+   "Metni HTML’de güvenle kullanmak için adlandırılmış ya da sayısal varlıklarla kaçışla."
+  ],
+  "html-decode": [
+   "HTML Çözücü",
+   "&amp; ve &eacute; gibi HTML varlıklarını yeniden karakterlere dönüştür."
+  ],
+  "rot13": [
+   "ROT13",
+   "ROT13 ve ROT47 metni kodla ya da çöz."
+  ],
+  "morse-code": [
+   "Mors Alfabesi Çevirici",
+   "Metni Mors alfabesine ve geri çevir; yön senin için otomatik algılanır."
+  ],
+  "regex-escape": [
+   "Regex Kaçışlama",
+   "Metnin düzenli ifadede birebir eşleşmesi için özel karakterleri kaçışla."
+  ],
+  "json-escape": [
+   "JSON Kaçışlama",
+   "Metni bir JSON dizesi içinde kullanmak için kaçışla."
+  ],
+  "json-unescape": [
+   "JSON Kaçış Kaldırma",
+   "Kaçışlanmış bir JSON dizesini yeniden düz metne dönüştür."
+  ],
+  "json-minifier": [
+   "JSON Küçültücü",
+   "JSON’u olabildiğince küçültmek için tüm boşlukları kaldır."
+  ],
+  "json-sort-keys": [
+   "JSON Anahtarlarını Sırala",
+   "Her JSON nesnesinin anahtarlarını alfabetik olarak sırala."
+  ],
+  "json-flatten": [
+   "JSON Düzleştir",
+   "İç içe JSON’u user.address.city gibi tek seviyeli anahtarlara düzleştir."
+  ],
+  "json-unflatten": [
+   "JSON İç İçe Yap",
+   "user.address.city gibi noktalı anahtarlardan iç içe JSON’u yeniden oluştur."
+  ],
+  "json-validator": [
+   "JSON Doğrulayıcı",
+   "JSON’un geçerli olup olmadığını kontrol et ve hatanın tam olarak nerede olduğunu gör."
+  ],
+  "json-to-typescript": [
+   "JSON’dan TypeScript’e",
+   "Örnek JSON’dan TypeScript arayüzleri ya da türleri oluştur."
+  ],
+  "json-schema": [
+   "JSON Schema Oluşturucu",
+   "Örnek JSON’dan zorunlu anahtarlar ve biçimlerle bir JSON Schema oluştur."
+  ],
+  "yaml-json": [
+   "YAML ⇄ JSON",
+   "YAML’ı JSON’a ya da JSON’u YAML’a dönüştür."
+  ],
+  "json-to-sql": [
+   "JSON’dan SQL INSERT’e",
+   "JSON kayıtlarını isteğe bağlı bir CREATE TABLE ile SQL INSERT ifadelerine dönüştür."
+  ],
+  "csv-to-sql": [
+   "CSV’den SQL INSERT’e",
+   "Bir CSV dosyasını sütun türleri algılanmış SQL INSERT ifadelerine dönüştür."
+  ],
+  "sql-in-clause": [
+   "SQL IN Yan Tümcesi Oluşturucu",
+   "Bir değer listesini SQL IN (...) yan tümcesine dönüştür."
+  ],
+  "css-formatter": [
+   "CSS Biçimlendirici",
+   "Küçültülmüş ya da dağınık CSS’i temiz, okunabilir kurallara dönüştür."
+  ],
+  "css-minifier": [
+   "CSS Küçültücü",
+   "Yorumları ve boşlukları güvenle kaldırarak CSS’i küçült."
+  ],
+  "html-formatter": [
+   "HTML Biçimlendirici",
+   "HTML’yi yapısı kolay okunacak şekilde girintile ve düzenle."
+  ],
+  "html-minifier": [
+   "HTML Küçültücü",
+   "Yorumları ve fazla boşlukları kaldırarak HTML’yi küçült."
+  ],
+  "xml-formatter": [
+   "XML Biçimlendirici",
+   "Önce iyi biçimli olup olmadığını kontrol ederek XML’i okunabilirlik için girintile."
+  ],
+  "xml-validator": [
+   "XML Doğrulayıcı",
+   "XML’in iyi biçimli olup olmadığını kontrol et ve hatanın satırını bul."
+  ],
+  "yaml-formatter": [
+   "YAML Biçimlendirici",
+   "YAML’ı yorumlarını koruyarak yeniden girintile ve düzenle."
+  ],
+  "sql-formatter": [
+   "SQL Biçimlendirici",
+   "PostgreSQL, MySQL, SQL Server ve daha fazlası için SQL sorgularını biçimlendir."
+  ],
+  "sql-minifier": [
+   "SQL Küçültücü",
+   "SQL’i dizelere dokunmadan olabildiğince az satıra sıkıştır."
+  ],
+  "uuid-generator": [
+   "UUID Oluşturucu",
+   "Toplu olarak UUID (v4 rastgele ya da v7 zamana göre sıralı) oluştur."
+  ],
+  "nanoid-generator": [
+   "Nano ID Oluşturucu",
+   "Kendi uzunluğun ve alfabenle kısa, URL’ye uygun benzersiz kimlikler oluştur."
+  ],
+  "random-string": [
+   "Rastgele Dize Oluşturucu",
+   "Seçtiğin karakterler ve uzunlukla rastgele dizeler oluştur."
+  ],
+  "secret-generator": [
+   "Gizli Anahtar Oluşturucu",
+   "JWT’ler, oturumlar ve API token’ları için güçlü gizli anahtarlar oluştur."
+  ],
+  "rsa-key-generator": [
+   "RSA Anahtar Oluşturucu",
+   "PEM ya da JWK olarak RSA anahtar çiftleri (2048–4096 bit) oluştur."
+  ],
+  "ssh-key-generator": [
+   "SSH Anahtar Oluşturucu",
+   "OpenSSH biçiminde Ed25519 ya da RSA SSH anahtarları oluştur."
+  ],
+  "key-pair-generator": [
+   "Anahtar Çifti Oluşturucu",
+   "PEM ya da JWK olarak ECDSA, Ed25519 veya RSA anahtar çiftleri oluştur."
+  ],
+  "jwt-generator": [
+   "JWT Oluşturucu / İmzalayıcı",
+   "HS256, RS256 ya da ES256 ile JWT oluştur ve imzala, imzaları doğrula."
+  ],
+  "totp-generator": [
+   "2FA Kod Oluşturucu (TOTP)",
+   "Bir gizli anahtardan canlı 2FA kodlarını göster, test anahtarları ve kurulum bağlantıları oluştur."
+  ],
+  "file-hash": [
+   "Dosya Hash’i / Sağlama Toplamı",
+   "Dosyaların MD5, SHA-1, SHA-256 ve SHA-512 sağlama toplamlarını al ve karşılaştır."
+  ],
+  "hash-generator": [
+   "Hash Oluşturucu",
+   "Metni MD5, SHA-1, SHA-256, SHA-512, CRC32 ya da HMAC ile hash’le."
+  ],
+  "jwt-decoder": [
+   "JWT Çözücü",
+   "Başlığını, claim’lerini ve son kullanma süresini okumak için bir JWT’yi çöz."
+  ],
+  "regex-tester": [
+   "Regex Test Aracı",
+   "Düzenli ifadeleri canlı vurgulama, gruplar ve değiştirme ile test et."
+  ],
+  "regex-library": [
+   "Regex Kalıpları",
+   "E-postalar, URL’ler, tarihler, IP’ler ve daha fazlası için hazır, test edilmiş düzenli ifadeler."
+  ],
+  "regex-match-extractor": [
+   "Regex Eşleşme Çıkarıcı",
+   "Bir düzenli ifadenin metindeki tüm eşleşmelerini çıkar."
+  ],
+  "regex-splitter": [
+   "Regex Bölücü",
+   "Ayırıcı olarak bir düzenli ifade kullanarak metni satırlara böl."
+  ],
+  "url-parser": [
+   "URL Ayrıştırıcı",
+   "Bir URL’yi protokol, ana bilgisayar, yol, sorgu parametreleri ve parça olarak ayır."
+  ],
+  "query-string-parser": [
+   "Sorgu Dizesi Ayrıştırıcı",
+   "Bir URL sorgu dizesini okunabilir JSON’a dönüştür."
+  ],
+  "query-string-builder": [
+   "Sorgu Dizesi Oluşturucu",
+   "Doğru kodlanmış sorgu parametreleriyle bir URL oluştur."
+  ],
+  "url-cleaner": [
+   "URL Temizleyici",
+   "Bağlantılardan utm_, fbclid ve gclid gibi izleme parametrelerini kaldır."
+  ],
+  "utm-cleaner": [
+   "UTM Temizleyici",
+   "Bağlantılardan yalnızca utm_ parametrelerini temizle."
+  ],
+  "utm-builder": [
+   "UTM Bağlantı Oluşturucu",
+   "utm_source, utm_medium ve utm_campaign ile kampanya izleme bağlantıları oluştur."
+  ],
+  "github-url-parser": [
+   "GitHub URL Ayrıştırıcı",
+   "Herhangi bir GitHub URL’sinden sahibi, depoyu, dalı ve yolu, ayrıca clone ve raw bağlantılarını al."
+  ],
+  "ip-converter": [
+   "IP Adresi Dönüştürücü",
+   "IPv4 adreslerini tam sayı, onaltılık, ikili ve IPv6 biçimlerine dönüştür."
+  ],
+  "subnet-calculator": [
+   "Alt Ağ / CIDR Hesaplayıcı",
+   "Bir alt ağın ağ adresini, maskesini, yayın adresini ve ana bilgisayar aralığını al."
+  ],
+  "cidr-splitter": [
+   "Alt Ağ Bölücü",
+   "Bir ağı daha küçük eşit alt ağlara böl."
+  ],
+  "ip-range-to-cidr": [
+   "IP Aralığından CIDR’a",
+   "Başlangıç–bitiş IP aralığını en kısa CIDR blokları listesine dönüştür."
+  ],
+  "ipv6-calculator": [
+   "IPv6 Hesaplayıcı",
+   "IPv6 adreslerini ve öneklerini genişlet, sıkıştır ve analiz et."
+  ],
+  "timestamp-converter": [
+   "Zaman Damgası Dönüştürücü",
+   "Unix zaman damgaları, ISO 8601 ve herhangi bir saat dilimindeki tarihler arasında dönüştür."
+  ],
+  "unix-timestamp": [
+   "Unix Zaman Damgası",
+   "Güncel Unix zaman damgasını canlı gör ve herhangi bir zaman damgasını tarihe dönüştür."
+  ],
+  "cron-helper": [
+   "Cron İfadesi Yardımcısı",
+   "Bir cron ifadesini sade İngilizceyle açıkla ve sonraki çalışma zamanlarını listele."
+  ],
+  "semver-parser": [
+   "SemVer Ayrıştırıcı",
+   "Sürüm numaralarını major, minor, patch, pre-release ve build olarak ayır."
+  ],
+  "semver-calculator": [
+   "SemVer Hesaplayıcı",
+   "Sürümleri sırala, ^1.2 gibi aralıklara göre kontrol et ve sonraki sürümleri gör."
+  ],
+  "curl-generator": [
+   "cURL Oluşturucu",
+   "Bir formdan cURL komutu oluştur: yöntem, URL, başlıklar, kimlik doğrulama ve gövde."
+  ],
+  "fetch-generator": [
+   "fetch() Kod Oluşturucu",
+   "Bir HTTP isteği için JavaScript fetch() kodu oluştur."
+  ],
+  "axios-generator": [
+   "Axios Kod Oluşturucu",
+   "Bir HTTP isteği için Axios kodu oluştur."
+  ],
+  "httpie-generator": [
+   "HTTPie Komut Oluşturucu",
+   "Bir HTTP isteği için HTTPie komutu oluştur."
+  ],
+  "curl-converter": [
+   "cURL Dönüştürücü",
+   "Bir cURL komutunu fetch, Axios, Python requests ya da HTTPie koduna dönüştür."
+  ],
+  "http-client": [
+   "HTTP İstemcisi",
+   "Tarayıcından HTTP istekleri gönder ve yanıtı incele."
+  ],
+  "html-playground": [
+   "HTML / CSS / JS Oyun Alanı",
+   "Canlı, korumalı bir önizleme ve konsolla HTML, CSS ve JavaScript yaz."
+  ],
+  "javascript-playground": [
+   "JavaScript Oyun Alanı",
+   "JavaScript’i güvenli bir korumalı alanda çalıştır ve konsol çıktısını gör."
+  ],
+  "json-viewer": [
+   "JSON Görüntüleyici",
+   "JSON’u arama ve kopyalanabilir yollarla daraltılabilir bir ağaç olarak keşfet."
+  ],
+  "json-studio": [
+   "JSON Stüdyo",
+   "JSON’u tek yerde düzenle, biçimlendir, küçült, sırala, keşfet ve sorgula."
+  ],
+  "json-diff": [
+   "JSON Karşılaştırma",
+   "İki JSON belgesini karşılaştır ve eklenen, kaldırılan ve değişen tüm değerleri listele."
+  ],
+  "json-path": [
+   "JSONPath Test Aracı",
+   "Filtreler dahil JSONPath ifadelerini kendi JSON’unda test et."
+  ],
+  "diff-checker": [
+   "Fark Denetleyici",
+   "İki metni yan yana karşılaştır ve değişen satırları ve kelimeleri gör."
+  ],
+  "mock-data-generator": [
+   "Sahte Veri Oluşturucu",
+   "JSON, CSV ya da SQL olarak gerçekçi sahte kayıtlar oluştur."
+  ],
+  "mock-json": [
+   "Sahte JSON Oluşturucu",
+   "Seçtiğin alanlarla sahte JSON verisi oluştur."
+  ],
+  "mock-csv": [
+   "Sahte CSV Oluşturucu",
+   "Seçtiğin sütunlarla sahte CSV dosyaları oluştur."
+  ],
+  "sql-insert-generator": [
+   "SQL INSERT Oluşturucu",
+   "Bir elektronik tablodan, CSV’den ya da JSON’dan yapıştırılan satırları SQL INSERT ifadelerine dönüştür."
+  ],
+  "hex-viewer": [
+   "Hex Görüntüleyici",
+   "Herhangi bir dosyanın baytlarını hex ve ASCII olarak gör, gerçek türünü algıla."
+  ],
+  "keyboard-tester": [
+   "Klavye Denetleyici",
+   "Bastığın her tuşun key, code ve keyCode değerlerini gör, klavyeni test et."
+  ],
+  "browser-info": [
+   "Tarayıcı Bilgisi",
+   "Tarayıcını, ekranını, tercihlerini, donanımını ve desteklenen özellikleri gör."
+  ],
+  "user-agent": [
+   "User-Agent Denetleyici",
+   "Herhangi bir user-agent dizesinden tarayıcıyı, sistemi ve cihazı oku."
+  ],
+  "chmod-calculator": [
+   "chmod Hesaplayıcı",
+   "Unix izinlerini onay kutuları, sekizli (755) ve rwx gösterimi arasında dönüştür."
+  ],
+  "number-base-converter": [
+   "Sayı Tabanı Dönüştürücü",
+   "Sayıları ondalık, onaltılık, sekizli, ikili ve 36 tabanı arasında dönüştür."
+  ],
+  "unicode-inspector": [
+   "Unicode Karakter Denetleyici",
+   "Her karakterin kod noktasını, kategorisini ve UTF-8 baytlarını gör."
+  ],
+  "whitespace-visualizer": [
+   "Boşluk Görselleştirici",
+   "Metindeki boşlukları, sekmeleri, satır sonlarını ve görünmez karakterleri ortaya çıkar."
+  ],
+  "git-branch-name": [
+   "Git Dal Adı Oluşturucu",
+   "Bir görev başlığını düzgün bir git dal adına dönüştür."
+  ],
+  "conventional-commit": [
+   "Conventional Commit Oluşturucu",
+   "Commit mesajlarını Conventional Commits biçiminde yaz."
+  ],
+  "gitignore-generator": [
+   "Gitignore Oluşturucu",
+   "Diller, çatılar ve düzenleyiciler için şablonlardan bir .gitignore oluştur."
+  ],
+  "git-commands": [
+   "Git Komut Rehberi",
+   "Günlük git komutlarını sade açıklamalarla ara."
+  ],
+  "http-status": [
+   "HTTP Durum Kodları",
+   "Her HTTP durum kodunun ne anlama geldiğine bak."
+  ],
+  "http-headers-reference": [
+   "HTTP Başlıkları Rehberi",
+   "CORS ve güvenlik başlıkları dahil yaygın HTTP başlıklarına örneklerle bak."
+  ],
+  "mime-lookup": [
+   "MIME Türü Arama",
+   "Bir dosya uzantısının MIME türünü ya da bir türün uzantısını bul."
+  ],
+  "ascii-table": [
+   "ASCII Tablosu",
+   "128 ASCII kodunun tamamı ondalık, onaltılık, sekizli ve ikili olarak."
+  ],
+  "base64": [
+   "Base64 Kodlayıcı",
+   "Unicode metni bir Base64 dizesine dönüştür."
+  ],
+  "base64-decode": [
+   "Base64 Çözücü",
+   "Base64’ü okunabilir UTF-8 metne çöz."
+  ],
+  "url-encoder": [
+   "URL Kodlayıcı",
+   "Metni bir URL bileşeninde kullanmak için yüzde kodlamasıyla kodla."
+  ],
+  "url-decoder": [
+   "URL Çözücü",
+   "Yüzde kodlamalı metni yeniden okunabilir karakterlere dönüştür."
+  ],
+  "color-tools": [
+   "Renk Seçici",
+   "Bir renk seç ve onu HEX, RGB, HSL, HSV, HWB, CMYK, Lab ve OKLCH arasında açık ve koyu tonlarıyla dönüştür."
+  ],
+  "palette-generator": [
+   "Palet Oluşturucu",
+   "Renk uyumlarından ya da 50–950 ölçeğinden bir renk paleti oluştur, beğendiğin renkleri kilitle ve CSS veya Tailwind olarak dışa aktar."
+  ],
+  "contrast-checker": [
+   "Kontrast Denetleyici",
+   "Metin ve arka plan renklerini WCAG AA ve AAA’ya göre kontrol et ve geçen en yakın renkleri al."
+  ],
+  "gradient-generator": [
+   "Gradyan Oluşturucu",
+   "İstediğin sayıda renk duraklı doğrusal, dairesel ve konik CSS gradyanları tasarla ve görsel olarak kaydet."
+  ],
+  "css-shadow": [
+   "Gölge Oluşturucu",
+   "Hazır ayarlardan başlayarak kaydırma, bulanıklık, yayılma ve renkle kutu gölgelerini katmanla ve CSS’i kopyala."
+  ],
+  "border-radius": [
+   "Kenar Yuvarlama",
+   "Her köşeyi ayrı yuvarla ya da organik şekiller için sekiz değer kullan ve border-radius CSS’ini kopyala."
+  ],
+  "css-blob-generator": [
+   "CSS Blob Oluşturucu",
+   "Saf CSS border-radius ile organik blob şekilleri oluştur, istersen şekiller arasında canlandır."
+  ],
+  "css-button-generator": [
+   "CSS Düğme Oluşturucu",
+   "Bir düğmeyi renkler, iç boşluk, köşeler, kenarlıklar ve üzerine gelme efektleriyle biçimlendir, sonra HTML ve CSS’i kopyala."
+  ],
+  "css-noise-generator": [
+   "CSS Gürültü Oluşturucu",
+   "Görsel dosyası gerekmeden, küçük bir SVG filtresiyle bir renk ya da gradyan arka plana film greni ekle."
+  ],
+  "glassmorphism-generator": [
+   "Glassmorphism Oluşturucu",
+   "Renkli bir arka plan üzerinde önizlenen, arka plan bulanıklığı, renk tonu ve kenarlıklarla buzlu cam kartlar oluştur."
+  ],
+  "neumorphism-generator": [
+   "Neumorphism Oluşturucu",
+   "Eşleşen açık ve koyu gölgelerle yumuşak, kabarık arayüz şekilleri oluştur: düz, iç bükey, dış bükey ya da basılı."
+  ],
+  "neo-brutalism-generator": [
+   "Neo-Brutalizm Oluşturucu",
+   "Kartlar ve düğmeler için kalın kenarlıklar, sert kaydırılmış gölgeler ve düz renkler, dokunsal basma efektiyle."
+  ],
+  "text-shadow-generator": [
+   "Metin Gölgesi Oluşturucu",
+   "Neon, 3B, dış hat ve retro efektler için metin gölgelerini katmanla ve CSS’i kopyala."
+  ],
+  "type-scale": [
+   "Tipografi Ölçeği",
+   "Bir temel boyut ve orandan sabit ya da akışkan modüler bir tipografi ölçeği oluştur; canlı önizleme ve CSS token’larıyla."
+  ],
+  "clamp-generator": [
+   "CSS clamp() Oluşturucu",
+   "İki ekran genişliği arasında en küçükten en büyüğe büyüyen akışkan bir CSS clamp() değeri oluştur."
+  ],
+  "responsive-font-calculator": [
+   "Duyarlı Yazı Boyutu Hesaplayıcı",
+   "Telefondan masaüstüne akışkan yazı boyutlarını hesapla, yaygın ekran genişliklerindeki boyutu gör ve CSS’i kopyala."
+  ],
+  "spacing-calculator": [
+   "Boşluk Hesaplayıcı",
+   "Tutarlı bir boşluk ölçeği (doğrusal, beden, Fibonacci ya da modüler) oluştur ve CSS token’ları olarak dışa aktar."
+  ],
+  "px-to-rem": [
+   "px ⇄ rem / em Dönüştürücü",
+   "Herhangi bir kök yazı boyutu için pikselleri rem ve em’e ve geri dönüştür; yaygın boyutlar tablosuyla."
+  ],
+  "viewport-calculator": [
+   "Görüntü Alanı Birimi Hesaplayıcı",
+   "Her ekran boyutu için vw, vh, vmin, vmax ve piksel arasında dönüştür."
+  ],
+  "grid-calculator": [
+   "8px Izgara Hesaplayıcı",
+   "Herhangi bir boyutu ızgara biriminin en yakın katına yuvarla ve çevresindeki ızgara adımlarını gör."
+  ],
+  "golden-ratio": [
+   "Altın Oran Hesaplayıcı",
+   "Bir uzunluğu altın orana göre böl ya da büyük ve küçük parçaları bul; uyumlu bir boyut ölçeğiyle."
+  ],
+  "aspect-ratio": [
+   "En-Boy Oranı Hesaplayıcı",
+   "Bir en-boy oranı için eksik genişliği ya da yüksekliği bul, oranı sadeleştir, yaygın boyutları ve CSS’i al."
+  ],
+  "dpi-calculator": [
+   "DPI ve Baskı Boyutu",
+   "Bir görselin belirli bir DPI’da ne kadar büyük basılacağını, bir baskı boyutu için gereken pikselleri ya da bir ekranın PPI’ını gör."
+  ],
+  "svg-tools": [
+   "SVG Görüntüleyici",
+   "Bir SVG’yi aç ya da yapıştır; istediğin arka planda görüntüle, yakınlaştır ve PNG, data URI ya da JSX olarak kaydet."
+  ],
+  "svg-inspector": [
+   "SVG Denetleyici",
+   "Bir SVG’nin boyutunu, viewBox’ını, öğelerini, renklerini, yazı tiplerini ve kimliklerini gör; betikler ve eksik başlıklar için uyarılarla."
+  ],
+  "svg-optimizer": [
+   "SVG Optimize Edici",
+   "SVG dosyalarını SVGO ile küçült: meta verileri kaldır, sayıları yuvarla, yolları birleştir ve önce-sonra karşılaştır."
+  ],
+  "font-inspector": [
+   "Yazı Tipi Önizleme",
+   "TTF, OTF, WOFF ya da WOFF2 yazı tiplerini aç; önizle, her glifi gör, adları, eksenleri ve özellikleri oku."
+  ],
+  "font-pairing": [
+   "Yazı Tipi Eşleştirme",
+   "Kendi yazı tipi dosyaların dahil başlık ve gövde yazı tipi çiftlerini örnek bir makalede dene ve CSS’i kopyala."
+  ],
+  "code-to-image": [
+   "Koddan Görsele",
+   "Kodu pencere çerçevesi ve arka planla, paylaşmaya hazır vurgulanmış bir görsele dönüştür."
+  ],
+  "css-playground": [
+   "CSS Oyun Alanı",
+   "Kendi HTML’ine CSS yaz; telefon, tablet ve masaüstü genişliklerinde canlı önizlemeyle."
+  ],
+  "invoice-generator": [
+   "Fatura Oluşturucu",
+   "Logon, kalemler, vergi ve indirimlerle profesyonel bir fatura oluştur ve PDF olarak kaydet."
+  ],
+  "proforma-invoice": [
+   "Proforma Fatura",
+   "Teslimattan önce alıcı, satıcı, teslimat adresi ve satış koşullarıyla bir ön fatura gönder."
+  ],
+  "quote-generator": [
+   "Teklif / Fiyat Tahmini Oluşturucu",
+   "Geçerlilik tarihi, kalemler ve imza satırıyla bir teklif ya da fiyat tahmini hazırla, sonra PDF olarak kaydet."
+  ],
+  "receipt-generator": [
+   "Makbuz Oluşturucu",
+   "Ödeme yöntemi, kalemler ve ödendi damgasıyla yazdırmaya ya da kaydetmeye hazır bir ödeme makbuzu oluştur."
+  ],
+  "bill-generator": [
+   "Basit Adisyon Oluşturucu",
+   "Bir dükkân, kafe ya da hizmet için kalemler, miktarlar ve toplamla hızlıca adisyon yaz."
+  ],
+  "credit-note": [
+   "Alacak Dekontu",
+   "İadeler, geri dönüşler ya da düzeltmeler için önceki bir faturaya karşı alacak dekontu düzenle."
+  ],
+  "purchase-order": [
+   "Satın Alma Siparişi Oluşturucu",
+   "Bir tedarikçi için stok kodları, miktarlar, fiyatlar, teslim tarihi ve teslimat adresiyle satın alma siparişi oluştur."
+  ],
+  "packing-slip": [
+   "Sevk İrsaliyesi",
+   "Kutudakileri sipariş edilen ve gönderilen miktarlar ile takip bilgileriyle listeleyen bir sevk irsaliyesi yazdır."
+  ],
+  "expense-report": [
+   "Masraf Raporu",
+   "İş masraflarını tarih ve kategoriye göre listele, avansları düş ve ödenecek tutarı PDF olarak al."
+  ],
+  "invoice-hours": [
+   "Zaman Çizelgesinden Faturaya",
+   "Çalışılan saatleri faturaya dönüştür: süreyi 1:30 ya da 9:00–10:30 olarak gir, faturalama aralıklarına yuvarla ve ücrete göre faturalandır."
+  ],
+  "break-even-calculator": [
+   "Başabaş Noktası Hesaplayıcı",
+   "Sabit maliyetleri karşılamak için kaç birim satman gerektiğini ve diğer satış hacimlerindeki kârı bul."
+  ],
+  "commission-calculator": [
+   "Komisyon Hesaplayıcı",
+   "Satış komisyonunu sabit oranla ya da kademeli olarak, temel maaşla birlikte toplam ücreti hesapla."
+  ],
+  "conversion-rate": [
+   "Dönüşüm Oranı Hesaplayıcı",
+   "Dönüşüm oranını, ziyaretçi başına geliri ve hedef bir oranda elde edeceğin dönüşümleri hesapla."
+  ],
+  "cpc-calculator": [
+   "CPC Hesaplayıcı",
+   "Bir reklam kampanyasının tıklama başına maliyetini ya da bir bütçenin kaç tıklama sağladığını bul."
+  ],
+  "cpm-calculator": [
+   "CPM Hesaplayıcı",
+   "CPM’i, kampanya maliyetini ya da gösterimleri diğer ikisinden hesapla."
+  ],
+  "ctr-calculator": [
+   "CTR Hesaplayıcı",
+   "Tıklama ve gösterimlerden tıklama oranını ve hedef bir CTR için gereken tıklamaları hesapla."
+  ],
+  "markup-calculator": [
+   "Kâr Payı Hesaplayıcı",
+   "Maliyet ve kâr payından satış fiyatını ya da bir fiyattan kâr payını ve marjı bul."
+  ],
+  "profit-margin": [
+   "Kâr Marjı Hesaplayıcı",
+   "Brüt ve net marjı, kârı ve kâr payını ya da hedef bir marj için fiyatı hesapla."
+  ],
+  "revenue-calculator": [
+   "Gelir Hesaplayıcı",
+   "Fiyat ve birimden günlükten yıllığa geliri hesapla; isteğe bağlı aylık büyüme projeksiyonuyla."
+  ],
+  "roas-calculator": [
+   "ROAS Hesaplayıcı",
+   "Reklam harcamasının getirisini, marjına göre başabaş ROAS’ı ve reklamlar sonrası kârı ölç."
+  ],
+  "social-character-counter": [
+   "Sosyal Medya Karakter Sayacı",
+   "X, Threads, Bluesky, Instagram, LinkedIn, YouTube, SMS ve daha fazlası için her platformun kendi kurallarıyla karakterleri say."
+  ],
+  "thread-splitter": [
+   "Flood Bölücü",
+   "Uzun bir metni X, Threads, Bluesky ya da Mastodon için cümlelerden bölerek numaralı bir floda dönüştür."
+  ],
+  "caption-formatter": [
+   "Açıklama Biçimlendirici",
+   "Instagram açıklamalarındaki boş satırları koru ve hashtag’leri sona ya da ilk yoruma taşı."
+  ],
+  "line-break-formatter": [
+   "Satır Sonu Biçimlendirici",
+   "Gönderilerdeki boş satırları koru, PDF’lerden gelen kırık satırları paragraflarda birleştir ya da görünmez boşlukları geri al."
+  ],
+  "hashtag-formatter": [
+   "Hashtag Biçimlendirici",
+   "Kelimeleri ve ifadeleri CamelCase ya da küçük harfle, yinelemesiz temiz hashtag’lere dönüştür."
+  ],
+  "social-image-maker": [
+   "Sosyal Medya Görseli Oluşturucu",
+   "Fotoğraf, arka plan, başlık ve güvenli alan kılavuzlarıyla her platform için gönderi görseli tasarla."
+  ],
+  "profile-picture-maker": [
+   "Profil Fotoğrafı Oluşturucu",
+   "Bir fotoğraftan ya da baş harflerden renkli arka planlı yuvarlak veya kare profil fotoğrafı oluştur."
+  ],
+  "instagram-post-image": [
+   "Instagram Gönderisi (1080×1080)",
+   "Fotoğrafın, renklerin ve metninle kare bir Instagram gönderi görseli oluştur."
+  ],
+  "instagram-story-image": [
+   "Instagram Hikâyesi (1080×1920)",
+   "Instagram’ın kapattığı alanlar için kılavuzlarla dikey bir hikâye ya da Reels kapağı oluştur."
+  ],
+  "linkedin-banner-image": [
+   "LinkedIn Kapak Görseli (1584×396)",
+   "Profil fotoğrafının üst üste geldiği yer için kılavuzla bir LinkedIn profil kapağı oluştur."
+  ],
+  "linkedin-post-image": [
+   "LinkedIn Gönderisi (1200×627)",
+   "Başlık ve fotoğrafınla bir LinkedIn gönderi ya da bağlantı görseli oluştur."
+  ],
+  "x-header-image": [
+   "X / Twitter Kapak Görseli (1500×500)",
+   "Profil fotoğrafı ve telefonda kırpma için kılavuzlarla bir X kapak görseli oluştur."
+  ],
+  "x-post-image": [
+   "X / Twitter Gönderi Görseli (1600×900)",
+   "Zaman akışında kırpılmayacak, X gönderileri için 16:9 bir görsel oluştur."
+  ],
+  "youtube-banner-image": [
+   "YouTube Kapak Görseli (2560×1440)",
+   "Telefonlarda, masaüstlerinde ve TV’lerde görünen güvenli alanla bir YouTube kanal kapağı oluştur."
+  ],
+  "youtube-thumbnail-image": [
+   "YouTube Küçük Resmi (1280×720)",
+   "Fotoğraf, büyük metin ve zıt renklerle dikkat çekici bir YouTube küçük resmi tasarla."
+  ],
+  "og-image-maker": [
+   "Open Graph Görseli (1200×630)",
+   "Sayfan sosyal uygulamalarda ve sohbetlerde paylaşıldığında görünen bağlantı önizleme görselini oluştur."
+  ],
+  "social-image-resizer": [
+   "Sosyal Medya Görsel Boyutlandırıcı",
+   "Bir fotoğrafı odak noktası etrafında tüm platformlar için tek seferde kırp ve hepsini ZIP olarak indir."
+  ],
+  "file-inspector": [
+   "Dosya Denetleyici",
+   "Bir dosyanın içeriğine göre gerçekte ne olduğunu, adının uyup uymadığını, hash’lerini, entropisini ve ilk baytlarını gör."
+  ],
+  "file-type-detector": [
+   "Dosya Türü Algılayıcı",
+   "Birçok dosyanın gerçek türünü tek seferde kontrol et ve .pdf olarak yeniden adlandırılmış bir program gibi uyuşmayan adları işaretle."
+  ],
+  "file-size-analyzer": [
+   "Dosya Boyutu Analizcisi",
+   "Bir klasörde en çok yer kaplayan dosya türlerini ve dosyaları bir grafik ve en büyüklerin listesiyle gör."
+  ],
+  "folder-inspector": [
+   "Klasör Özeti",
+   "Bir klasörde boyutlar ve dosya sayılarıyla ağaç olarak gezin; gizli dosyaları, boş dosyaları ve Windows için fazla uzun yolları bul."
+  ],
+  "duplicate-files": [
+   "Yinelenen Dosya Bulucu",
+   "Adları farklı olsa bile içeriği aynı olan dosyaları bul ve yinelemelerin ne kadar yer harcadığını gör."
+  ],
+  "file-compare": [
+   "Dosya Karşılaştır",
+   "İki dosyanın bayt bayt aynı olup olmadığını kontrol et, ilk farkı bul ya da metin dosyalarında değişen satırları gör."
+  ],
+  "batch-rename": [
+   "Toplu Yeniden Adlandırma",
+   "Birçok dosyayı bir kalıp, numaralandırma, tarihler ve bul-değiştir ile yeniden adlandır, her adı önizle ve ZIP olarak indir."
+  ],
+  "encrypt-file": [
+   "Dosya Şifrele",
+   "Herhangi bir dosyayı AES-256-GCM ile bir parolayla kilitle. Yalnızca senin parolan onu açabilir."
+  ],
+  "decrypt-file": [
+   "Dosya Şifresini Çöz",
+   "Dosya Şifrele ile şifrelenmiş bir dosyayı, değiştirilmediğini kontrol ederek aç."
+  ],
+  "zip-browser": [
+   "Arşiv Tarayıcı",
+   "ZIP, TAR ve GZ arşivlerinin ve DOCX ile EPUB gibi ZIP tabanlı dosyaların içine, her şeyi çıkarmadan önizlemelerle bak."
+  ],
+  "zip-tool": [
+   "ZIP Çıkarıcı",
+   "Bir ZIP, TAR ya da GZ arşivindeki dosyaların tümünü ya da bir kısmını, tarayıcın izin veriyorsa doğrudan bir klasöre çıkar."
+  ],
+  "zip-create": [
+   "ZIP Oluşturucu",
+   "Dosyaları ve klasörleri klasör yapısını koruyarak, sıkıştırma seçeneğiyle bir ZIP’e paketle."
+  ],
+  "exif-viewer": [
+   "EXIF Görüntüleyici",
+   "Bir fotoğrafın neleri açığa çıkardığını gör: konum, kamera, seri numarası, tarihler ve tüm EXIF, XMP ve IPTC alanları."
+  ],
+  "exif-remover": [
+   "EXIF Kaldırıcı",
+   "Fotoğraflardan konum, kamera ve tarih bilgilerini yeniden sıkıştırmadan kaldır."
+  ],
+  "jwt-inspect": [
+   "Token Denetleyici",
+   "JWT’leri çöz, son kullanma süresini ve imzasını kontrol et; GitHub, Stripe, AWS ve diğerlerinden sızmış API anahtarlarını tanı."
+  ],
+  "password-generator": [
+   "Parola Oluşturucu",
+   "Seçtiğin karakterlerle güçlü rastgele parolalar oluştur; güç ve kırılma süresi tahminleriyle."
+  ],
+  "passphrase-generator": [
+   "Parola Cümlesi Oluşturucu",
+   "Rastgele kelimelerden (EFF kelime listesi) ana parola için yeterince güçlü, akılda kalıcı parola cümleleri oluştur."
+  ],
+  "pin-generator": [
+   "PIN Oluşturucu",
+   "1234, 1111 ve doğum yılları gibi kolay tahminlerden kaçınan rastgele PIN’ler oluştur."
+  ],
+  "random-hex": [
+   "Rastgele Hex Oluşturucu",
+   "Tarayıcının güvenli rastgele kaynağından kimlikler, nonce’lar ve anahtarlar için rastgele onaltılık dizeler üret."
+  ],
+  "random-base64": [
+   "Rastgele Base64 / Anahtar Oluşturucu",
+   "HMAC, JWT, oturumlar ve API token’ları için Base64, Base64url ya da hex biçiminde rastgele gizli anahtarlar üret."
+  ],
+  "audio-converter": [
+   "Ses Dönüştürücü",
+   "MP3, M4A, FLAC, OGG, WAV ya da bir videonun sesini WAV, MP3, M4A veya OGG’ye dönüştür."
+  ],
+  "audio-trimmer": [
+   "Ses Kırpıcı",
+   "Dalga biçimi üzerinde sürükleyerek bir şarkıdan ya da kayıttan bir bölüm kes veya bir kısmı kaldır."
+  ],
+  "audio-fade": [
+   "Ses Açılış / Kapanış Efekti",
+   "Bir parçanın başına ve sonuna yumuşak açılış ve kapanış geçişleri ekle."
+  ],
+  "audio-volume": [
+   "Ses Seviyesini Değiştir",
+   "Sesi desibel cinsinden yükselt ya da alçalt; tepeler kırpılmak yerine sınırlansın."
+  ],
+  "normalize-audio": [
+   "Sesi Normalleştir",
+   "Ses yüksekliğini yayın için −14 LUFS’a, podcast’ler için −16’ya ya da bir tepe seviyesine eşitle."
+  ],
+  "audio-speed": [
+   "Ses Hızını Değiştir",
+   "Sesi bir kaset gibi hızlandır ya da yavaşlat; perde de birlikte değişir."
+  ],
+  "audio-tempo": [
+   "Tempoyu Değiştir (Perdeyi Koru)",
+   "Konuşmayı ya da müziği perdesini değiştirmeden hızlandır veya yavaşlat."
+  ],
+  "audio-pitch": [
+   "Perde Değiştirici",
+   "Perdeyi süreyi değiştirmeden yarım tonlarla yükselt ya da alçalt."
+  ],
+  "remove-silence": [
+   "Sessizliği Kaldır",
+   "Kayıtlardaki uzun duraklamaları konuşma çevresinde biraz boşluk bırakarak otomatik kes."
+  ],
+  "reverse-audio": [
+   "Sesi Ters Çevir",
+   "Herhangi bir sesi tersten çal ve kaydet."
+  ],
+  "stereo-to-mono": [
+   "Stereo ↔ Mono",
+   "Stereoyu monoya karıştır, monoyu stereo yap, bir tarafı her iki kanalda kullan ya da sol ve sağı değiştir."
+  ],
+  "audio-joiner": [
+   "Ses Birleştirici",
+   "Birkaç ses dosyasını istediğin sırayla, isteğe bağlı çapraz geçişle tek dosyada birleştir."
+  ],
+  "audio-inspector": [
+   "Ses Denetleyici",
+   "Bir ses dosyasının biçimini, bit hızını, örnekleme hızını, ses yüksekliğini, tepe değerini ve kırpılmayı gör."
+  ],
+  "audio-waveform": [
+   "Dalga Biçimi Görüntüleyici",
+   "Herhangi bir ses dosyasının dalga biçimini gör, yakınlaştır ve PNG ya da SVG olarak kaydet."
+  ],
+  "audio-spectrogram": [
+   "Ses Spektrogramı",
+   "Hangi frekansların ne zaman duyulduğunu logaritmik ya da doğrusal ölçekte gör ve görsel olarak kaydet."
+  ],
+  "video-trim": [
+   "Videoyu Kes",
+   "Bir videonun başını ve sonunu, mümkünse yeniden kodlamadan kes."
+  ],
+  "video-crop": [
+   "Videoyu Kırp",
+   "Bir videoyu sosyal medya için 1:1, 9:16 ya da 4:5 gibi istediğin alana veya biçime kırp."
+  ],
+  "video-resize": [
+   "Videoyu Boyutlandır",
+   "Bir videoyu 1080p, 720p ya da daha küçük boyuta indir."
+  ],
+  "video-rotate": [
+   "Videoyu Döndür / Çevir",
+   "Yan çekilmiş bir videoyu düzelt ya da aynala."
+  ],
+  "video-speed": [
+   "Video Hızını Değiştir",
+   "Bir videonun hızlandırılmış ya da ağır çekim sürümünü oluştur."
+  ],
+  "video-compress": [
+   "Video Sıkıştır",
+   "Bir video dosyasını seçtiğin kalite ve boyutla çok daha küçük hale getir."
+  ],
+  "video-converter": [
+   "Video Dönüştürücü",
+   "Videoları MP4, WebM, MOV ve MKV arasında dönüştür."
+  ],
+  "mute-video": [
+   "Videodan Sesi Kaldır",
+   "Görüntüyü yeniden kodlamadan bir videodaki sesi kaldır."
+  ],
+  "extract-audio": [
+   "Videodan Ses Çıkar",
+   "Bir videonun ses kaydını M4A, MP3, WAV ya da OGG olarak, mümkünse kalite kaybı olmadan kopyalayarak kaydet."
+  ],
+  "video-inspector": [
+   "Video Meta Verileri",
+   "Bir videonun codec’ini, çözünürlüğünü, kare hızını, bit hızını, sesini ve etiketlerini gör."
+  ],
+  "video-frames": [
+   "Video Kare Çıkarıcı",
+   "Herhangi bir kareyi tam boyutta ya da eşit aralıklı birçok kareyi görsel olarak kaydet."
+  ],
+  "video-thumbnails": [
+   "Video Küçük Resimleri",
+   "Bir videonun tamamından zaman damgalı küçük resimlerle bir kontak baskı oluştur."
+  ],
+  "video-to-gif": [
+   "Videodan GIF’e",
+   "Kısa bir video klibi kare hızını, boyutu ve renkleri seçerek animasyonlu bir GIF’e dönüştür."
+  ],
+  "gif-maker-media": [
+   "Görsellerden GIF’e",
+   "Bir dizi görselden zamanlama ve döngü seçenekleriyle animasyonlu bir GIF oluştur."
+  ],
+  "screen-recorder": [
+   "Ekran Kaydedici",
+   "Ekranını, bir pencereyi ya da bir sekmeyi sesle ve mikrofonunla kaydet."
+  ],
+  "webcam-recorder": [
+   "Web Kamerası Kaydedici",
+   "Web kameranla sesli video kaydet ve WebM ya da MP4 olarak kaydet."
+  ],
+  "voice-recorder": [
+   "Ses Kaydedici",
+   "Sesini seviye göstergesiyle kaydet, sonra WebM, MP3 ya da WAV olarak kaydet."
+  ],
+  "binaural-beats": [
+   "Binaural Ritimler",
+   "Kulaklık için deltadan gamaya hazır ayarlarla binaural ritimler üret."
+  ],
+  "dtmf-generator": [
+   "DTMF Ton Oluşturucu",
+   "Herhangi bir rakam için telefon tuş takımı tonlarını çal ve kaydet."
+  ],
+  "frequency-sweep": [
+   "Frekans Taraması",
+   "Hoparlörleri ve işitmeyi test etmek için düşükten yükseğe bir frekans taraması üret."
+  ]
+ }
+}
