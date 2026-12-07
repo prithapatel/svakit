@@ -61,11 +61,11 @@ function useLatexEngine() {
     return created;
   }, [failAll]);
   useEffect(() => () => worker.current?.terminate(), []);
-  const compile = useCallback((files: LatexFile[], main: string, engine: LatexEngine) => new Promise<{ pdf: ArrayBuffer | null; log: string }>((resolve) => {
+  const compile = useCallback((files: LatexFile[], main: string, engine: LatexEngine, project: string) => new Promise<{ pdf: ArrayBuffer | null; log: string }>((resolve) => {
     const target = ensure();
     const id = next.current++;
     waiting.current.set(id, resolve);
-    target.postMessage({ type: "compile", id, engine, main, files: compilerFiles(files) });
+    target.postMessage({ type: "compile", id, engine, main, project, files: compilerFiles(files) });
   }), [ensure]);
   return { state, compile, retry: () => { setState({ status: "idle" }); ensure(); } };
 }
@@ -180,7 +180,7 @@ export function LatexTool({ tool }: { tool: Tool }) {
     setBusy(true);
     compiledFiles.current = project.files;
     const started = performance.now();
-    const result = await engine.compile(project.files, main, project.engine);
+    const result = await engine.compile(project.files, main, project.engine, project.id);
     const parsed = parseTexLog(result.log, main);
     // A failed compile always shows at least one error, and the last PDF that compiled stays in view.
     const issues: LatexIssue[] = result.pdf || parsed.some((issue) => issue.severity === "error") ? parsed

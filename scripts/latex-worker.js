@@ -65,29 +65,79 @@ async function withPgf(files, force = false) {
 
 const isBibtex = (step) => /\bbibtex8\b/.test(step.cmd);
 
+// Files TeX writes for its next pass: references, contents lists, bookmarks, the bibliography, beamer's navigation.
+const carried = /\.(aux|toc|lof|lot|out|bbl|nav|snm|vrb)$/i;
+// TeX (or a package) asking for another pass.
+const wantsRerun = /Rerun to get|Rerun LaTeX|Label\(s\) may have changed|There were undefined references|rerunfilecheck|has changed\.\s+Rerun/;
+
+/** The helper files the last compile left in the project folder (busytex keeps them until the next compile). */
+async function helperFiles() {
+  const { FS } = await pipeline.Module;
+  const found = [];
+  const walk = (dir, prefix) => {
+    for (const name of FS.readdir(dir)) {
+      if (name === "." || name === ".." || (!prefix && name === "texmf")) continue;
+      const path = `${dir}/${name}`;
+      if (FS.isDir(FS.stat(path).mode)) walk(path, `${prefix}${name}/`);
+      else if (carried.test(name)) found.push({ path: prefix + name, contents: FS.readFile(path, { encoding: "utf8" }) });
+    }
+  };
+  try { walk(pipeline.project_dir, ""); } catch { /* Nothing written. */ }
+  return found;
+}
+
+const sameFiles = (a, b) => a.length === b.length && a.every((file) => b.some((other) => other.path === file.path && other.contents === file.contents));
+
 /**
- * One document: busytex's TeX → BibTeX → TeX → TeX run. In this build TeX can't start again after BibTeX within one
- * compile() (the run exits at once with no log), while a new compile() starts cleanly. So when that happens, the
- * remaining passes run as separate compiles, with the .bbl BibTeX wrote and each pass's .aux passed back in.
+ * One document, run like latexmk: each compile() is one pass, and the helper files it writes (.aux, .toc, .out, .bbl…)
+ * go into the next, until they stop changing (at most 4 passes). Each pass is a separate compile() because busytex
+ * starts every compile in a fresh folder, and because in this build TeX can't start again after BibTeX within one
+ * compile() (it exits at once with no log); the first pass runs BibTeX when the document needs it, and the .bbl it
+ * writes is carried like the other files. The helper files are also kept between compiles of the same project (as
+ * they would be in a folder on disk), so after an edit one pass is usually enough.
  */
-async function compileDocument(files, main, driver, verbose, packages) {
-  const result = await pipeline.compile(files, main, null, verbose, driver, packages);
-  const steps = result.logs ?? [];
-  const bib = steps.findIndex(isBibtex);
-  const after = steps[bib + 1];
-  if (result.pdf || bib < 1 || steps[bib].exit_code !== 0 || !steps[bib].aux || !after || after.exit_code === 0 || after.log) return result;
-  const stem = main.replace(/\.tex$/i, "");
-  const withBibliography = (aux) => [
-    ...files.filter((file) => file.path !== `${stem}.bbl` && file.path !== `${stem}.aux`),
-    { path: `${stem}.bbl`, contents: steps[bib].aux },
-    { path: `${stem}.aux`, contents: aux },
-  ];
-  // Pass 2 reads the bibliography and writes its labels to the .aux; pass 3 resolves citations and references.
-  const second = await pipeline.compile(withBibliography(steps[0].aux), main, false, verbose, driver, packages);
-  const secondAux = (second.logs ?? []).find((step) => !isBibtex(step))?.aux;
-  if (!secondAux) return { ...second, logs: [...steps.slice(0, bib + 1), ...(second.logs ?? [])] };
-  const third = await pipeline.compile(withBibliography(secondAux), main, false, verbose, driver, packages);
-  return { ...third, logs: [...steps.slice(0, bib + 1), ...(second.logs ?? []), ...(third.logs ?? [])] };
+const kept = new Map();
+// What BibTeX reads: the citations, database names and style in the .aux files.
+const bibtexInput = (helpers) => helpers.filter((file) => file.path.endsWith(".aux"))
+  .flatMap((file) => file.contents.split("\n").filter((line) => /^\\(citation|bibdata|bibstyle)\{/.test(line))).join("\n");
+async function compileDocument(files, main, driver, verbose, packages, project) {
+  const key = `${project}|${main}|${driver}`;
+  const databases = files.filter((file) => /\.(bib|bst)$/i.test(file.path)).map((file) => `${file.path}\n${file.contents}`).join("\n");
+  const run = async (start) => {
+    let helpers = start;
+    let result = null;
+    const logs = [];
+    // Like latexmk, BibTeX runs only when its input changed: no kept .bbl yet, an edited .bib, or different citations.
+    let bibtex = !(start.some((file) => file.path.endsWith(".bbl")) && kept.get(key)?.databases === databases);
+    for (let pass = 0; pass < 4; pass++) {
+      const input = [...files.filter((file) => !helpers.some((helper) => helper.path === file.path)), ...helpers];
+      // null lets busytex run BibTeX when the document has a bibliography; false skips it.
+      result = await pipeline.compile(input, main, bibtex ? null : false, verbose, driver, packages);
+      const ranBibtex = bibtex;
+      bibtex = false;
+      const steps = result.logs ?? [];
+      logs.push(...steps);
+      const written = await helperFiles();
+      const bib = steps.findIndex(isBibtex);
+      // The run after BibTeX that couldn't start: BibTeX's .bbl is in the folder, so the next pass finishes the job.
+      const stoppedAfterBibtex = bib >= 0 && steps[bib].exit_code === 0 && steps[bib + 1] && steps[bib + 1].exit_code !== 0 && !steps[bib + 1].log;
+      if (!result.pdf && !stoppedAfterBibtex) return { result, logs, helpers: [] };
+      // New or removed citations after a pass without BibTeX: run it in the next pass.
+      if (!ranBibtex && bibtexInput(written) !== bibtexInput(helpers) && /\\bibdata\{/.test(bibtexInput(written))) bibtex = true;
+      const lastTex = steps.filter((step) => !isBibtex(step) && step.log).at(-1)?.log ?? "";
+      // Done when the helper files are what this pass read, or when nothing was carried in and TeX asks for nothing
+      // (a one-pass document). A table of contents changes its .toc without any warning, so changes alone rerun.
+      const settled = sameFiles(written, helpers);
+      helpers = written;
+      if (result.pdf && !bibtex && (settled || (!wantsRerun.test(lastTex) && !written.some((file) => /\.(toc|lof|lot|nav|out)$/i.test(file.path))))) break;
+    }
+    return { result, logs, helpers };
+  };
+  let outcome = await run(kept.get(key)?.helpers ?? []);
+  // Files kept from an earlier compile can break a pass (a package was removed, a label renamed): start clean once.
+  if (!outcome.result.pdf && kept.has(key)) { kept.delete(key); outcome = await run([]); }
+  if (outcome.result.pdf) kept.set(key, { helpers: outcome.helpers, databases }); else kept.delete(key);
+  return { ...outcome.result, logs: outcome.logs };
 }
 
 self.onmessage = async ({ data }) => {
@@ -107,7 +157,7 @@ self.onmessage = async ({ data }) => {
         ? { ...file, contents: `${file.contents}\n\\usepackage{beamerarticle}\n` } : file);
       const files = await withPgf(hinted);
       // null: busytex picks package bundles from the main file's \usepackage lines (its default, [], loads none).
-      let result = await compileDocument(files, data.main, driver, verbose, null);
+      let result = await compileDocument(files, data.main, driver, verbose, null, data.project ?? "");
       // That scan only reads \usepackage lines, so classes (beamer) and packages loaded by other packages are missed.
       // On a missing .sty or .cls, compile once more with every bundle: busytex loads all of them when a \usepackage
       // names something no bundle provides, so the main file gets such a line after \end{document}, where TeX stops reading.
@@ -117,7 +167,7 @@ self.onmessage = async ({ data }) => {
         const retry = /^(pgf|tikz)/.test(missing[1]) ? await withPgf(files, true) : files;
         const everything = retry.map((file) => file.path === data.main && typeof file.contents === "string"
           ? { ...file, contents: `${file.contents}\n\\usepackage{svakit-load-every-bundle}\n` } : file);
-        result = await compileDocument(everything, data.main, driver, verbose, null);
+        result = await compileDocument(everything, data.main, driver, verbose, null, data.project ?? "");
       }
       const pdf = result.pdf ? result.pdf.slice().buffer : null;
       // The last TeX pass's log (earlier passes warn about references that later passes resolve), BibTeX's report
