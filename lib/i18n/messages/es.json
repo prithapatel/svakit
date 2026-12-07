@@ -54,6 +54,14 @@
   "removedFromHistory": "{name} se quitó del historial",
   "clearHistory": "Borrar historial",
   "historyCleared": "Historial borrado",
+  "recentFiles": "Archivos recientes",
+  "recentTools": "Herramientas recientes",
+  "fileSaved": "Guardado",
+  "moreFiles": "+{count} más",
+  "removeFileFromRecent": "Quitar {name} de los archivos recientes",
+  "removedFromRecentFiles": "{name} se quitó de los archivos recientes",
+  "recentFilesCleared": "Archivos recientes borrados",
+  "clearFiles": "Borrar archivos",
   "undo": "Deshacer",
   "dismiss": "Cerrar",
   "allCount": "Todas ({count})",
@@ -72,6 +80,7 @@
   "privacyStorage": "Algunas cosas se guardan en el almacenamiento local de este navegador para que el sitio recuerde tus preferencias. Nunca salen de este dispositivo y puedes borrarlas cuando quieras desde Ajustes.",
   "privacyItemPrefs": "Tu tema y los ajustes de la barra lateral y del modo sin conexión",
   "privacyItemTools": "Tus favoritos y las herramientas usadas recientemente",
+  "privacyItemFiles": "Nombres, tamaños y pequeñas vistas previas de los archivos que abriste recientemente (puedes desactivarlo en Ajustes) y copias de los archivos solo si activas «Keep copies»",
   "privacyItemDrafts": "Borradores que algunas herramientas guardan por ti, como texto Markdown, facturas, firmas y relojes",
   "privacyOfflineTitle": "Copia sin conexión",
   "privacyOffline": "El uso sin conexión está desactivado salvo que lo actives en Ajustes. Con el uso sin conexión activado, las páginas que abres se guardan en la caché de este navegador para que funcionen sin conexión. Si lo desactivas en Ajustes, esa copia se borra.",
@@ -112,7 +121,7 @@
   "faqSizeQ": "¿Hay un límite de tamaño de archivo?",
   "faqSizeA": "Svakit no pone límite. Los archivos muy grandes dependen de la memoria de tu dispositivo, así que un móvil puede tener problemas con un archivo que un ordenador maneja sin esfuerzo.",
   "faqEnglishQ": "¿Por qué las herramientas están en inglés?",
-  "faqEnglishA": "Los menús, los nombres de las herramientas y las páginas están traducidos a 21 idiomas. Las herramientas en sí están en inglés por ahora.",
+  "faqEnglishA": "Los menús, los nombres de las herramientas y las páginas están traducidos a {count} idiomas. Las herramientas en sí están en inglés por ahora.",
   "faqClearQ": "¿Cómo borro mis datos?",
   "faqClearA": "Borra el historial en la página Recientes, quita favoritos en la página Favoritos o bórralo todo de una vez en Ajustes. También puedes borrar los datos de este sitio en tu navegador.",
   "faqInstallQ": "¿Puedo instalar Svakit como app?",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Editor de Markdown",
    "Escribe Markdown con barra de herramientas y vista previa en vivo. Tu borrador se queda en este dispositivo."
+  ],
+  "latex-editor": [
+   "Editor de LaTeX",
+   "Escribe LaTeX y compílalo a PDF con TeX Live, directamente en tu navegador."
   ],
   "markdown-preview": [
    "Vista previa de Markdown",

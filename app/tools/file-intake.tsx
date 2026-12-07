@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { DragEvent, ReactNode } from "react";
 import { ClipboardPaste, ShieldCheck, Upload } from "lucide-react";
 import type { Tool } from "@/lib/tools";
+import { recordFiles } from "../recent-files";
 import { useWorkspace } from "../shell";
 import { button, cx, ToolIcon } from "../ui";
 
@@ -28,13 +29,16 @@ export function useFileIntake({ slug, accept, allows, multiple = false, disabled
   const picker = useRef<HTMLInputElement>(null);
   const handler = useRef(onFiles);
   const blocked = useRef(disabled);
+  const accepts = useRef(allows);
   const [dragging, setDragging] = useState(false);
-  useEffect(() => { handler.current = onFiles; blocked.current = disabled; });
-
+  useEffect(() => { handler.current = onFiles; blocked.current = disabled; accepts.current = allows; });
   const deliver = useCallback((files: File[]) => {
     if (blocked.current || !files.length) return;
-    handler.current(multiple ? files : files.slice(0, 1));
-  }, [multiple]);
+    const delivered = multiple ? files : files.slice(0, 1);
+    handler.current(delivered);
+    // Recent files (Settings can turn this off). Only files this tool accepts, so a wrong drop isn't remembered.
+    void recordFiles(slug, delivered.filter((file) => accepts.current(file)));
+  }, [multiple, slug]);
 
   const routed = pending?.slug === slug ? pending : null;
   // A file handed over from another page is taken exactly once (React may run effects twice in development).

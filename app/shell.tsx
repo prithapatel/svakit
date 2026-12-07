@@ -4,6 +4,8 @@ import Link from "@/app/locale-link";
 import { usePathname, useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { clearStored, readStored, useStorageReady, useStored, writeStored } from "./local-store";
+import { deleteAllCopies } from "./recent-files";
+import { deleteLatexProjects } from "./latex-store";
 import type { ReactNode } from "react";
 import { CircleHelp, Clock, Globe, House, Menu, Monitor, Moon, PanelLeftClose, PanelLeftOpen, Search, Settings as SettingsIcon, Shield, Star, Sun, X } from "lucide-react";
 import { categoryPath, toolCategories, toolInCategory, toolPath, tools } from "@/lib/tools";
@@ -45,6 +47,8 @@ type Workspace = {
 
 /** Every localStorage key this app writes starts with one of these. */
 export const storagePrefixes = ["svakit-"];
+/** Tools whose screen is an editor beside its output, given the full page width. */
+const wideTools = ["latex-editor"];
 
 const WorkspaceContext = createContext<Workspace | null>(null);
 export function useWorkspace() {
@@ -156,6 +160,8 @@ export function AppShell({ children }: { children: ReactNode }) {
   };
   const eraseLocalData = () => {
     clearStored(storagePrefixes);
+    void deleteAllCopies(); // saved copies of recent files (IndexedDB)
+    void deleteLatexProjects(); // LaTeX Editor projects (IndexedDB)
     void stopOffline();
     delete document.documentElement.dataset.sidebar;
     applyTheme("system");
@@ -196,7 +202,8 @@ export function AppShell({ children }: { children: ReactNode }) {
           </header>
           {/* Not focusable on purpose: the skip link moves the keyboard starting point here without it, and a focusable
               <main> makes Chrome leave a stray text cursor in the nearest input when empty space is clicked. */}
-          <main id="main" className="mx-auto w-full max-w-[84rem] flex-1 px-3 pt-4 pb-12 sm:px-6 lg:px-8 lg:pt-7">{children}</main>
+          {/* Pages keep a reading width; workspace tools (an editor beside its output) use the whole width. */}
+          <main id="main" className={cx("mx-auto w-full flex-1 px-3 pt-4 pb-12 sm:px-6 lg:px-8 lg:pt-7", wideTools.some((slug) => pathname.endsWith(`/tools/${slug}/`) || pathname.endsWith(`/tools/${slug}`)) ? "max-w-none" : "max-w-[84rem]")}>{children}</main>
           <SiteFooter />
         </div>
       </div>
@@ -333,10 +340,13 @@ function Sidebar({ pathname, theme, setTheme, openSearch, compact, onExpand }: {
         })}
       </ul>
     </nav>
-    {/* Pages first, preferences last, on one two-column grid so every edge lines up. */}
+    {/* Pages first, preferences last, on two columns so every edge lines up. A page name too long for half the
+        width (Russian, Tamil, Portuguese…) gets the whole row instead of being cut off. */}
     <div className="grid grid-cols-2 gap-1.5 border-t border-line p-3">
-      <Link className={cx(item(current("/privacy/")), "min-h-10 min-w-0 text-sm")} href="/privacy/"><Shield className="size-4 shrink-0" aria-hidden="true" /><span className="truncate">{t("privacy")}</span></Link>
-      <Link className={cx(item(current("/settings/")), "min-h-10 min-w-0 text-sm")} href="/settings/"><SettingsIcon className="size-4 shrink-0" aria-hidden="true" /><span className="truncate">{t("settings")}</span></Link>
+      <div className="col-span-2 flex flex-wrap gap-1.5">
+        <Link className={cx(item(current("/privacy/")), "min-h-10 min-w-max flex-[1_1_calc(50%-0.1875rem)] text-sm")} href="/privacy/"><Shield className="size-4 shrink-0" aria-hidden="true" />{t("privacy")}</Link>
+        <Link className={cx(item(current("/settings/")), "min-h-10 min-w-max flex-[1_1_calc(50%-0.1875rem)] text-sm")} href="/settings/"><SettingsIcon className="size-4 shrink-0" aria-hidden="true" />{t("settings")}</Link>
+      </div>
       <LanguagePicker pathname={pathname} />
       {/* Hidden (space kept) until the saved theme is known, so it never shows System and then switches. */}
       <div role="group" aria-label={t("colorTheme")} className={cx("flex min-w-0 gap-0.5 rounded-lg bg-surface-2 p-0.5", !storageReady && "invisible")}>

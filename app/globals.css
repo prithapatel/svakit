@@ -1,5 +1,24 @@
 @import "tailwindcss";
 
+/* Inter for Latin letters outside the basic set (Turkish, Polish, Vietnamese, …). Same Fontsource 5.3.1 build as
+   fonts/inter-latin-variable.woff2 (next/font in app/root.tsx). Listed before it in --font-sans because next/font
+   puts an Arial-based fallback right after Inter, which would otherwise draw these letters. The unicode-range
+   leaves out U+0000-00FF, so normal text still uses the main file and these files load only when a page needs them. */
+@font-face {
+  font-family: "Inter Extended";
+  src: url("./fonts/inter-latin-ext-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Inter Extended";
+  src: url("./fonts/inter-vietnamese-variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303, U+0309, U+0323, U+1EA0-1EF9, U+20AB;
+}
+
 @custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 /* Semantic color tokens. Components use these, never raw hex values, so both themes stay consistent. */
@@ -52,7 +71,7 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-ui), "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Inter Extended", var(--font-ui), "Segoe UI", system-ui, sans-serif;
   --color-page: var(--page);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
@@ -178,6 +197,20 @@
 @keyframes pop {
   from { transform: scale(0.85); opacity: 0.3; }
   to { transform: scale(1); opacity: 1; }
+}
+
+/* Syntax colors for code editors (LaTeX Editor). Each passes WCAG AA (4.5:1) on --surface in its theme. */
+:root {
+  --syntax-command: #1d5fb8;
+  --syntax-name: #7a3db8;
+  --syntax-math: #a34d00;
+  --syntax-comment: #5f6f68;
+}
+[data-theme="dark"] {
+  --syntax-command: #7cb8ff;
+  --syntax-name: #d0a2ff;
+  --syntax-math: #f0a868;
+  --syntax-comment: #93a69d;
 }
 
 /* Chart series colors (validated with the dataviz palette checker against --surface in each theme:

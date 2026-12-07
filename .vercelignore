@@ -3,5 +3,6 @@ out
 .next
 node_modules
 public/pdf-renderer
+public/latex
 tsconfig.tsbuildinfo
 next-env.d.ts

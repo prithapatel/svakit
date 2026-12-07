@@ -54,6 +54,14 @@
   "removedFromHistory": "{name}を履歴から削除しました",
   "clearHistory": "履歴を消去",
   "historyCleared": "履歴を消去しました",
+  "recentFiles": "最近のファイル",
+  "recentTools": "最近のツール",
+  "fileSaved": "保存済み",
+  "moreFiles": "他{count}件",
+  "removeFileFromRecent": "{name}を最近のファイルから削除",
+  "removedFromRecentFiles": "{name}を最近のファイルから削除しました",
+  "recentFilesCleared": "最近のファイルを消去しました",
+  "clearFiles": "ファイルを消去",
   "undo": "元に戻す",
   "dismiss": "閉じる",
   "allCount": "すべて（{count}）",
@@ -72,6 +80,7 @@
   "privacyStorage": "選んだ設定を覚えておくため、いくつかの情報がこのブラウザのローカルストレージに保存されます。このデバイスの外に出ることはなく、設定からいつでも削除できます。",
   "privacyItemPrefs": "テーマ、サイドバー、オフラインの設定",
   "privacyItemTools": "お気に入りと最近使ったツール",
+  "privacyItemFiles": "最近開いたファイルの名前、サイズ、小さなプレビュー（設定でオフにできます）と、「Keep copies」をオンにした場合のみファイルのコピー",
   "privacyItemDrafts": "一部のツールが保存する下書き（Markdownテキスト、請求書、署名、時計など）",
   "privacyOfflineTitle": "オフライン用のコピー",
   "privacyOffline": "オフライン利用は、設定でオンにするまでオフです。オフライン利用がオンのとき、開いたページはこのブラウザのキャッシュに保存され、接続がなくても使えます。設定でオフにすると、このコピーは削除されます。",
@@ -112,7 +121,7 @@
   "faqSizeQ": "ファイルサイズの上限はありますか？",
   "faqSizeA": "Svakitとしての上限はありません。非常に大きなファイルはデバイスのメモリに左右されるため、パソコンなら楽に扱えるファイルでもスマートフォンでは難しい場合があります。",
   "faqEnglishQ": "ツールの画面が英語なのはなぜですか？",
-  "faqEnglishA": "メニュー、ツール名、ページは21の言語に翻訳されています。ツール自体は今のところ英語です。",
+  "faqEnglishA": "メニュー、ツール名、ページは{count}の言語に翻訳されています。ツール自体は今のところ英語です。",
   "faqClearQ": "データを消去するには？",
   "faqClearA": "「最近」ページで履歴を消去したり、「お気に入り」ページでお気に入りを削除したり、設定でまとめて消去したりできます。ブラウザからこのサイトのデータを消去することもできます。",
   "faqInstallQ": "Svakitをアプリとしてインストールできますか？",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Markdownエディタ",
    "ツールバーとリアルタイムプレビューでMarkdownを書けます。下書きはこの端末内に保存されます。"
+  ],
+  "latex-editor": [
+   "LaTeXエディタ",
+   "LaTeXを書いて、TeX LiveでPDFにコンパイルできます。すべてブラウザ内で完結します。"
   ],
   "markdown-preview": [
    "Markdownプレビュー",

@@ -9,7 +9,7 @@ import {
   PaintBucket, BrushCleaning, WandSparkles, PenLine, ScanFace, Webcam, Wallpaper, Brush, Sparkles, AudioWaveform, Hexagon, ImageUpscale, SlidersVertical,
   Activity, ArrowUpDown, Beaker, Bird, BookOpenText, Cookie, DatabaseBackup, Dice5, Diff, FileTypeCorner, FlaskConical, FolderGit, FolderGit2, GitCommitHorizontal, GitPullRequest, Hammer, Keyboard, Library, LockOpen, Microscope, MonitorCog, Plug, PlugZap, Radar, Rocket, Send, Space, Sprout, TableCellsMerge, TreeDeciduous, UserSearch, Webhook, Zap,
   AlarmClock, Antenna, Asterisk, Cable, CalendarClock, Clock3, Dices, Divide, Earth, FileCheck, FileKey, FileSearch, FingerprintPattern, GitBranch, GitCompare, BookA, IdCard, Infinity, Key, KeySquare, Leaf, Pi, Pickaxe, Router, SearchCode, Server, Shuffle, SpellCheck2, Terminal, TextSearch, Ticket, Timer, Waypoints,
-  ALargeSmall, Ampersand, Ampersands, ArrowDownAZ, ArrowRightLeft, Baseline, BookType, Box, Boxes, Brackets, CaseLower, CheckCheck, ChevronsLeftRight, ChevronsRightLeft, CircuitBoard, Cpu, DatabaseZap, Dot, FileSpreadsheet, Languages, ListFilter, MemoryStick, Minimize2, Minus, Network, Octagon, Omega, Package, PaintRoller, Pilcrow, Quote, Radio, Regex, RotateCcw, Route, Rows4, ScrollText, ShieldCheck, Slash, Superscript, Table, TextCursorInput, TextQuote, TreePine, Underline, Variable, Workflow,
+  ALargeSmall, SquareSigma, Ampersand, Ampersands, ArrowDownAZ, ArrowRightLeft, Baseline, BookType, Box, Boxes, Brackets, CaseLower, CheckCheck, ChevronsLeftRight, ChevronsRightLeft, CircuitBoard, Cpu, DatabaseZap, Dot, FileSpreadsheet, Languages, ListFilter, MemoryStick, Minimize2, Minus, Network, Octagon, Omega, Package, PaintRoller, Pilcrow, Quote, Radio, Regex, RotateCcw, Route, Rows4, ScrollText, ShieldCheck, Slash, Superscript, Table, TextCursorInput, TextQuote, TreePine, Underline, Variable, Workflow,
   AlignHorizontalSpaceBetween, BookOpenCheck, BroomSparkles, Bubbles, CircleArrowDown, CircleLetterA, CopyMinus, CopyX, EyeClosed, Feather, FileCodeCorner, FileDigit, Files, Italic, LetterB, LetterSpacing, Letters, LinkHorizontal, LinkInterlocked, ListEnd, ListIndentIncrease, ListRestart, ListSortAscending, ListSortDescending, ListStart, ListX, MailSearch, MessageSquareDiff, MessageSquareQuote, MopSparkles, NotebookPen, NotebookTabs, NotepadTextDashed, PencilSparkles, PhoneLog, PilcrowLeft, Repeat1, ScanText, ScissorsLineDashed, SearchCheck, ShieldKeyhole, ShieldLock, SquareDashedBottomCode, SquareDashedSearch, SquarePilcrow, Strikethrough, TextAlignJustify, TextCursor, UserRoundSearch,
   BadgeIndianRupee, Banknote, BanknoteArrowDown, BracesSigma, Briefcase, BriefcaseBusiness, Cake, Calendar1, CalendarDays, CalendarPlus2, CalendarRange, ChartBellCurve, ChartColumnIncreasing, ChartNoAxesCombined, ChartSpline, CircleDivide, CirclePercent, CirclePile, CircleSpeedLines, ClockPlus, EqualApproximately, Footprints, Fuel, HandCoins, HandPlatter, HardDrive, HeartPulse, Hourglass, House, HousePlug, Landmark, Milk, Monitor, PencilRuler, Percent, PiggyBank, Radical, Ratio, Receipt, ReceiptText, RotateCcwClock, Salad, Scale3d, ShoppingCart, SquareDimensions, SquareDivide, SquareFunction, SquareStar, SquareText, SquaresIntersect, Thermometer, TicketPercent, TrendingUp, TrendingUpDown, UsersRound, Wallet, Weight, WeightTilde, Wrench,
   AudioLines, Barcode, CalendarHeart, Cherry, Clock4, Contact, Dice3, Dice6, Drum, GlobeClock, PackageOpen, PaintbrushVertical, QrCode, ScanBarcode, ScanQrCode, SquarePi, SquareRadical, TimerReset, Trophy, UserRoundPlus, Watch, Wifi, Wind,
@@ -521,6 +521,7 @@ const toolIcons = {
   "css-formatter": PaintRoller,
   "css-minifier": Package,
   "html-formatter": ScrollText,
+  "latex-editor": SquareSigma,
   "html-minifier": Box,
   "xml-formatter": Network,
   "xml-validator": ShieldCheck,
@@ -699,11 +700,11 @@ export const segmentSelected = "bg-surface text-ink shadow-sm dark:bg-surface-3"
 /** Props for a box that scrolls but holds nothing focusable (code, logs, tables), so keyboard users can reach and scroll it. */
 export const scrollRegion = (label: string) => ({ tabIndex: 0, role: "region", "aria-label": label });
 
-export function Switch({ id, checked, onChange }: { id?: string; checked: boolean | undefined; onChange: (checked: boolean) => void }) {
+export function Switch({ id, checked, disabled = false, onChange }: { id?: string; checked: boolean | undefined; disabled?: boolean; onChange: (checked: boolean) => void }) {
   if (checked === undefined) return <span className="inline-flex h-6 w-11 shrink-0" />;
-  return <span className="relative inline-flex h-6 w-11 shrink-0">
-    <input id={id} type="checkbox" role="switch" checked={checked} onChange={(event) => onChange(event.target.checked)}
-      className="peer absolute inset-0 z-10 m-0 size-full cursor-pointer opacity-0" />
+  return <span className={cx("relative inline-flex h-6 w-11 shrink-0", disabled && "opacity-50")}>
+    <input id={id} type="checkbox" role="switch" checked={checked} disabled={disabled} onChange={(event) => onChange(event.target.checked)}
+      className="peer absolute inset-0 z-10 m-0 size-full cursor-pointer opacity-0 disabled:cursor-not-allowed" />
     <span aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-full bg-muted transition-colors peer-checked:bg-brand dark:bg-line-strong dark:peer-checked:bg-brand peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-focus" />
     <span aria-hidden="true" className="pointer-events-none absolute start-0.5 top-0.5 size-5 rounded-full bg-white shadow-sm transition-transform peer-checked:translate-x-5 rtl:peer-checked:-translate-x-5" />
   </span>;

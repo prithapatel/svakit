@@ -54,6 +54,14 @@
   "removedFromHistory": "Usunięto {name} z historii",
   "clearHistory": "Wyczyść historię",
   "historyCleared": "Historia wyczyszczona",
+  "recentFiles": "Ostatnie pliki",
+  "recentTools": "Ostatnie narzędzia",
+  "fileSaved": "Zapisano",
+  "moreFiles": "+{count} więcej",
+  "removeFileFromRecent": "Usuń {name} z ostatnich plików",
+  "removedFromRecentFiles": "Usunięto {name} z ostatnich plików",
+  "recentFilesCleared": "Ostatnie pliki wyczyszczone",
+  "clearFiles": "Wyczyść pliki",
   "undo": "Cofnij",
   "dismiss": "Zamknij",
   "allCount": "Wszystkie ({count})",
@@ -72,6 +80,7 @@
   "privacyStorage": "Kilka rzeczy jest zapisywanych w pamięci lokalnej tej przeglądarki, aby strona pamiętała Twoje wybory. Nigdy nie opuszczają tego urządzenia i możesz je w każdej chwili usunąć w Ustawieniach.",
   "privacyItemPrefs": "Motyw oraz ustawienia paska bocznego i trybu offline",
   "privacyItemTools": "Ulubione i ostatnio używane narzędzia",
+  "privacyItemFiles": "Nazwy, rozmiary i małe podglądy ostatnio otwieranych plików (można to wyłączyć w Ustawieniach) oraz kopie plików tylko wtedy, gdy włączysz „Keep copies”",
   "privacyItemDrafts": "Szkice, które niektóre narzędzia dla Ciebie przechowują, np. tekst Markdown, faktury, podpisy i zegary",
   "privacyOfflineTitle": "Kopia offline",
   "privacyOffline": "Tryb offline jest wyłączony, dopóki nie włączysz go w Ustawieniach. Gdy tryb offline jest włączony, otwierane strony są przechowywane w pamięci podręcznej tej przeglądarki, aby działały bez połączenia. Wyłączenie go w Ustawieniach usuwa tę kopię.",
@@ -112,7 +121,7 @@
   "faqSizeQ": "Czy jest limit rozmiaru pliku?",
   "faqSizeA": "Svakit nie ustala limitu. Bardzo duże pliki ogranicza pamięć urządzenia, więc telefon może mieć problem z plikiem, z którym komputer radzi sobie bez trudu.",
   "faqEnglishQ": "Dlaczego narzędzia są po angielsku?",
-  "faqEnglishA": "Menu, nazwy narzędzi i strony są przetłumaczone na 21 języków. Same narzędzia są na razie po angielsku.",
+  "faqEnglishA": "Menu, nazwy narzędzi i strony są przetłumaczone na {count} języków. Same narzędzia są na razie po angielsku.",
   "faqClearQ": "Jak usunąć moje dane?",
   "faqClearA": "Wyczyść historię na stronie Ostatnie, usuń ulubione na stronie Ulubione albo usuń wszystko naraz w Ustawieniach. Dane tej strony możesz też wyczyścić w przeglądarce.",
   "faqInstallQ": "Czy mogę zainstalować Svakit jako aplikację?",
@@ -998,6 +1007,10 @@
   "markdown-editor": [
    "Edytor Markdown",
    "Pisz w Markdown z paskiem narzędzi i podglądem na żywo. Szkic zostaje na tym urządzeniu."
+  ],
+  "latex-editor": [
+   "Edytor LaTeX",
+   "Pisz w LaTeX i kompiluj do PDF za pomocą TeX Live, bezpośrednio w przeglądarce."
   ],
   "markdown-preview": [
    "Podgląd Markdown",

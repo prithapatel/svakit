@@ -8,7 +8,7 @@ import { ArrowRight } from "lucide-react";
 import Link from "./locale-link";
 import { FaqList } from "./faq";
 import { ToolFinder } from "./tool-finder";
-import { Catalog, OpenFile, QuickAccess } from "./views";
+import { Catalog, OpenFile, QuickAccess, RecentFileChips } from "./views";
 
 const perCategoryOnHome = 9;
 
@@ -37,6 +37,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
       <OpenFile />
     </section>
     <QuickAccess />
+    <RecentFileChips />
     <Catalog sections={sections} />
     <section aria-labelledby="home-faq" className="mt-12 max-w-3xl">
       <div className="mb-3.5 flex flex-wrap items-center justify-between gap-2">

@@ -19,6 +19,8 @@ export const locales = [
   { code: "kn", hreflang: "kn", name: "ಕನ್ನಡ", english: "Kannada" },
   { code: "nl", hreflang: "nl", name: "Nederlands", english: "Dutch" },
   { code: "pl", hreflang: "pl", name: "Polski", english: "Polish" },
+  { code: "tr", hreflang: "tr", name: "Türkçe", english: "Turkish" },
+  { code: "el", hreflang: "el", name: "Ελληνικά", english: "Greek" },
   { code: "mai", hreflang: "mai", name: "मैथिली", english: "Maithili" },
   { code: "bho", hreflang: "bho", name: "भोजपुरी", english: "Bhojpuri" },
 ] as const;
