@@ -64,6 +64,7 @@ const pgfFiles = Object.fromEntries(Object.entries(pgfZip).filter(([path]) => /^
 await writeFile(new URL("pgf.json", outDir), JSON.stringify(pgfFiles));
 manifest.pgf = { file: "pgf.json", files: Object.keys(pgfFiles).length };
 await writeFile(new URL("manifest.json", outDir), JSON.stringify(manifest, null, 1));
-await copyFile(new URL("latex-worker.js", import.meta.url), new URL("latex-worker.js", outDir));
+// The worker is our code and changes between releases, so it lives outside the year-cached engine folder.
+await copyFile(new URL("latex-worker.js", import.meta.url), new URL("../public/latex-worker.js", import.meta.url));
 const total = Object.values(manifest.files).reduce((sum, file) => sum + file.size, 0);
 console.log(`LaTeX engine ${latexVersion}: ${Object.keys(files).length} files, ${(total / 1048576).toFixed(0)} MB`);

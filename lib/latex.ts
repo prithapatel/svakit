@@ -1,9 +1,8 @@
 // LaTeX Editor logic: projects, the TeX log, the outline, and editing helpers. The compiler itself is busytex
-// (TeX Live in WebAssembly), run by public/latex/<version>/latex-worker.js; see scripts/latex-assets.mjs.
+// (TeX Live in WebAssembly), run by public/latex-worker.js; see scripts/latex-assets.mjs.
 
 /** The busytex build in public/latex/<version>/ (downloaded and checked by scripts/latex-assets.mjs). */
 export const latexEngineVersion = "tl2023-4499aa6";
-export const latexEnginePath = `/latex/${latexEngineVersion}/`;
 
 export type LatexFile = { path: string; text?: string; data?: Uint8Array };
 export type LatexProject = { id: string; name: string; main: string; files: LatexFile[]; engine: LatexEngine; updated: number };

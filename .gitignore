@@ -17,6 +17,7 @@
 /public/pdf-renderer/
 # Downloaded by scripts/latex-assets.mjs (busytex release, pinned by hash)
 /public/latex/
+/public/latex-worker.js
 
 # next.js
 /.next/

@@ -1,4 +1,4 @@
-// LaTeX compiler worker for the LaTeX Editor (copied to public/latex/<version>/ by scripts/latex-assets.mjs).
+// LaTeX compiler worker for the LaTeX Editor (copied to public/latex-worker.js by scripts/latex-assets.mjs).
 // Runs busytex (TeX Live 2023 in WebAssembly). Files over 20 MiB are stored in parts; they are joined here into
 // Blob URLs, and busytex's data packages find them through BusytexPipeline.locateFile. Smaller data packages load
 // from their own URLs only when a document needs them. Nothing leaves the browser.
@@ -7,7 +7,10 @@
 let pipeline = null;
 let ready = null;
 
-const base = new URL("./", self.location.href).href;
+// The engine folder (public/latex/<version>/, cached for a year) is named in this worker's URL. The worker itself is
+// served from /latex-worker.js with normal caching, so a new version of it reaches browsers right away.
+const engineVersion = new URL(self.location.href).searchParams.get("engine") ?? "";
+const base = new URL(`/latex/${encodeURIComponent(engineVersion)}/`, self.location.href).href;
 const post = (message, transfer) => self.postMessage(message, transfer ?? []);
 
 async function joinParts(name, file, onBytes) {
